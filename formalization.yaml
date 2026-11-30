@@ -32,7 +32,7 @@ sources:
       for k <= 11 when b < 2a, and Hajari's positive-start question) remains explicitly open;
       extended compute-scale sweeps through k = 101 and replay of 735,691 family members through
       k = 1,001 are separated in Section 4 as secondary external certificates. Generated and
-      checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician
+      checked by AI systems built and directed by Tyler B. Hughes. No human mathematician
       has yet refereed the proof.
 
 status:
@@ -52,15 +52,15 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization; an independent cross-family OpenAI audit verified statement fidelity against the Google formalizer across all 5 proved main results, the abstract inventory, and the companion manuscript."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems produced the proofs and Lean 4.35 formalization; an independent cross-family OpenAI audit verified statement fidelity against the Google formalizer across all 5 proved main results, the abstract inventory, and the companion manuscript."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization with symbolic ten-carry polynomial cascade, rational telescoping sweep bounds, and proved-sound binary-depth Nat range reflection."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on any of the 5 proved main results or 5 abstract claims (Conjecture 6 remains explicitly open; extended compute-scale sweeps through k = 101 and 735,691-member replay through k = 1,001 are separated in Section 4 of the companion preprint as secondary external certificates)."
@@ -68,7 +68,7 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
+    - "AI review systems directed by Tyler B. Hughes"
   notes: >-
     All 5/5 Lean-proved main results passed an independent blind read-only cross-family OpenAI
     statement-fidelity audit (against the Google formalizer) covering every theorem, proposition,

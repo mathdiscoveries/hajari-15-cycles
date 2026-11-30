@@ -6,7 +6,7 @@
     }
   ],
   "title": "The 15-Step Loops of Hajari's Maps: A Counterexample at k = 13 and a Quadratic Family for Every Odd k >= 15 (Lean 4 Formalization)",
-  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 5/5 proved main results (100%) and all 5/5 abstract claims (100%) (116 compared theorems in Challenge.lean / Solution.lean; 133/133 audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only): Matthews's (k^2 - 1)/4 listed 3-cycles and Euclidean membership criterion, the explicit primitive 15-cycle counterexample through -33 at k = 13 peaking at -154,847,784, the two-parameter quadratic family of pairwise disjoint unlisted 15-cycles for every odd k >= 15 with exact count F(k) and linear error |F(k) - k^2/225| <= (9/50)k, even (|y| < 2(k - 1)k^2) and odd (|z| < 2(k - 1)k) magnitude bounds for b >= 2a negative cycles, and pure-kernel odd-range sweeps proving k = 13 is the exact first failure for b >= 2a (E_{>=2}(k) = 0 for odd k <= 11, unique -33 at k = 13, unique -43 at k = 15). Conjecture 6 remains open. Generated and checked by AI research agents. No human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 5/5 proved main results (100%) and all 5/5 abstract claims (100%) (116 compared theorems in Challenge.lean / Solution.lean; 133/133 audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only): Matthews's (k^2 - 1)/4 listed 3-cycles and Euclidean membership criterion, the explicit primitive 15-cycle counterexample through -33 at k = 13 peaking at -154,847,784, the two-parameter quadratic family of pairwise disjoint unlisted 15-cycles for every odd k >= 15 with exact count F(k) and linear error |F(k) - k^2/225| <= (9/50)k, even (|y| < 2(k - 1)k^2) and odd (|z| < 2(k - 1)k) magnitude bounds for b >= 2a negative cycles, and pure-kernel odd-range sweeps proving k = 13 is the exact first failure for b >= 2a (E_{>=2}(k) = 0 for odd k <= 11, unique -33 at k = 13, unique -43 at k = 15). Conjecture 6 remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -26,5 +26,5 @@
       "resource_type": "other"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI research agents."
+  "notes": "Unrefereed. Generated and checked by AI systems."
 }
