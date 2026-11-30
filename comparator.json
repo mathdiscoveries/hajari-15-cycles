@@ -118,5 +118,11 @@
     "Hajari15CyclesChallenge.paper_thm3_family",
     "Hajari15CyclesChallenge.paper_prop4_sweep_bound",
     "Hajari15CyclesChallenge.paper_prop5_threshold_and_witnesses"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
   ]
 }
