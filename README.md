@@ -20,3 +20,8 @@ lake build Challenge Solution
 ```
 
 Conjecture 6 remains open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- *"[Keith Matthews, "Conjecture of Pruthviraj"* ([Keith Matthews, "Conjecture of Pruthviraj).
+- *"[Pruthviraj Hajari, MathOverflow question"* ([Pruthviraj Hajari, MathOverflow question).

@@ -34,6 +34,24 @@ sources:
       k = 1,001 are separated in Section 4 as secondary external certificates. Generated and
       checked by AI systems. No human mathematician
       has yet refereed the proof.
+  - title: "[Keith Matthews, \"Conjecture of Pruthviraj"
+    authors:
+      - "Cited author"
+    id: "[Keith Matthews, \"Conjecture of Pruthviraj"
+    type: paper
+    location: "[Keith Matthews, \"Conjecture of Pruthviraj"
+    relationship: background
+    author_endorsement: n/a
+    note: "[Keith Matthews, \"Conjecture of Pruthviraj"
+  - title: "[Pruthviraj Hajari, MathOverflow question"
+    authors:
+      - "Cited author"
+    id: "[Pruthviraj Hajari, MathOverflow question"
+    type: paper
+    location: "[Pruthviraj Hajari, MathOverflow question"
+    relationship: background
+    author_endorsement: n/a
+    note: "[Pruthviraj Hajari, MathOverflow question"
 
 status:
   scope: >-
