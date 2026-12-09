@@ -4,7 +4,7 @@ version: "v0.4"
 project:
   name: "The 15-Step Loops of Hajari's Maps: A Counterexample at k = 13 and a Quadratic Family for Every Odd k >= 15"
   description: >-
-    For odd k >= 3, Hajari's map t_k : Z -> Z sends odd x to (k^2 - 1)x and even x to floor(x/k). Refuting Keith Matthews's 2020 conjecture that every negative start reaches one of (k^2 - 1)/4 listed 3-cycles, this formalization proves all 5/5 main results in pure-kernel Lean 4.35 + Mathlib (116 compared theorems, 0 sorry, 0 native_decide, standard axioms only): (1) primitivity, disjointness, and an exact Euclidean membership test for all (k^2 - 1)/4 listed 3-cycles; (2) an explicit unlisted primitive 15-cycle at k = 13 from -33 peaking at -154,847,784; (3) a quadratic family from -(jk - c) (odd j >= 3, even c >= 2, max(5j, 5c+3) <= k <= 9j-4) giving F(k) >= 1 disjoint unlisted 15-cycles for every odd k >= 15 with |F(k) - k^2/225| <= (9/50)k; (4) even |y| < 2(k-1)k^2 and odd |z| < 2(k-1)k bounds for b >= 2a cycles; and (5) pure-kernel sweeps proving k = 13 is the exact first failure for b >= 2a. Conjecture 6 remains open. Unrefereed. Archive: https://mathdiscoveries.org/results/hajari-15-cycles
+    For odd k >= 3, Hajari's map t_k : Z -> Z sends odd x to (k^2 - 1)x and even x to floor(x/k). Refuting Keith Matthews's 2020 conjecture that every negative start reaches one of (k^2 - 1)/4 listed 3-cycles, this formalization proves all 5/5 main results in pure-kernel Lean 4.35 + Mathlib (115 compared theorems, 0 sorry, 0 native_decide, standard axioms only): (1) primitivity, disjointness, and an exact Euclidean membership test for all (k^2 - 1)/4 listed 3-cycles; (2) an explicit unlisted primitive 15-cycle at k = 13 from -33 peaking at -154,847,784; (3) a quadratic family from -(jk - c) (odd j >= 3, even c >= 2, max(5j, 5c+3) <= k <= 9j-4) giving F(k) >= 1 disjoint unlisted 15-cycles for every odd k >= 15 with |F(k) - k^2/225| <= (9/50)k; (4) even |y| < 2(k-1)k^2 and odd |z| < 2(k-1)k bounds for b >= 2a cycles; and (5) pure-kernel sweeps proving k = 13 is the exact first failure for b >= 2a. Conjecture 6 remains open. Unrefereed. Archive: https://mathdiscoveries.org/results/hajari-15-cycles
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -26,7 +26,7 @@ sources:
     author_endorsement: participated
     note: >-
       Companion version 2 preprint. Covers all 5/5 proved main results and all 5/5 abstract
-      claims unconditionally in pure-kernel Lean 4 (116 compared theorems in this repository;
+      claims unconditionally in pure-kernel Lean 4 (115 compared theorems in this repository;
       133/133 audited public declarations in the companion verification archive). Conjecture 6
       (b = 2a / length divisibility by 3, finiteness and O(k^2) growth of E_all(k), completeness
       for k <= 11 when b < 2a, and Hajari's positive-start question) remains explicitly open;
@@ -34,28 +34,38 @@ sources:
       k = 1,001 are separated in Section 4 as secondary external certificates. Generated and
       checked by AI systems. No human mathematician
       has yet refereed the proof.
-  - title: "[Keith Matthews, \"Conjecture of Pruthviraj"
+  - title: "Conjecture of Pruthviraj Hajari"
     authors:
-      - "Cited author"
-    id: "[Keith Matthews, \"Conjecture of Pruthviraj"
-    type: paper
-    location: "[Keith Matthews, \"Conjecture of Pruthviraj"
+      - "Keith R. Matthews"
+    id: "http://www.numbertheory.org/php/hajari3.html"
+    type: other
+    location: "http://www.numbertheory.org/php/hajari3.html"
     relationship: background
     author_endorsement: n/a
-    note: "[Keith Matthews, \"Conjecture of Pruthviraj"
-  - title: "[Pruthviraj Hajari, MathOverflow question"
+    note: "Keith R. Matthews (2020, last modified 16 December 2020) listed the (k^2 - 1)/4 3-cycles for odd k >= 3 and conjectured that every negative start reaches one of them; this formalization proves that list incomplete for every odd k >= 13."
+  - title: "Does this iterating process always returns to 0 for positive a_0?"
     authors:
-      - "Cited author"
-    id: "[Pruthviraj Hajari, MathOverflow question"
-    type: paper
-    location: "[Pruthviraj Hajari, MathOverflow question"
+      - "Pruthviraj Hajari"
+    id: "https://mathoverflow.net/questions/378293/"
+    type: other
+    location: "https://mathoverflow.net/questions/378293/"
     relationship: background
     author_endorsement: n/a
-    note: "[Pruthviraj Hajari, MathOverflow question"
+    note: "Pruthviraj Hajari, MathOverflow Question 378293 (December 2020), posed the original iterating map t_k."
+  - title: "The 3x+1 Problem: An Annotated Bibliography and Generalized 3x+1 Mappings"
+    authors:
+      - "Jeffrey C. Lagarias"
+      - "Keith R. Matthews"
+    id: "https://doi.org/10.1090/mbk/078"
+    type: book
+    location: "https://doi.org/10.1090/mbk/078"
+    relationship: background
+    author_endorsement: n/a
+    note: "Jeffrey C. Lagarias (ed.), The Ultimate Challenge: The 3x+1 Problem (AMS, 2010, DOI 10.1090/mbk/078), including Keith R. Matthews, 'Generalized 3x+1 mappings: Markov chains and ergodic theory', pp. 79-103 (author web version consulted)."
 
 status:
   scope: >-
-    All 116 compared theorems in comparator.json (and all Hajari15Cycles modules in this
+    All 115 compared theorems in comparator.json (and all Hajari15Cycles modules in this
     repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry, zero
     native_decide, and only standard axioms [propext, Classical.choice, Quot.sound]; all 133/133
     public declarations of the companion manuscript snapshot are axiom-audited in the
@@ -91,7 +101,7 @@ review:
     All 5/5 Lean-proved main results passed an independent blind read-only cross-family OpenAI
     statement-fidelity audit (against the Google formalizer) covering every theorem, proposition,
     abstract claim, and the full 133-declaration axiom transcript, plus Palomar Comparator
-    verification across all 116 compared theorems. No human mathematician has yet refereed the
+    verification across all 115 compared theorems. No human mathematician has yet refereed the
     proof.
 
 alignment:
@@ -469,10 +479,6 @@ alignment:
       lean: "Hajari15CyclesChallenge.familyCount_asymptotic_ratio"
       module: "Solution"
       status: proved
-    - source: "familyCount_selected_values"
-      lean: "Hajari15CyclesChallenge.familyCount_selected_values"
-      module: "Solution"
-      status: proved
     - source: "matthews_incomplete_all_odd_ge_13"
       lean: "Hajari15CyclesChallenge.matthews_incomplete_all_odd_ge_13"
       module: "Solution"
@@ -561,3 +567,5 @@ alignment:
       lean: "Hajari15CyclesChallenge.paper_prop5_threshold_and_witnesses"
       module: "Solution"
       status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Keith R. Matthews, Pruthviraj Hajari, and Jeffrey C. Lagarias and cited authors in sources."

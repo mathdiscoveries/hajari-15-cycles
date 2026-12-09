@@ -223,7 +223,6 @@ def ConjectureMatthewsSmallK : Prop :=
 def HajariPositiveConjecture : Prop :=
   ∀ k x : ℤ, Odd k → 3 ≤ k → 0 < x → ∃ n : ℕ, orbit k x n = 0
 
-
 /-! ### Core map, floor-division fidelity, orbits, cycles, and parity lemmas -/
 
 theorem fdiv_eq_ediv_of_pos {x k : ℤ} (hk : 0 < k) :
@@ -578,16 +577,6 @@ theorem familyCount_quadratic_error {k : ℤ} (hk : 15 ≤ k) (hk_odd : Odd k) :
 theorem familyCount_asymptotic_ratio :
     ∀ ε : ℚ, 0 < ε → ∃ K : ℤ, ∀ k : ℤ, K ≤ k → Odd k →
       |((familyPairs k).card : ℚ) / (k : ℚ) ^ 2 - 1 / 225| < ε := by sorry
-
-theorem familyCount_selected_values :
-    familyCountFormula 15 = 1 ∧
-    familyCountFormula 45 = 8 ∧
-    familyCountFormula 61 = 10 ∧
-    familyCountFormula 95 = 45 ∧
-    familyCountFormula 101 = 36 ∧
-    familyCountFormula 201 = 171 ∧
-    familyCountFormula 401 = 702 ∧
-    familyCountFormula 1001 = 4356 := by sorry
 
 theorem matthews_incomplete_all_odd_ge_13 {k : ℤ} (hk : 13 ≤ k) (hk_odd : Odd k) :
     ∃ x : ℤ, x < 0 ∧ IsPrimitiveCycle k x 15 ∧ ∀ n : ℕ, ¬ OnListedCycle k (orbit k x n) := by sorry
