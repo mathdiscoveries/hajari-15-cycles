@@ -1,28 +1,63 @@
-# The 15-Step Loops of Hajari's Maps: A Counterexample at k = 13 and a Quadratic Family for Every Odd k >= 15
+# 15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15
 
-Pure-kernel Lean 4.35 + Mathlib formalization covering **all 5 of 5 proved main results (100%)** and **all 5 of 5 abstract claims (100%)** (`115` compared theorems in `Challenge.lean` / `Solution.lean`; `133/133` axiom-audited public declarations in the companion verification archive at mathdiscoveries.org, zero `sorry` in `Solution.lean`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only). Conjecture 6 (whether every nonzero primitive cycle has $b = 2a$, finiteness and $O(k^2)$ growth of $E_{\mathrm{all}}(k)$, completeness for $k \le 11$ when $b < 2a$, and Hajari's positive-start question) remains explicitly open; extended compute-scale sweeps through $k = 101$ and direct replay of 735,691 family members through $k = 1001$ are separated in Section 4 of the companion preprint as secondary external certificates.
+Lean 4 + Mathlib formalization refuting Keith R. Matthews's 2020 negative-start cycle completeness claim for Pruthviraj Hajari's odd-modulus maps `t_k` for every odd `k >= 13`.
 
-- **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/hajari-15-cycles
-- **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
+- **Author / Maintainer:** Tyler B. Hughes
+- **Companion page:** https://mathdiscoveries.org/results/hajari-15-cycles
+- **License:** Apache-2.0
 
-## Highlights
+## Problem
 
-- **Matthews's Listed 3-Cycles & Membership Test (`matthews_isPrimitiveCycle`, `matthews_pairwise_disjoint`, `onListedCycle_neg_iff_euclidean`, `card_matthewsParams`, `paper_prop1_listed`):** For every odd $k \ge 3$, all $(k^2 - 1)/4$ starts $-(ki + 2s)$ generate pairwise disjoint primitive 3-cycles with parity word `OEE`, and a negative odd integer $-m$ lies on a listed cycle if and only if its Euclidean division $m = ki + r$ ($0 \le r \le k - 1$) has odd $1 \le i \le k - 2$ and even $r$.
-- **Explicit 15-Cycle Counterexample at $k = 13$ (`k13_orbit_table`, `k13_division_remainders`, `k13_isPrimitiveCycle`, `k13_peak`, `k13_unique_min_abs`, `k13_not_listed`, `k13_refutes_matthews`, `paper_prop2_k13`):** At $k = 13$, $x_0 = -33$ generates an unlisted primitive 15-cycle (5 odd, 10 even steps, parity word `OEOEOEOEOEEEEEE`, peak $x_9 = -154847784$, unique least magnitude $|-33|$), disjoint from all 42 listed 3-cycles.
-- **Two-Parameter Quadratic Family for Every Odd $k \ge 15$ (`allTenCarryValues_iff_isFamilyParam`, `family_orbit_eq_famPoly`, `family_isPrimitiveCycle`, `family_strict_min_abs`, `family_pairwise_disjoint`, `card_familyPairs`, `familyCount_quadratic_error`, `familyCount_asymptotic_ratio`, `matthews_incomplete_all_odd_ge_13`, `paper_thm3_family`):** Exact equivalence between ten symbolic floor-division carries and $j \ge 3$ odd, $c \ge 2$ even, $\max(5j, 5c + 3) \le k \le 9j - 4$; every valid triple produces a primitive unlisted 15-cycle from $-(jk - c)$ with unique least magnitude, yielding $F(k) \ge 1$ disjoint unlisted 15-cycles for every odd $k \ge 15$ with $|F(k) - k^2/225| \le (9/50)k$ and refuting Matthews's completeness claim for every odd $k \ge 13$.
-- **Even and Odd Magnitude Bounds for $b \ge 2a$ Negative Cycles (`prod_div_telescope`, `prop_sweep_bound`, `prop_sweep_bound_odd`, `paper_prop4_sweep_bound`):** Pure rational telescoping and even-step descent prove every negative cycle with $a \ge 1$ odd and $b \ge 2a$ even steps visits an even $|y| < 2(k - 1)k^2$ and an odd $|z| < 2(k - 1)k$.
-- **Pure-Kernel Threshold Classification ($k \le 15$) & Worked Witnesses (`sweep_k3_complete`..`sweep_k15_complete`, `small_moduli_threshold_classification`, `k15_smallest_family_witness`, `familyPairs_card_selected_values`, `paper_prop5_threshold_and_witnesses`):** Proved-sound binary-depth `Nat` kernel sweeps establish $E_{\ge 2}(k) = 0$ for $k \in \lbrace 3, 5, 7, 9, 11 \rbrace$, unique unlisted cycle $-33$ at $k = 13$, and unique unlisted cycle $-43$ at $k = 15$, alongside worked witnesses at $k = 3, 13, 15$ and exact counts $F(15), \dots, F(1001)$.
+For an integer modulus `k >= 3`, Hajari's map `t_k : ℤ → ℤ` sends odd `x` to `(k^2 - 1) * x` and even `x` to mathematical floor division `⌊x / k⌋` (`Int.fdiv x k`, rounding toward `-∞`). Pruthviraj Hajari posed the positive-start convergence question on MathOverflow (Question 378293, December 2020); Keith R. Matthews extended `t_k` to negative integers on his odd-modulus web page (`hajari3.html`, 16 December 2020), listed `(k^2 - 1)/4` negative 3-cycles starting at `-(k*i + 2*s)` (`1 <= i <= k - 2` odd, `0 <= s <= (k - 1)/2`), and wrote cautiously that "it seems certain" every negative orbit eventually reaches one of them.
 
-## Verification
+This formalization disproves that negative-start completeness claim for every odd `k >= 13`. Negative cycles leave Hajari's positive-start question untouched.
 
-```sh
-lake build Challenge Solution
+## Scope
+
+This package proves **18 compared theorems** in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`). `Solution.lean` and the `Hajari15Cycles` library contain zero `sorry` and zero `native_decide` and use only the standard axioms `propext`, `Classical.choice`, and `Quot.sound`. `Challenge.lean` holds the 18 theorem statements with intentional `sorry` specification placeholders, as required by the Palomar comparator format.
+
+1. **Matthews's listed 3-cycles and Euclidean membership test (2 theorems):**
+   - `main_prop_listed`: all `(k^2 - 1)/4` Matthews starts generate pairwise disjoint primitive 3-cycles with parity word `OEE`, and for odd `m >= 1`, `-m` is on a listed 3-cycle iff `m / k` is odd in `[1, k - 2]` and `m % k` is even.
+   - `onListedCycle_neg_iff_euclidean`: equivalent existential Euclidean-division characterization `m = k * i + r` (`0 <= r <= k - 1`, `i` odd in `[1, k - 2]`, `r` even).
+2. **Sporadic counterexample at `k = 13` (2 theorems):**
+   - `main_prop_k13`: `x_0 = -33` generates a primitive 15-cycle of `t_13` with parity word `OEOEOEOEOEEEEEE` (`5` odd, `10` even steps), peak `-154,847,784` at step 9, `42` listed cycles at `k = 13`, and no iterate on any listed 3-cycle.
+   - `k13_unique_min_abs`: `|-33| < |orbit 13 (-33) n|` for every `0 < n < 15`.
+3. **Quadratic family of primitive 15-cycles for every odd `k >= 15` (11 theorems):**
+   - `allTenCarryValues_iff_isFamilyParam` and `allTenCarries_iff_familyParam`: exact converse equivalence between the ten symbolic floor-division carry conditions and `j >= 3` odd, `c >= 2` even, `max(5j, 5c + 3) <= k <= 9j - 4`.
+   - `family_returns_and_parityWord`, `family_isPrimitiveCycle`, `family_strict_min_abs`, `family_not_onListedCycle`, and `family_pairwise_disjoint`: every valid `-(j*k - c)` generates an unlisted primitive 15-cycle with parity word `OEOEOEOEOEEEEEE` and unique strict least magnitude, and distinct pairs yield pairwise disjoint 15-cycles.
+   - `mem_familyPairs_iff`, `card_familyPairs`, `familyCount_quadratic_error`, and `familyCount_asymptotic_ratio`: exact membership and counting formula `F(k) = (floor((k - 5)/10) - ceil((k - 5)/18) + 1) * floor((k - 3)/10) >= 1`, explicit linear error bounds `|F(k) - k^2/225| <= (9/50)k` and `|225*F(k) - k^2| <= 41k`, and asymptotic limit `F(k)/k^2 -> 1/225`.
+4. **Sweep magnitude bounds and exact `k <= 15` threshold classification (3 theorems):**
+   - `main_prop_sweep_bound`: every negative cycle of `t_k` (`k >= 3`) with `a >= 1` odd steps and `b >= 2a` even steps contains an even negative element `|y| < 2(k - 1)k^2` and an odd negative element `|z| < 2(k - 1)k`.
+   - `main_threshold_and_incompleteness`: pure-kernel exhaustive classification of all negative primitive cycles with `a >= 1` and `b >= 2a` for `k in {3, 5, 7, 9, 11}` (all listed), `k = 13` (listed or the 15-cycle of `-33`), and `k = 15` (listed or the 15-cycle of `-43`), plus universal incompleteness for every odd `k >= 13`.
+   - `k15_smallest_family_witness`: explicit verification of `-43` at `k = 15` (primitive 15-cycle, peak `-479,699,360`, unique least magnitude, unlisted).
+
+`formalization.yaml` lists the plain-language reading of all 18 compared statements. Four unsettled open questions (`ConjectureLengthDiv3`, `ConjectureGrowthUpper`, `ConjectureMatthewsSmallK`, and `HajariPositiveConjecture`) are stated as `Prop` definitions in `Hajari15Cycles/Defs.lean` and remain open.
+
+### Hypothesis-Satisfiability and Definition Tests
+
+Every binder-bearing compared theorem in `Challenge.lean` has a kernel-bound `∃ …, True` hypothesis-satisfiability witness in `Hajari15Cycles/Sanity.lean`, and every exposed definition carries affirmative and negative kernel-checked tests.
+
+## Build and Check
+
+```bash
+lake build
 ```
 
-Conjecture 6 remains open. No human mathematician has yet refereed the proof.
+`Hajari15Cycles/Verify.lean` prints the axioms of all 126 public theorems in `Hajari15Cycles`. `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
 
 ## Prior Work and Antecedents
 
-- **Keith R. Matthews**, *"Conjecture of Pruthviraj Hajari"* ([http://www.numbertheory.org/php/hajari3.html](http://www.numbertheory.org/php/hajari3.html)) — Keith R. Matthews (2020, last modified 16 December 2020) listed the (k^2 - 1)/4 3-cycles for odd k >= 3 and conjectured that every negative start reaches one of them; this formalization proves that list incomplete for every odd k >= 13.
-- **Pruthviraj Hajari**, *"Does this iterating process always returns to 0 for positive a_0?"* ([https://mathoverflow.net/questions/378293/](https://mathoverflow.net/questions/378293/)) — Pruthviraj Hajari, MathOverflow Question 378293 (December 2020), posed the original iterating map t_k.
-- **Jeffrey C. Lagarias, Keith R. Matthews**, *"The 3x+1 Problem: An Annotated Bibliography and Generalized 3x+1 Mappings"* ([doi:10.1090/mbk/078](https://doi.org/10.1090/mbk/078)) — Jeffrey C. Lagarias (ed.), The Ultimate Challenge: The 3x+1 Problem (AMS, 2010, DOI 10.1090/mbk/078), including Keith R. Matthews, 'Generalized 3x+1 mappings: Markov chains and ergodic theory', pp. 79-103 (author web version consulted).
+- **Keith R. Matthews**, *"Conjecture of Pruthviraj Hajari"* (`http://www.numbertheory.org/php/hajari3.html`, 16 December 2020) and `http://www.numbertheory.org/php/hajari.html` (`k = 3`, 5 June 2026). Both read in full from archived copies (together with `collatz.html`, `hajari1.html`, and `hajari2.html`). States the negative-start completeness list answered by this formalization.
+- **Pruthviraj Hajari**, *"Does this iterating process always returns to 0 for positive a_0?"*, MathOverflow Question 378293 (`https://mathoverflow.net/questions/378293/`, asked 6 December 2020, edited 16 December 2020). Cached copy read in full (0 answers; comments do not mention negative cycles).
+- **Jeffrey C. Lagarias**, *"The 3x+1 problem: An annotated bibliography (1963--1999)"* (`arXiv:math/0309224`, 2003) and *"II (2000-2009)"* (`arXiv:math/0608208`, 2006). Full texts searched during prior-work logging; neither mentions Hajari's map or negative 15-cycles.
+- **Jeffrey C. Lagarias (ed.)**, *The Ultimate Challenge: The 3x+1 Problem* (including Keith R. Matthews, *"Generalized 3x+1 mappings: Markov chains and ergodic theory"*, pp. 79-103; AMS, 2010, `doi:10.1090/mbk/078`). Author web version of Matthews's survey chapter read; printed AMS edition unread.
+- **Robert Tremblay**, *"Generalized 3x+1 Mappings"* preprints (`arXiv:1907.13302`, `arXiv:1909.00213`, `arXiv:1910.11798`, 2019). Full texts searched during prior-work logging; zero mentions of Hajari's map.
+- **G. Venturini**, *"Iterates of Number Theoretic Functions with Periodic Rational Coefficients"* (*Studies in Applied Mathematics* 86 (1992), 185-218, `doi:10.1002/sapm1992863185`). Paywalled journal body unread; zbMATH review `Zbl 0773.11019` and Lagarias (2003) entry 176 read.
+- **Clark Kimberling**, *OEIS A050096* (`https://oeis.org/A050096`). Read in full; nearest OEIS relative found in the searches logged, defining a distinct `(8, 3)` greedy permutation recurrence.
+- **J. L. Rouet and M. R. Feix**, *"A generalization of the Collatz problem. Building cycles and a stochastic approach"* (`https://doi.org/10.1023/A:1015122111180`, Journal of Statistical Physics, 2002) — a neighbouring result: cycles of generalized Collatz maps; seen as a search snippet only.
+
+## Provenance and Review Status
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof. The package has not been submitted to the Palomar Registry, and no independent Palomar Comparator replay has been run.
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

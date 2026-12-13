@@ -1,0 +1,2697 @@
+{
+  "status": "PASS",
+  "verify_file": "Hajari15Cycles/Verify.lean",
+  "declarations_verified": 126,
+  "axioms_stdout_sha256": "f6b9a3d71cc5b9c3a4deac9546e973540252a1c385b85370f8b40cb407afb78a",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.AllTenCarryValues",
+      "details": [
+        "Int.fdiv",
+        "Int.fdiv at HAdd.hAdd",
+        "Int.fdiv at HSub.hSub",
+        "Int.fdiv at Neg.neg"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 257,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.card_familyPairs",
+      "snippet": "(⌊((k - 5 : ℚ) / 10)⌋ - ⌈((k - 5 : ℚ) / 18)⌉ + 1) * ⌊((k - 3 : ℚ) / 10)⌋ ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "Hajari15Cycles.evenCount",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 153,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.familyCCount",
+      "snippet": "(k - 3) / 10",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Int"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 270,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.familyCount_asymptotic_ratio",
+      "snippet": "|((familyPairs k).card : ℚ) / (k : ℚ) ^ 2 - 1 / 225| < ε",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 263,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.familyCount_quadratic_error",
+      "snippet": "|((familyPairs k).card : ℚ) - (k : ℚ) ^ 2 / 225| ≤ (9 / 50 : ℚ) * (k : ℚ) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.familyJCount",
+      "snippet": "(k - 5) / 10 - (k + 12) / 18 + 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Int"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 161,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.familyPairs",
+      "snippet": "let mLo := ((k + 12) / 18).toNat",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Int"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "nat_truncating_sub",
+      "declaration": "Hajari15Cycles.familyPairs",
+      "snippet": "let mHi := ((k - 5) / 10).toNat",
+      "details": [
+        "Int.toNat",
+        "Int.toNat at HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.hajariMap",
+      "details": [
+        "Int.fdiv"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "Hajari15Cycles.hajariMap",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 177,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.main_prop_listed",
+      "snippet": "((matthewsParams k).card : ℤ) = (k ^ 2 - 1) / 4 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Int"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "Hajari15Cycles.main_prop_listed",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 279,
+      "kind": "nat_truncating_sub",
+      "declaration": "Hajari15Cycles.main_prop_sweep_bound",
+      "snippet": "(∃ n < L, Even (orbit k x n) ∧ orbit k x n < 0 ∧ |orbit k x n| < 2 * (k - 1) * k ^ 2) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "division_operator",
+      "declaration": "Hajari15Cycles.matthewsParams",
+      "snippet": "let m := ((k - 1) / 2).toNat",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Int"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "nat_truncating_sub",
+      "declaration": "Hajari15Cycles.matthewsParams",
+      "snippet": "let m := ((k - 1) / 2).toNat",
+      "details": [
+        "Int.toNat",
+        "Int.toNat at HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "Hajari15Cycles.oddCount",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "Hajari15Cycles.parityOf",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 18,
+    "exact_lean_claims": 18,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 18,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "Hajari15Cycles.fdiv_sanity_neg_5544_13": "Eq ((-5544).fdiv 13) (-427)",
+      "Hajari15Cycles.fdiv_sanity_neg_418_13": "Eq ((-418).fdiv 13) (-33)",
+      "Hajari15Cycles.fdiv_sanity_neg_7_2": "Eq ((-7).fdiv 2) (-4)",
+      "Hajari15Cycles.fdiv_sanity_pos_7_2": "Eq (Int.fdiv 7 2) 3",
+      "Hajari15Cycles.familyCount_selected_values": "And (Eq (Hajari15Cycles.familyCountFormula 15) 1)   (And (Eq (Hajari15Cycles.familyCountFormula 45) 8)     (And (Eq (Hajari15Cycles.familyCountFormula 61) 10)       (And (Eq (Hajari15Cycles.familyCountFormula 95) 45)         (And (Eq (Hajari15Cycles.familyCountFormula 101) 36)           (And (Eq (Hajari15Cycles.familyCountFormula 201) 171)             (And (Eq (Hajari15Cycles.familyCountFormula 401) 702)               (Eq (Hajari15Cycles.familyCountFormula 1001) 4356)))))))",
+      "Hajari15Cycles.hajariMap_def": "∀ (k x : Int),   Eq (Hajari15Cycles.hajariMap k x)     (ite (Ne (instHMod.hMod x 2) 0) (instHMul.hMul (instHSub.hSub (instHPow.hPow k 2) 1) x) (x.fdiv k))",
+      "Hajari15Cycles.fdiv_eq_ediv_of_pos": "∀ {x k : Int}, Int.instLTInt.lt 0 k → Eq (x.fdiv k) (instHDiv.hDiv x k)",
+      "Hajari15Cycles.fdiv_eq_iff_of_pos": "∀ {x k q : Int},   Int.instLTInt.lt 0 k →     Iff (Eq (x.fdiv k) q)       (And (Int.instLEInt.le 0 (instHSub.hSub x (instHMul.hMul k q)))         (Int.instLTInt.lt (instHSub.hSub x (instHMul.hMul k q)) k))",
+      "Hajari15Cycles.fdiv_eq_floor_rat": "∀ {x k : Int}, Int.instLTInt.lt 0 k → Eq (x.fdiv k) (Int.floor (instHDiv.hDiv x.cast k.cast))",
+      "Hajari15Cycles.fdiv_linear_add_eq_iff": "∀ {k Q R m : Int},   Int.instLTInt.lt 0 k →     Iff (Eq ((instHAdd.hAdd (instHMul.hMul Q k) R).fdiv k) (instHAdd.hAdd Q m))       (And (Int.instLEInt.le (instHMul.hMul m k) R) (Int.instLTInt.lt R (instHMul.hMul (instHAdd.hAdd m 1) k)))",
+      "Hajari15Cycles.mod_two_ne_zero_iff_odd": "∀ (x : Int), Iff (Ne (instHMod.hMod x 2) 0) (Odd x)",
+      "Hajari15Cycles.mod_two_eq_zero_iff_even": "∀ (x : Int), Iff (Eq (instHMod.hMod x 2) 0) (Even x)",
+      "Hajari15Cycles.hajariMap_of_odd": "∀ {k x : Int}, Odd x → Eq (Hajari15Cycles.hajariMap k x) (instHMul.hMul (instHSub.hSub (instHPow.hPow k 2) 1) x)",
+      "Hajari15Cycles.hajariMap_of_even": "∀ {k x : Int}, Even x → Eq (Hajari15Cycles.hajariMap k x) (x.fdiv k)",
+      "Hajari15Cycles.hajariMap_of_even_eq_ediv": "∀ {k x : Int}, Int.instLTInt.lt 0 k → Even x → Eq (Hajari15Cycles.hajariMap k x) (instHDiv.hDiv x k)",
+      "Hajari15Cycles.hajariMap_of_even_eq": "∀ {k x q : Int},   Int.instLTInt.lt 0 k →     Even x →       Int.instLEInt.le 0 (instHSub.hSub x (instHMul.hMul k q)) →         Int.instLTInt.lt (instHSub.hSub x (instHMul.hMul k q)) k → Eq (Hajari15Cycles.hajariMap k x) q",
+      "Hajari15Cycles.hajariMap_zero": "∀ (k : Int), Eq (Hajari15Cycles.hajariMap k 0) 0",
+      "Hajari15Cycles.fdiv_neg_of_neg": "∀ {k x : Int}, Int.instLTInt.lt 0 k → Int.instLTInt.lt x 0 → Int.instLTInt.lt (x.fdiv k) 0",
+      "Hajari15Cycles.hajariMap_neg_of_neg": "∀ {k x : Int}, Int.instLEInt.le 3 k → Int.instLTInt.lt x 0 → Int.instLTInt.lt (Hajari15Cycles.hajariMap k x) 0",
+      "Hajari15Cycles.fdiv_strict_descent": "∀ {k y : Int},   Int.instLEInt.le 3 k → Int.instLEInt.le y (-2) → And (Int.instLTInt.lt y (y.fdiv k)) (Int.instLTInt.lt (y.fdiv k) 0)",
+      "Hajari15Cycles.hajariMap_even_strict_descent": "∀ {k y : Int},   Int.instLEInt.le 3 k →     Even y →       Int.instLTInt.lt y 0 →         And (Int.instLTInt.lt y (Hajari15Cycles.hajariMap k y)) (Int.instLTInt.lt (Hajari15Cycles.hajariMap k y) 0)",
+      "Hajari15Cycles.hajariMap_even_abs_lt": "∀ {k y : Int},   Int.instLEInt.le 3 k → Even y → Int.instLTInt.lt y 0 → Int.instLTInt.lt (abs (Hajari15Cycles.hajariMap k y)) (abs y)",
+      "Hajari15Cycles.hajariMap_odd_climb": "∀ {k x : Int},   Int.instLEInt.le 3 k →     Odd k →       Odd x →         Int.instLTInt.lt x 0 →           And (Int.instLTInt.lt (Hajari15Cycles.hajariMap k x) x)             (And (Even (Hajari15Cycles.hajariMap k x))               (Int.instLTInt.lt (Hajari15Cycles.hajariMap k (Hajari15Cycles.hajariMap k x)) x))",
+      "Hajari15Cycles.orbit_zero": "∀ (k x : Int), Eq (Hajari15Cycles.orbit k x 0) x",
+      "Hajari15Cycles.orbit_succ": "∀ (k x : Int) (n : Nat),   Eq (Hajari15Cycles.orbit k x (instHAdd.hAdd n 1)) (Hajari15Cycles.hajariMap k (Hajari15Cycles.orbit k x n))",
+      "Hajari15Cycles.orbit_add": "∀ (k x : Int) (m n : Nat),   Eq (Hajari15Cycles.orbit k x (instHAdd.hAdd m n)) (Hajari15Cycles.orbit k (Hajari15Cycles.orbit k x m) n)",
+      "Hajari15Cycles.orbit_neg_of_neg": "∀ {k x : Int},   Int.instLEInt.le 3 k → Int.instLTInt.lt x 0 → ∀ (n : Nat), Int.instLTInt.lt (Hajari15Cycles.orbit k x n) 0",
+      "Hajari15Cycles.mem_cycleSet_self": "∀ {k x : Int} {L : Nat}, instLTNat.lt 0 L → Set.instMembership.mem (Hajari15Cycles.cycleSet k x L) x",
+      "Hajari15Cycles.orbit_mod_eq": "∀ {k x : Int} {L : Nat},   Hajari15Cycles.IsCycle k x L →     ∀ (n : Nat), Eq (Hajari15Cycles.orbit k x n) (Hajari15Cycles.orbit k x (instHMod.hMod n L))",
+      "Hajari15Cycles.orbit_mem_cycleSet": "∀ {k x : Int} {L : Nat},   Hajari15Cycles.IsCycle k x L →     ∀ (n : Nat), Set.instMembership.mem (Hajari15Cycles.cycleSet k x L) (Hajari15Cycles.orbit k x n)",
+      "Hajari15Cycles.isPrimitiveCycle_iff_pairwise_distinct": "∀ {k x : Int} {L : Nat},   Iff (Hajari15Cycles.IsPrimitiveCycle k x L)     (And (instLTNat.lt 0 L)       (And (Eq (Hajari15Cycles.orbit k x L) x)         (∀ (i j : Nat),           instLTNat.lt i L → instLTNat.lt j L → Eq (Hajari15Cycles.orbit k x i) (Hajari15Cycles.orbit k x j) → Eq i j)))",
+      "Hajari15Cycles.primitive_period_dvd": "∀ {k x : Int} {d L : Nat},   Hajari15Cycles.IsPrimitiveCycle k x d → Eq (Hajari15Cycles.orbit k x L) x → Nat.instDvd.dvd d L",
+      "Hajari15Cycles.isPrimitiveCycle_of_mem_cycleSet": "∀ {k x y : Int} {L : Nat},   Hajari15Cycles.IsPrimitiveCycle k x L →     Set.instMembership.mem (Hajari15Cycles.cycleSet k x L) y →       And (Hajari15Cycles.IsPrimitiveCycle k y L) (Eq (Hajari15Cycles.cycleSet k y L) (Hajari15Cycles.cycleSet k x L))",
+      "Hajari15Cycles.primitive_cycles_eq_of_mem": "∀ {k x₁ x₂ z : Int} {L₁ L₂ : Nat},   Hajari15Cycles.IsPrimitiveCycle k x₁ L₁ →     Hajari15Cycles.IsPrimitiveCycle k x₂ L₂ →       Set.instMembership.mem (Hajari15Cycles.cycleSet k x₁ L₁) z →         Set.instMembership.mem (Hajari15Cycles.cycleSet k x₂ L₂) z →           And (Eq L₁ L₂) (Eq (Hajari15Cycles.cycleSet k x₁ L₁) (Hajari15Cycles.cycleSet k x₂ L₂))",
+      "Hajari15Cycles.disjoint_cycleSet_of_period_ne": "∀ {k x₁ x₂ : Int} {L₁ L₂ : Nat},   Hajari15Cycles.IsPrimitiveCycle k x₁ L₁ →     Hajari15Cycles.IsPrimitiveCycle k x₂ L₂ →       Ne L₁ L₂ → Disjoint (Hajari15Cycles.cycleSet k x₁ L₁) (Hajari15Cycles.cycleSet k x₂ L₂)",
+      "Hajari15Cycles.disjoint_cycleSet_of_unique_min_abs": "∀ {k x₁ x₂ : Int} {L₁ L₂ : Nat},   Hajari15Cycles.IsPrimitiveCycle k x₁ L₁ →     Hajari15Cycles.IsPrimitiveCycle k x₂ L₂ →       (∀ (n : Nat),           instLTNat.lt 0 n → instLTNat.lt n L₁ → Int.instLTInt.lt (abs x₁) (abs (Hajari15Cycles.orbit k x₁ n))) →         (∀ (n : Nat),             instLTNat.lt 0 n → instLTNat.lt n L₂ → Int.instLTInt.lt (abs x₂) (abs (Hajari15Cycles.orbit k x₂ n))) →           Ne x₁ x₂ → Disjoint (Hajari15Cycles.cycleSet k x₁ L₁) (Hajari15Cycles.cycleSet k x₂ L₂)",
+      "Hajari15Cycles.parityOf_of_odd": "∀ {x : Int}, Odd x → Eq (Hajari15Cycles.parityOf x) Hajari15Cycles.Parity.O",
+      "Hajari15Cycles.parityOf_of_even": "∀ {x : Int}, Even x → Eq (Hajari15Cycles.parityOf x) Hajari15Cycles.Parity.E",
+      "Hajari15Cycles.isPrimitiveCycle_15_of_parities": "∀ {k x : Int},   Eq (Hajari15Cycles.orbit k x 15) x →     Odd (Hajari15Cycles.orbit k x 0) →       Even (Hajari15Cycles.orbit k x 1) →         Even (Hajari15Cycles.orbit k x 9) → Even (Hajari15Cycles.orbit k x 10) → Hajari15Cycles.IsPrimitiveCycle k x 15",
+      "Hajari15Cycles.oddCount_add_evenCount": "∀ (k x : Int) (L : Nat), Eq (instHAdd.hAdd (Hajari15Cycles.oddCount k x L) (Hajari15Cycles.evenCount k x L)) L",
+      "Hajari15Cycles.matthewsStart_neg": "∀ {k i s : Int},   Int.instLEInt.le 3 k → Hajari15Cycles.IsMatthewsParam k i s → Int.instLTInt.lt (Hajari15Cycles.matthewsStart k i s) 0",
+      "Hajari15Cycles.matthewsStart_odd": "∀ {k i s : Int}, Odd k → Hajari15Cycles.IsMatthewsParam k i s → Odd (Hajari15Cycles.matthewsStart k i s)",
+      "Hajari15Cycles.matthews_step1": "∀ {k i s : Int},   Odd k →     Hajari15Cycles.IsMatthewsParam k i s →       Eq (Hajari15Cycles.hajariMap k (Hajari15Cycles.matthewsStart k i s))         (instHMul.hMul (Int.instNegInt.neg (instHAdd.hAdd (instHMul.hMul k i) (instHMul.hMul 2 s)))           (instHSub.hSub (instHPow.hPow k 2) 1))",
+      "Hajari15Cycles.matthews_step1_even": "∀ {k i s : Int},   Odd k →     Even       (instHMul.hMul (Int.instNegInt.neg (instHAdd.hAdd (instHMul.hMul k i) (instHMul.hMul 2 s)))         (instHSub.hSub (instHPow.hPow k 2) 1))",
+      "Hajari15Cycles.matthews_step2": "∀ {k i s : Int},   Int.instLEInt.le 3 k →     Odd k →       Hajari15Cycles.IsMatthewsParam k i s →         Eq           (Hajari15Cycles.hajariMap k             (instHMul.hMul (Int.instNegInt.neg (instHAdd.hAdd (instHMul.hMul k i) (instHMul.hMul 2 s)))               (instHSub.hSub (instHPow.hPow k 2) 1)))           (instHAdd.hAdd             (instHSub.hSub (instHMul.hMul (Int.instNegInt.neg (instHPow.hPow k 2)) i)               (instHMul.hMul (instHMul.hMul 2 s) k))             i)",
+      "Hajari15Cycles.matthews_step2_even": "∀ {k i s : Int},   Odd k →     Even       (instHAdd.hAdd         (instHSub.hSub (instHMul.hMul (Int.instNegInt.neg (instHPow.hPow k 2)) i) (instHMul.hMul (instHMul.hMul 2 s) k))         i)",
+      "Hajari15Cycles.matthews_step3": "∀ {k i s : Int},   Int.instLEInt.le 3 k →     Odd k →       Hajari15Cycles.IsMatthewsParam k i s →         Eq           (Hajari15Cycles.hajariMap k             (instHAdd.hAdd               (instHSub.hSub (instHMul.hMul (Int.instNegInt.neg (instHPow.hPow k 2)) i)                 (instHMul.hMul (instHMul.hMul 2 s) k))               i))           (Hajari15Cycles.matthewsStart k i s)",
+      "Hajari15Cycles.matthews_isPrimitiveCycle": "∀ {k i s : Int},   Int.instLEInt.le 3 k →     Odd k →       Hajari15Cycles.IsMatthewsParam k i s →         And (Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.matthewsStart k i s) 3)           (Eq (Hajari15Cycles.parityWord k (Hajari15Cycles.matthewsStart k i s) 3) Hajari15Cycles.word3)",
+      "Hajari15Cycles.matthews_unique_odd_mem": "∀ {k i s x : Int},   Int.instLEInt.le 3 k →     Odd k →       Hajari15Cycles.IsMatthewsParam k i s →         Set.instMembership.mem (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i s) 3) x →           Odd x → Eq x (Hajari15Cycles.matthewsStart k i s)",
+      "Hajari15Cycles.matthewsStart_injective": "∀ {k i₁ s₁ i₂ s₂ : Int},   Int.instLEInt.le 3 k →     Hajari15Cycles.IsMatthewsParam k i₁ s₁ →       Hajari15Cycles.IsMatthewsParam k i₂ s₂ →         Eq (Hajari15Cycles.matthewsStart k i₁ s₁) (Hajari15Cycles.matthewsStart k i₂ s₂) → And (Eq i₁ i₂) (Eq s₁ s₂)",
+      "Hajari15Cycles.matthews_pairwise_disjoint": "∀ {k i₁ s₁ i₂ s₂ : Int},   Int.instLEInt.le 3 k →     Odd k →       Hajari15Cycles.IsMatthewsParam k i₁ s₁ →         Hajari15Cycles.IsMatthewsParam k i₂ s₂ →           Ne { fst := i₁, snd := s₁ } { fst := i₂, snd := s₂ } →             Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₁ s₁) 3)               (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₂ s₂) 3)",
+      "Hajari15Cycles.onListedCycle_iff_isListedOdd": "∀ {k x : Int},   Int.instLEInt.le 3 k → Odd k → Odd x → Iff (Hajari15Cycles.OnListedCycle k x) (Hajari15Cycles.IsListedOdd k x)",
+      "Hajari15Cycles.not_onListedCycle_of_primitive_ne_three": "∀ {k x : Int} {L : Nat},   Int.instLEInt.le 3 k → Odd k → Hajari15Cycles.IsPrimitiveCycle k x L → Ne L 3 → Not (Hajari15Cycles.OnListedCycle k x)",
+      "Hajari15Cycles.isListedOdd_neg_iff_ediv": "∀ {k m : Int},   Int.instLEInt.le 3 k →     Iff (Hajari15Cycles.IsListedOdd k (Int.instNegInt.neg m))       (And (Odd (instHDiv.hDiv m k))         (And (Int.instLEInt.le 1 (instHDiv.hDiv m k))           (And (Int.instLEInt.le (instHDiv.hDiv m k) (instHSub.hSub k 2)) (Even (instHMod.hMod m k)))))",
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean": "∀ {k m : Int},   Int.instLEInt.le 3 k →     Odd k →       Odd m →         Iff (Hajari15Cycles.OnListedCycle k (Int.instNegInt.neg m))           (Exists fun i =>             Exists fun r =>               And (Eq m (instHAdd.hAdd (instHMul.hMul k i) r))                 (And (Int.instLEInt.le 0 r)                   (And (Int.instLEInt.le r (instHSub.hSub k 1))                     (And (Odd i)                       (And (Int.instLEInt.le 1 i) (And (Int.instLEInt.le i (instHSub.hSub k 2)) (Even r)))))))",
+      "Hajari15Cycles.mem_matthewsParams_iff": "∀ {k i s : Int},   Int.instLEInt.le 3 k →     Odd k →       Iff (SetLike.instMembership.mem (Hajari15Cycles.matthewsParams k) { fst := i, snd := s })         (Hajari15Cycles.IsMatthewsParam k i s)",
+      "Hajari15Cycles.card_matthewsParams": "∀ {k : Int},   Int.instLEInt.le 3 k →     Odd k →       And (Eq (Hajari15Cycles.matthewsParams k).card.cast (instHDiv.hDiv (instHSub.hSub (instHPow.hPow k 2) 1) 4))         (Eq (instHMul.hMul 4 (Hajari15Cycles.matthewsParams k).card.cast) (instHSub.hSub (instHPow.hPow k 2) 1))",
+      "Hajari15Cycles.prop_listed": "∀ {k : Int},   Int.instLEInt.le 3 k →     Odd k →       And         (∀ (i s : Int),           Hajari15Cycles.IsMatthewsParam k i s →             And (Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.matthewsStart k i s) 3)               (Eq (Hajari15Cycles.parityWord k (Hajari15Cycles.matthewsStart k i s) 3) Hajari15Cycles.word3))         (And           (∀ (i₁ s₁ i₂ s₂ : Int),             Hajari15Cycles.IsMatthewsParam k i₁ s₁ →               Hajari15Cycles.IsMatthewsParam k i₂ s₂ →                 Ne { fst := i₁, snd := s₁ } { fst := i₂, snd := s₂ } →                   Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₁ s₁) 3)                     (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₂ s₂) 3))           (And (Eq (Hajari15Cycles.matthewsParams k).card.cast (instHDiv.hDiv (instHSub.hSub (instHPow.hPow k 2) 1) 4))             (∀ (m : Int),               Int.instLEInt.le 1 m →                 Odd m →                   Iff (Hajari15Cycles.OnListedCycle k (Int.instNegInt.neg m))                     (And (Odd (instHDiv.hDiv m k))                       (And (Int.instLEInt.le 1 (instHDiv.hDiv m k))                         (And (Int.instLEInt.le (instHDiv.hDiv m k) (instHSub.hSub k 2)) (Even (instHMod.hMod m k))))))))",
+      "Hajari15Cycles.k3_pos_orbit_7": "And (Eq (Hajari15Cycles.orbit 3 7 0) 7)   (And (Eq (Hajari15Cycles.orbit 3 7 1) 56)     (And (Eq (Hajari15Cycles.orbit 3 7 2) 18)       (And (Eq (Hajari15Cycles.orbit 3 7 3) 6)         (And (Eq (Hajari15Cycles.orbit 3 7 4) 2)           (And (Eq (Hajari15Cycles.orbit 3 7 5) 0) (Eq (Hajari15Cycles.orbit 3 7 6) 0))))))",
+      "Hajari15Cycles.k3_listed_neg3": "And (Eq (Hajari15Cycles.orbit 3 (-3) 0) (-3))   (And (Eq (Hajari15Cycles.orbit 3 (-3) 1) (-24))     (And (Eq (Hajari15Cycles.orbit 3 (-3) 2) (-8))       (And (Eq (Hajari15Cycles.orbit 3 (-3) 3) (-3)) (Hajari15Cycles.IsPrimitiveCycle 3 (-3) 3))))",
+      "Hajari15Cycles.k3_listed_neg5": "And (Eq (Hajari15Cycles.orbit 3 (-5) 0) (-5))   (And (Eq (Hajari15Cycles.orbit 3 (-5) 1) (-40))     (And (Eq (Hajari15Cycles.orbit 3 (-5) 2) (-14))       (And (Eq (Hajari15Cycles.orbit 3 (-5) 3) (-5)) (Hajari15Cycles.IsPrimitiveCycle 3 (-5) 3))))",
+      "Hajari15Cycles.listed_counts_selected": "And (Eq (Hajari15Cycles.matthewsParams 3).card 2)   (And (Eq (Hajari15Cycles.matthewsParams 13).card 42)     (And (Eq (Hajari15Cycles.matthewsParams 15).card 56) (Eq (Hajari15Cycles.matthewsParams 101).card 2550)))",
+      "Hajari15Cycles.k13_orbit_table": "∀ (n : Fin 16), Eq (Hajari15Cycles.orbit 13 (-33) n.val) (Hajari15Cycles.k13OrbitTable n)",
+      "Hajari15Cycles.k13_division_remainders": "Eq   (List.map     (fun n =>       instHSub.hSub (Hajari15Cycles.orbit 13 (-33) n)         (instHMul.hMul 13 (Hajari15Cycles.orbit 13 (-33) (instHAdd.hAdd n 1))))     (List.cons 1       (List.cons 3         (List.cons 5           (List.cons 7             (List.cons 9 (List.cons 10 (List.cons 11 (List.cons 12 (List.cons 13 (List.cons 14 List.nil)))))))))))   (List.cons 7     (List.cons 11       (List.cons 7         (List.cons 5 (List.cons 0 (List.cons 12 (List.cons 6 (List.cons 4 (List.cons 12 (List.cons 11 List.nil))))))))))",
+      "Hajari15Cycles.k13_parityWord": "And (Eq (Hajari15Cycles.parityWord 13 (-33) 15) Hajari15Cycles.word15)   (And (Eq (Hajari15Cycles.oddCount 13 (-33) 15) 5) (Eq (Hajari15Cycles.evenCount 13 (-33) 15) 10))",
+      "Hajari15Cycles.k13_isPrimitiveCycle": "Hajari15Cycles.IsPrimitiveCycle 13 (-33) 15",
+      "Hajari15Cycles.k13_peak": "And (Eq (Hajari15Cycles.orbit 13 (-33) 9) (-154847784))   (∀ (n : Nat), instLTNat.lt n 15 → Int.instLEInt.le (abs (Hajari15Cycles.orbit 13 (-33) n)) 154847784)",
+      "Hajari15Cycles.k13_unique_min_abs": "∀ (n : Nat), instLTNat.lt 0 n → instLTNat.lt n 15 → Int.instLTInt.lt (abs (-33)) (abs (Hajari15Cycles.orbit 13 (-33) n))",
+      "Hajari15Cycles.k13_not_listed": "And (Not (Hajari15Cycles.OnListedCycle 13 (-33)))   (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle 13 (Hajari15Cycles.orbit 13 (-33) n)))",
+      "Hajari15Cycles.prop_k13": "And (Hajari15Cycles.IsPrimitiveCycle 13 (-33) 15)   (And (Eq (Hajari15Cycles.parityWord 13 (-33) 15) Hajari15Cycles.word15)     (And (Eq (Hajari15Cycles.oddCount 13 (-33) 15) 5)       (And (Eq (Hajari15Cycles.evenCount 13 (-33) 15) 10)         (And (Eq (Hajari15Cycles.orbit 13 (-33) 9) (-154847784))           (And (∀ (n : Nat), instLTNat.lt n 15 → Int.instLEInt.le (abs (Hajari15Cycles.orbit 13 (-33) n)) 154847784)             (And (Eq (Hajari15Cycles.matthewsParams 13).card 42)               (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle 13 (Hajari15Cycles.orbit 13 (-33) n)))))))))",
+      "Hajari15Cycles.k13_refutes_matthews": "Exists fun x =>   And (Int.instLTInt.lt x 0)     (And (Hajari15Cycles.IsPrimitiveCycle 13 x 15)       (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle 13 (Hajari15Cycles.orbit 13 x n))))",
+      "Hajari15Cycles.k13_listed_neg25": "And (Eq (Hajari15Cycles.orbit 13 (-25) 0) (-25))   (And (Eq (Hajari15Cycles.orbit 13 (-25) 1) (-4200))     (And (Eq (Hajari15Cycles.orbit 13 (-25) 2) (-324))       (And (Eq (Hajari15Cycles.orbit 13 (-25) 3) (-25)) (Hajari15Cycles.OnListedCycle 13 (-25)))))",
+      "Hajari15Cycles.k15_orbit_table": "∀ (n : Fin 16), Eq (Hajari15Cycles.orbit 15 (-43) n.val) (Hajari15Cycles.k15OrbitTable n)",
+      "Hajari15Cycles.k15_division_remainders": "Eq   (List.map     (fun n =>       instHSub.hSub (Hajari15Cycles.orbit 15 (-43) n)         (instHMul.hMul 15 (Hajari15Cycles.orbit 15 (-43) (instHAdd.hAdd n 1))))     (List.cons 1       (List.cons 3         (List.cons 5           (List.cons 7             (List.cons 9 (List.cons 10 (List.cons 11 (List.cons 12 (List.cons 13 (List.cons 14 List.nil)))))))))))   (List.cons 13     (List.cons 13       (List.cons 3         (List.cons 5           (List.cons 10 (List.cons 12 (List.cons 12 (List.cons 6 (List.cons 4 (List.cons 13 List.nil))))))))))",
+      "Hajari15Cycles.k15_smallest_family_witness": "And (Hajari15Cycles.IsPrimitiveCycle 15 (-43) 15)   (And (Eq (Hajari15Cycles.parityWord 15 (-43) 15) Hajari15Cycles.word15)     (And (Eq (Hajari15Cycles.orbit 15 (-43) 9) (-479699360))       (And (∀ (n : Nat), instLTNat.lt n 15 → Int.instLEInt.le (abs (Hajari15Cycles.orbit 15 (-43) n)) 479699360)         (And           (∀ (n : Nat),             instLTNat.lt 0 n → instLTNat.lt n 15 → Int.instLTInt.lt (abs (-43)) (abs (Hajari15Cycles.orbit 15 (-43) n)))           (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle 15 (Hajari15Cycles.orbit 15 (-43) n)))))))",
+      "Hajari15Cycles.allTenCarryValues_iff_allTenCarries": "∀ {k j c : Int},   Int.instLTInt.lt 0 k → Iff (Hajari15Cycles.AllTenCarryValues k j c) (Hajari15Cycles.AllTenCarries k j c)",
+      "Hajari15Cycles.allTenCarries_iff_familyParam": "∀ {k j c : Int},   Odd k →     Int.instLEInt.le 1 k →       Odd j →         Even c →           Iff (Hajari15Cycles.AllTenCarries k j c)             (And (Int.instLEInt.le 3 j)               (And (Int.instLEInt.le 2 c)                 (And (Int.instLEInt.le (Int.instMax.max (instHMul.hMul 5 j) (instHAdd.hAdd (instHMul.hMul 5 c) 3)) k)                   (Int.instLEInt.le k (instHSub.hSub (instHMul.hMul 9 j) 4)))))",
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam": "∀ {k j c : Int},   Odd k →     Int.instLEInt.le 1 k →       Odd j → Even c → Iff (Hajari15Cycles.AllTenCarryValues k j c) (Hajari15Cycles.IsFamilyParam k j c)",
+      "Hajari15Cycles.isFamilyParam_k_ge_15": "∀ {k j c : Int}, Hajari15Cycles.IsFamilyParam k j c → Int.instLEInt.le 15 k",
+      "Hajari15Cycles.famPoly_zero": "∀ (k j c : Int),   Eq (Hajari15Cycles.famPoly k j c ⟨0, Hajari15Cycles.famPoly_zero._proof_1⟩) (Hajari15Cycles.familyStart k j c)",
+      "Hajari15Cycles.famPoly_fifteen": "∀ (k j c : Int),   Eq (Hajari15Cycles.famPoly k j c ⟨15, Hajari15Cycles.famPoly_fifteen._proof_1⟩) (Hajari15Cycles.familyStart k j c)",
+      "Hajari15Cycles.famPoly_parities": "∀ {k j c : Int},   Odd k →     Odd j →       Even c →         And (Odd (Hajari15Cycles.famPoly k j c ⟨0, Hajari15Cycles.famPoly_zero._proof_1⟩))           (And (Even (Hajari15Cycles.famPoly k j c ⟨1, Hajari15Cycles.famPoly_parities._proof_1⟩))             (And (Odd (Hajari15Cycles.famPoly k j c ⟨2, Hajari15Cycles.famPoly_parities._proof_2⟩))               (And (Even (Hajari15Cycles.famPoly k j c ⟨3, Hajari15Cycles.famPoly_parities._proof_3⟩))                 (And (Odd (Hajari15Cycles.famPoly k j c ⟨4, Hajari15Cycles.famPoly_parities._proof_4⟩))                   (And (Even (Hajari15Cycles.famPoly k j c ⟨5, Hajari15Cycles.famPoly_parities._proof_5⟩))                     (And (Odd (Hajari15Cycles.famPoly k j c ⟨6, Hajari15Cycles.famPoly_parities._proof_6⟩))                       (And (Even (Hajari15Cycles.famPoly k j c ⟨7, Hajari15Cycles.famPoly_parities._proof_7⟩))                         (And (Odd (Hajari15Cycles.famPoly k j c ⟨8, Hajari15Cycles.famPoly_parities._proof_8⟩))                           (And (Even (Hajari15Cycles.famPoly k j c ⟨9, Hajari15Cycles.famPoly_parities._proof_9⟩))                             (And (Even (Hajari15Cycles.famPoly k j c ⟨10, Hajari15Cycles.famPoly_parities._proof_10⟩))                               (And (Even (Hajari15Cycles.famPoly k j c ⟨11, Hajari15Cycles.famPoly_parities._proof_11⟩))                                 (And                                   (Even (Hajari15Cycles.famPoly k j c ⟨12, Hajari15Cycles.famPoly_parities._proof_12⟩))                                   (And                                     (Even                                       (Hajari15Cycles.famPoly k j c ⟨13, Hajari15Cycles.famPoly_parities._proof_13⟩))                                     (Even                                       (Hajari15Cycles.famPoly k j c                                         ⟨14, Hajari15Cycles.famPoly_parities._proof_14⟩)))))))))))))))",
+      "Hajari15Cycles.family_orbit_eq_famPoly": "∀ {k j c : Int},   Hajari15Cycles.IsFamilyParam k j c →     ∀ (n : Fin 16),       Eq (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n.val) (Hajari15Cycles.famPoly k j c n)",
+      "Hajari15Cycles.family_returns_and_parityWord": "∀ {k j c : Int},   Hajari15Cycles.IsFamilyParam k j c →     And (Eq (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) 15) (Hajari15Cycles.familyStart k j c))       (Eq (Hajari15Cycles.parityWord k (Hajari15Cycles.familyStart k j c) 15) Hajari15Cycles.word15)",
+      "Hajari15Cycles.family_isPrimitiveCycle": "∀ {k j c : Int},   Hajari15Cycles.IsFamilyParam k j c → Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.familyStart k j c) 15",
+      "Hajari15Cycles.family_not_onListedCycle": "∀ {k j c : Int},   Hajari15Cycles.IsFamilyParam k j c →     ∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n))",
+      "Hajari15Cycles.familyStart_lt_neg_two": "∀ {k j c : Int}, Hajari15Cycles.IsFamilyParam k j c → Int.instLTInt.lt (Hajari15Cycles.familyStart k j c) (-2)",
+      "Hajari15Cycles.family_strict_min_abs": "∀ {k j c : Int},   Hajari15Cycles.IsFamilyParam k j c →     ∀ (n : Nat),       instLTNat.lt 0 n →         instLTNat.lt n 15 →           Int.instLTInt.lt (abs (Hajari15Cycles.familyStart k j c))             (abs (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n))",
+      "Hajari15Cycles.familyStart_injective": "∀ {k j₁ c₁ j₂ c₂ : Int},   Hajari15Cycles.IsFamilyParam k j₁ c₁ →     Hajari15Cycles.IsFamilyParam k j₂ c₂ →       Eq (Hajari15Cycles.familyStart k j₁ c₁) (Hajari15Cycles.familyStart k j₂ c₂) → And (Eq j₁ j₂) (Eq c₁ c₂)",
+      "Hajari15Cycles.family_pairwise_disjoint": "∀ {k j₁ c₁ j₂ c₂ : Int},   Hajari15Cycles.IsFamilyParam k j₁ c₁ →     Hajari15Cycles.IsFamilyParam k j₂ c₂ →       Ne { fst := j₁, snd := c₁ } { fst := j₂, snd := c₂ } →         Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₁ c₁) 15)           (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₂ c₂) 15)",
+      "Hajari15Cycles.int_ceil_sub5_div18": "∀ (k : Int), Eq (instHDiv.hDiv (instHAdd.hAdd k 12) 18) (Int.ceil (instHDiv.hDiv (instHSub.hSub k.cast 5) 18))",
+      "Hajari15Cycles.familyCountFormula_eq_rat_floor_ceil": "∀ (k : Int),   Eq (Hajari15Cycles.familyCountFormula k)     (instHMul.hMul       (instHAdd.hAdd         (instHSub.hSub (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 5) 10))           (Int.ceil (instHDiv.hDiv (instHSub.hSub k.cast 5) 18)))         1)       (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 3) 10)))",
+      "Hajari15Cycles.family_window_gap": "∀ {j : Int},   Int.instLEInt.le 3 j →     Int.instLEInt.le (instHSub.hSub (instHMul.hMul 5 (instHAdd.hAdd j 2)) (instHSub.hSub (instHMul.hMul 9 j) 4)) 2",
+      "Hajari15Cycles.familyCountFormula_pos": "∀ {k : Int},   Int.instLEInt.le 15 k →     Odd k →       And (Int.instLEInt.le 1 (Hajari15Cycles.familyJCount k))         (And (Int.instLEInt.le 1 (Hajari15Cycles.familyCCount k))           (Int.instLEInt.le 1 (Hajari15Cycles.familyCountFormula k)))",
+      "Hajari15Cycles.mem_familyPairs_iff": "∀ {k j c : Int},   Int.instLEInt.le 15 k →     Odd k →       Iff (SetLike.instMembership.mem (Hajari15Cycles.familyPairs k) { fst := j, snd := c })         (Hajari15Cycles.IsFamilyParam k j c)",
+      "Hajari15Cycles.card_familyPairs": "∀ {k : Int},   Int.instLEInt.le 15 k →     Odd k →       And (Eq (Hajari15Cycles.familyPairs k).card.cast (Hajari15Cycles.familyCountFormula k))         (And           (Eq (Hajari15Cycles.familyPairs k).card.cast             (instHMul.hMul               (instHAdd.hAdd                 (instHSub.hSub (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 5) 10))                   (Int.ceil (instHDiv.hDiv (instHSub.hSub k.cast 5) 18)))                 1)               (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 3) 10))))           (instLENat.le 1 (Hajari15Cycles.familyPairs k).card))",
+      "Hajari15Cycles.familyCount_quadratic_error": "∀ {k : Int},   Int.instLEInt.le 15 k →     Odd k →       And         (Rat.instLE.le           (abs (instHSub.hSub (Hajari15Cycles.familyPairs k).card.cast (instHDiv.hDiv (instHPow.hPow k.cast 2) 225)))           (instHMul.hMul (9 / 50) k.cast))         (Int.instLEInt.le           (abs (instHSub.hSub (instHMul.hMul 225 (Hajari15Cycles.familyPairs k).card.cast) (instHPow.hPow k 2)))           (instHMul.hMul 41 k))",
+      "Hajari15Cycles.familyCount_asymptotic_ratio": "∀ (ε : Rat),   Rat.instLT.lt 0 ε →     Exists fun K =>       ∀ (k : Int),         Int.instLEInt.le K k →           Odd k →             Rat.instLT.lt               (abs                 (instHSub.hSub (instHDiv.hDiv (Hajari15Cycles.familyPairs k).card.cast (instHPow.hPow k.cast 2))                   (1 / 225)))               ε",
+      "Hajari15Cycles.matthews_incomplete_all_odd_ge_13": "∀ {k : Int},   Int.instLEInt.le 13 k →     Odd k →       Exists fun x =>         And (Int.instLTInt.lt x 0)           (And (Hajari15Cycles.IsPrimitiveCycle k x 15)             (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k x n))))",
+      "Hajari15Cycles.thm_family": "And   (∀ (k j c : Int),     Odd k →       Int.instLEInt.le 1 k →         Odd j → Even c → Iff (Hajari15Cycles.AllTenCarryValues k j c) (Hajari15Cycles.IsFamilyParam k j c))   (And     (∀ (k j c : Int),       Hajari15Cycles.IsFamilyParam k j c →         And           (∀ (n : Fin 16),             Eq (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n.val) (Hajari15Cycles.famPoly k j c n))           (And (Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.familyStart k j c) 15)             (And (Eq (Hajari15Cycles.parityWord k (Hajari15Cycles.familyStart k j c) 15) Hajari15Cycles.word15)               (And                 (∀ (n : Nat),                   instLTNat.lt 0 n →                     instLTNat.lt n 15 →                       Int.instLTInt.lt (abs (Hajari15Cycles.familyStart k j c))                         (abs (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n)))                 (∀ (n : Nat),                   Not                     (Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n)))))))     (And       (∀ (k j₁ c₁ j₂ c₂ : Int),         Hajari15Cycles.IsFamilyParam k j₁ c₁ →           Hajari15Cycles.IsFamilyParam k j₂ c₂ →             Ne { fst := j₁, snd := c₁ } { fst := j₂, snd := c₂ } →               Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₁ c₁) 15)                 (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₂ c₂) 15))       (∀ (k : Int),         Int.instLEInt.le 15 k →           Odd k →             And               (Eq (Hajari15Cycles.familyPairs k).card.cast                 (instHMul.hMul                   (instHAdd.hAdd                     (instHSub.hSub (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 5) 10))                       (Int.ceil (instHDiv.hDiv (instHSub.hSub k.cast 5) 18)))                     1)                   (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 3) 10))))               (And (instLENat.le 1 (Hajari15Cycles.familyPairs k).card)                 (Rat.instLE.le                   (abs                     (instHSub.hSub (Hajari15Cycles.familyPairs k).card.cast                       (instHDiv.hDiv (instHPow.hPow k.cast 2) 225)))                   (instHMul.hMul (9 / 50) k.cast))))))",
+      "Hajari15Cycles.prod_div_telescope": "∀ {u : Nat → Rat} (L : Nat),   (∀ (n : Nat), instLENat.le n L → Ne (u n) 0) →     Eq ((Finset.range L).prod fun n => instHDiv.hDiv (u (instHAdd.hAdd n 1)) (u n)) (instHDiv.hDiv (u L) (u 0))",
+      "Hajari15Cycles.step_ratio_odd": "∀ {k z : Int},   Odd z →     Int.instLTInt.lt z 0 →       Eq (instHDiv.hDiv (Int.instNegInt.neg (Hajari15Cycles.hajariMap k z)).cast (Int.instNegInt.neg z).cast)         (instHSub.hSub (instHPow.hPow k 2) 1).cast",
+      "Hajari15Cycles.step_ratio_even_le": "∀ {k y M : Int},   Int.instLEInt.le 3 k →     Even y →       Int.instLTInt.lt y 0 →         Int.instLTInt.lt 0 M →           Int.instLEInt.le M (Int.instNegInt.neg y) →             Rat.instLE.le               (instHDiv.hDiv (Int.instNegInt.neg (Hajari15Cycles.hajariMap k y)).cast (Int.instNegInt.neg y).cast)               (instHMul.hMul (instHDiv.hDiv 1 k.cast) (instHAdd.hAdd 1 (instHDiv.hDiv (instHSub.hSub k 1).cast M.cast)))",
+      "Hajari15Cycles.base_sq_lt_ratio": "∀ {k : Int},   Int.instLEInt.le 3 k →     Rat.instLT.lt       (instHPow.hPow         (instHDiv.hDiv (instHAdd.hAdd (instHMul.hMul 2 (instHPow.hPow k.cast 2)) 1)           (instHMul.hMul 2 (instHPow.hPow k.cast 2)))         2)       (instHDiv.hDiv (instHPow.hPow k.cast 2) (instHSub.hSub (instHPow.hPow k.cast 2) 1))",
+      "Hajari15Cycles.prop_sweep_bound": "∀ {k x : Int} {L : Nat},   Int.instLEInt.le 3 k →     Int.instLTInt.lt x 0 →       Hajari15Cycles.IsCycle k x L →         instLENat.le 1 (Hajari15Cycles.oddCount k x L) →           instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount k x L)) (Hajari15Cycles.evenCount k x L) →             Exists fun n =>               And (instLTNat.lt n L)                 (And (Even (Hajari15Cycles.orbit k x n))                   (And (Int.instLTInt.lt (Hajari15Cycles.orbit k x n) 0)                     (Int.instLTInt.lt (abs (Hajari15Cycles.orbit k x n))                       (instHMul.hMul (instHMul.hMul 2 (instHSub.hSub k 1)) (instHPow.hPow k 2)))))",
+      "Hajari15Cycles.prop_sweep_bound_odd": "∀ {k x : Int} {L : Nat},   Int.instLEInt.le 3 k →     Int.instLTInt.lt x 0 →       Hajari15Cycles.IsCycle k x L →         instLENat.le 1 (Hajari15Cycles.oddCount k x L) →           instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount k x L)) (Hajari15Cycles.evenCount k x L) →             Exists fun z =>               And (Set.instMembership.mem (Hajari15Cycles.cycleSet k x L) z)                 (And (Odd z)                   (And (Int.instLTInt.lt z 0)                     (Int.instLTInt.lt (abs z) (instHMul.hMul (instHMul.hMul 2 (instHSub.hSub k 1)) k))))",
+      "Hajari15Cycles.hajariMap_neg_nat": "∀ {k : Nat},   instLENat.le 1 k →     ∀ (n : Nat),       Eq (Hajari15Cycles.hajariMap k.cast (Int.instNegInt.neg n.cast))         (Int.instNegInt.neg (Hajari15Cycles.negStep k n).cast)",
+      "Hajari15Cycles.orbit_neg_nat": "∀ {k : Nat},   instLENat.le 1 k →     ∀ (n t : Nat),       Eq (Hajari15Cycles.orbit k.cast (Int.instNegInt.neg n.cast) t)         (Int.instNegInt.neg (Nat.iterate (Hajari15Cycles.negStep k) t n).cast)",
+      "Hajari15Cycles.isListedNat_sound": "∀ {k m : Nat},   instLENat.le 3 k →     Odd k.cast →       Eq (Hajari15Cycles.isListedNat k m) Bool.true → Hajari15Cycles.OnListedCycle k.cast (Int.instNegInt.neg m.cast)",
+      "Hajari15Cycles.runPow2_sound": "∀ (k : Nat) (extra : List Nat) (m e cur : Nat),   Hajari15Cycles.runPow2.match_1 (fun x => Prop) (Hajari15Cycles.runPow2 k extra m e cur)     (fun _ =>       Exists fun t => Eq (Hajari15Cycles.stopCond k extra m (Nat.iterate (Hajari15Cycles.negStep k) t cur)) Bool.true)     fun nxt => Exists fun t => Eq (Nat.iterate (Hajari15Cycles.negStep k) t cur) nxt",
+      "Hajari15Cycles.checkOddRange_sound": "∀ (k : Nat) (extra : List Nat) (e count d lo : Nat),   Eq (Hajari15Cycles.checkOddRange k extra e count d lo) Bool.true →     ∀ (i : Nat),       instLENat.le lo i →         instLTNat.lt i (instHAdd.hAdd lo (instHPow.hPow 2 d)) →           instLTNat.lt i count →             Eq               (Hajari15Cycles.runPow2 k extra (instHAdd.hAdd (instHMul.hMul 2 i) 1) e                   (instHAdd.hAdd (instHMul.hMul 2 i) 1)).isNone               Bool.true",
+      "Hajari15Cycles.cycle_hits_listed_or_extra_of_checkOddRange": "∀ {k : Nat} {extra : List Nat} {e count d : Nat},   instLENat.le 3 k →     Odd k.cast →       instLENat.le count (instHPow.hPow 2 d) →         Eq (Hajari15Cycles.checkOddRange k extra e count d 0) Bool.true →           ∀ {x : Int} {L : Nat},             Hajari15Cycles.IsCycle k.cast x L →               ∀ (m : Nat),                 instLTNat.lt m (instHMul.hMul 2 count) →                   Eq (instHMod.hMod m 2) 1 →                     Set.instMembership.mem (Hajari15Cycles.cycleSet k.cast x L) (Int.instNegInt.neg m.cast) →                       Or                         (Exists fun y =>                           And (Set.instMembership.mem (Hajari15Cycles.cycleSet k.cast x L) y)                             (Hajari15Cycles.OnListedCycle k.cast y))                         (Exists fun c =>                           And (List.instMembership.mem extra c)                             (Set.instMembership.mem (Hajari15Cycles.cycleSet k.cast x L) (Int.instNegInt.neg c.cast)))",
+      "Hajari15Cycles.classify_balanced_cycles_of_checkOddRange": "∀ {k : Nat} {extra : List Nat} {e d : Nat},   instLENat.le 3 k →     Odd k.cast →       instLENat.le (instHMul.hMul (instHSub.hSub k 1) k) (instHPow.hPow 2 d) →         Eq (Hajari15Cycles.checkOddRange k extra e (instHMul.hMul (instHSub.hSub k 1) k) d 0) Bool.true →           ∀ {x : Int} {L : Nat},             Int.instLTInt.lt x 0 →               Hajari15Cycles.IsPrimitiveCycle k.cast x L →                 instLENat.le 1 (Hajari15Cycles.oddCount k.cast x L) →                   instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount k.cast x L))                       (Hajari15Cycles.evenCount k.cast x L) →                     Or (Hajari15Cycles.OnListedCycle k.cast x)                       (Exists fun c =>                         And (List.instMembership.mem extra c)                           (Set.instMembership.mem (Hajari15Cycles.cycleSet k.cast x L) (Int.instNegInt.neg c.cast)))",
+      "Hajari15Cycles.sweep_k3_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 3 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 3 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 3 x L)) (Hajari15Cycles.evenCount 3 x L) →           Hajari15Cycles.OnListedCycle 3 x",
+      "Hajari15Cycles.sweep_k5_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 5 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 5 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 5 x L)) (Hajari15Cycles.evenCount 5 x L) →           Hajari15Cycles.OnListedCycle 5 x",
+      "Hajari15Cycles.sweep_k7_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 7 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 7 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 7 x L)) (Hajari15Cycles.evenCount 7 x L) →           Hajari15Cycles.OnListedCycle 7 x",
+      "Hajari15Cycles.sweep_k9_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 9 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 9 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 9 x L)) (Hajari15Cycles.evenCount 9 x L) →           Hajari15Cycles.OnListedCycle 9 x",
+      "Hajari15Cycles.sweep_k11_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 11 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 11 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 11 x L)) (Hajari15Cycles.evenCount 11 x L) →           Hajari15Cycles.OnListedCycle 11 x",
+      "Hajari15Cycles.sweep_k13_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 13 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 13 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 13 x L)) (Hajari15Cycles.evenCount 13 x L) →           Or (Hajari15Cycles.OnListedCycle 13 x)             (And (Eq L 15) (Eq (Hajari15Cycles.cycleSet 13 x L) (Hajari15Cycles.cycleSet 13 (-33) 15)))",
+      "Hajari15Cycles.sweep_k15_complete": "∀ {x : Int} {L : Nat},   Int.instLTInt.lt x 0 →     Hajari15Cycles.IsPrimitiveCycle 15 x L →       instLENat.le 1 (Hajari15Cycles.oddCount 15 x L) →         instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 15 x L)) (Hajari15Cycles.evenCount 15 x L) →           Or (Hajari15Cycles.OnListedCycle 15 x)             (And (Eq L 15) (Eq (Hajari15Cycles.cycleSet 15 x L) (Hajari15Cycles.cycleSet 15 (-43) 15)))",
+      "Hajari15Cycles.small_moduli_threshold_classification": "And   (∀ (k : Int),     SetLike.instMembership.mem         (Finset.instInsert.insert 3           (Finset.instInsert.insert 5             (Finset.instInsert.insert 7 (Finset.instInsert.insert 9 (Finset.instSingleton.singleton 11)))))         k →       ∀ (x : Int) (L : Nat),         Int.instLTInt.lt x 0 →           Hajari15Cycles.IsPrimitiveCycle k x L →             instLENat.le 1 (Hajari15Cycles.oddCount k x L) →               instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount k x L)) (Hajari15Cycles.evenCount k x L) →                 Hajari15Cycles.OnListedCycle k x)   (And     (∀ (x : Int) (L : Nat),       Int.instLTInt.lt x 0 →         Hajari15Cycles.IsPrimitiveCycle 13 x L →           instLENat.le 1 (Hajari15Cycles.oddCount 13 x L) →             instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 13 x L)) (Hajari15Cycles.evenCount 13 x L) →               Or (Hajari15Cycles.OnListedCycle 13 x)                 (And (Eq L 15) (Eq (Hajari15Cycles.cycleSet 13 x L) (Hajari15Cycles.cycleSet 13 (-33) 15))))     (∀ (x : Int) (L : Nat),       Int.instLTInt.lt x 0 →         Hajari15Cycles.IsPrimitiveCycle 15 x L →           instLENat.le 1 (Hajari15Cycles.oddCount 15 x L) →             instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 15 x L)) (Hajari15Cycles.evenCount 15 x L) →               Or (Hajari15Cycles.OnListedCycle 15 x)                 (And (Eq L 15) (Eq (Hajari15Cycles.cycleSet 15 x L) (Hajari15Cycles.cycleSet 15 (-43) 15)))))",
+      "Hajari15Cycles.main_prop_listed": "∀ {k : Int},   Int.instLEInt.le 3 k →     Odd k →       And         (∀ (i s : Int),           Hajari15Cycles.IsMatthewsParam k i s →             And (Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.matthewsStart k i s) 3)               (Eq (Hajari15Cycles.parityWord k (Hajari15Cycles.matthewsStart k i s) 3) Hajari15Cycles.word3))         (And           (∀ (i₁ s₁ i₂ s₂ : Int),             Hajari15Cycles.IsMatthewsParam k i₁ s₁ →               Hajari15Cycles.IsMatthewsParam k i₂ s₂ →                 Ne { fst := i₁, snd := s₁ } { fst := i₂, snd := s₂ } →                   Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₁ s₁) 3)                     (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₂ s₂) 3))           (And (Eq (Hajari15Cycles.matthewsParams k).card.cast (instHDiv.hDiv (instHSub.hSub (instHPow.hPow k 2) 1) 4))             (∀ (m : Int),               Int.instLEInt.le 1 m →                 Odd m →                   Iff (Hajari15Cycles.OnListedCycle k (Int.instNegInt.neg m))                     (And (Odd (instHDiv.hDiv m k))                       (And (Int.instLEInt.le 1 (instHDiv.hDiv m k))                         (And (Int.instLEInt.le (instHDiv.hDiv m k) (instHSub.hSub k 2)) (Even (instHMod.hMod m k))))))))",
+      "Hajari15Cycles.main_prop_k13": "And (Hajari15Cycles.IsPrimitiveCycle 13 (-33) 15)   (And (Eq (Hajari15Cycles.parityWord 13 (-33) 15) Hajari15Cycles.word15)     (And (Eq (Hajari15Cycles.oddCount 13 (-33) 15) 5)       (And (Eq (Hajari15Cycles.evenCount 13 (-33) 15) 10)         (And (Eq (Hajari15Cycles.orbit 13 (-33) 9) (-154847784))           (And (∀ (n : Nat), instLTNat.lt n 15 → Int.instLEInt.le (abs (Hajari15Cycles.orbit 13 (-33) n)) 154847784)             (And (Eq (Hajari15Cycles.matthewsParams 13).card 42)               (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle 13 (Hajari15Cycles.orbit 13 (-33) n)))))))))",
+      "Hajari15Cycles.main_thm_family": "And   (∀ (k j c : Int),     Odd k →       Int.instLEInt.le 1 k →         Odd j → Even c → Iff (Hajari15Cycles.AllTenCarryValues k j c) (Hajari15Cycles.IsFamilyParam k j c))   (And     (∀ (k j c : Int),       Hajari15Cycles.IsFamilyParam k j c →         And           (∀ (n : Fin 16),             Eq (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n.val) (Hajari15Cycles.famPoly k j c n))           (And (Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.familyStart k j c) 15)             (And (Eq (Hajari15Cycles.parityWord k (Hajari15Cycles.familyStart k j c) 15) Hajari15Cycles.word15)               (And                 (∀ (n : Nat),                   instLTNat.lt 0 n →                     instLTNat.lt n 15 →                       Int.instLTInt.lt (abs (Hajari15Cycles.familyStart k j c))                         (abs (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n)))                 (∀ (n : Nat),                   Not                     (Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n)))))))     (And       (∀ (k j₁ c₁ j₂ c₂ : Int),         Hajari15Cycles.IsFamilyParam k j₁ c₁ →           Hajari15Cycles.IsFamilyParam k j₂ c₂ →             Ne { fst := j₁, snd := c₁ } { fst := j₂, snd := c₂ } →               Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₁ c₁) 15)                 (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₂ c₂) 15))       (∀ (k : Int),         Int.instLEInt.le 15 k →           Odd k →             And               (Eq (Hajari15Cycles.familyPairs k).card.cast                 (instHMul.hMul                   (instHAdd.hAdd                     (instHSub.hSub (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 5) 10))                       (Int.ceil (instHDiv.hDiv (instHSub.hSub k.cast 5) 18)))                     1)                   (Int.floor (instHDiv.hDiv (instHSub.hSub k.cast 3) 10))))               (And (instLENat.le 1 (Hajari15Cycles.familyPairs k).card)                 (Rat.instLE.le                   (abs                     (instHSub.hSub (Hajari15Cycles.familyPairs k).card.cast                       (instHDiv.hDiv (instHPow.hPow k.cast 2) 225)))                   (instHMul.hMul (9 / 50) k.cast))))))",
+      "Hajari15Cycles.main_prop_sweep_bound": "∀ {k x : Int} {L : Nat},   Int.instLEInt.le 3 k →     Int.instLTInt.lt x 0 →       Hajari15Cycles.IsCycle k x L →         instLENat.le 1 (Hajari15Cycles.oddCount k x L) →           instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount k x L)) (Hajari15Cycles.evenCount k x L) →             And               (Exists fun n =>                 And (instLTNat.lt n L)                   (And (Even (Hajari15Cycles.orbit k x n))                     (And (Int.instLTInt.lt (Hajari15Cycles.orbit k x n) 0)                       (Int.instLTInt.lt (abs (Hajari15Cycles.orbit k x n))                         (instHMul.hMul (instHMul.hMul 2 (instHSub.hSub k 1)) (instHPow.hPow k 2))))))               (Exists fun z =>                 And (Set.instMembership.mem (Hajari15Cycles.cycleSet k x L) z)                   (And (Odd z)                     (And (Int.instLTInt.lt z 0)                       (Int.instLTInt.lt (abs z) (instHMul.hMul (instHMul.hMul 2 (instHSub.hSub k 1)) k)))))",
+      "Hajari15Cycles.main_threshold_and_incompleteness": "And   (∀ (k : Int),     SetLike.instMembership.mem         (Finset.instInsert.insert 3           (Finset.instInsert.insert 5             (Finset.instInsert.insert 7 (Finset.instInsert.insert 9 (Finset.instSingleton.singleton 11)))))         k →       ∀ (x : Int) (L : Nat),         Int.instLTInt.lt x 0 →           Hajari15Cycles.IsPrimitiveCycle k x L →             instLENat.le 1 (Hajari15Cycles.oddCount k x L) →               instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount k x L)) (Hajari15Cycles.evenCount k x L) →                 Hajari15Cycles.OnListedCycle k x)   (And     (∀ (x : Int) (L : Nat),       Int.instLTInt.lt x 0 →         Hajari15Cycles.IsPrimitiveCycle 13 x L →           instLENat.le 1 (Hajari15Cycles.oddCount 13 x L) →             instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 13 x L)) (Hajari15Cycles.evenCount 13 x L) →               Or (Hajari15Cycles.OnListedCycle 13 x)                 (And (Eq L 15) (Eq (Hajari15Cycles.cycleSet 13 x L) (Hajari15Cycles.cycleSet 13 (-33) 15))))     (And       (∀ (x : Int) (L : Nat),         Int.instLTInt.lt x 0 →           Hajari15Cycles.IsPrimitiveCycle 15 x L →             instLENat.le 1 (Hajari15Cycles.oddCount 15 x L) →               instLENat.le (instHMul.hMul 2 (Hajari15Cycles.oddCount 15 x L)) (Hajari15Cycles.evenCount 15 x L) →                 Or (Hajari15Cycles.OnListedCycle 15 x)                   (And (Eq L 15) (Eq (Hajari15Cycles.cycleSet 15 x L) (Hajari15Cycles.cycleSet 15 (-43) 15))))       (∀ (k : Int),         Int.instLEInt.le 13 k →           Odd k →             Exists fun x =>               And (Int.instLTInt.lt x 0)                 (And (Hajari15Cycles.IsPrimitiveCycle k x 15)                   (∀ (n : Nat), Not (Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k x n)))))))"
+    },
+    "trusted_definition_surface": [
+      "Hajari15Cycles.AllTenCarries (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.AllTenCarryValues (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.IsCycle (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.IsFamilyParam (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.IsListedOdd (Hajari15Cycles.ListedCycles)",
+      "Hajari15Cycles.IsMatthewsParam (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.IsPrimitiveCycle (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.OnListedCycle (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.Parity (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.Parity.E (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.Parity.O (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.checkOddRange (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.checkOddRange._f (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.cycleSet (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.evenCount (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.famPoly (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly._proof_4 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly.match_1 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_fifteen._proof_1 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_1 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_10 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_11 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_12 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_13 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_14 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_2 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_3 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_4 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_5 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_6 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_7 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_8 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_parities._proof_9 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.famPoly_zero._proof_1 (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.familyCCount (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.familyCountFormula (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.familyJCount (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.familyPairs (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.familyStart (Hajari15Cycles.QuadraticFamily)",
+      "Hajari15Cycles.hajariMap (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.isListedNat (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.k13OrbitTable (Hajari15Cycles.CounterexampleK13)",
+      "Hajari15Cycles.k13OrbitTable._proof_4 (Hajari15Cycles.CounterexampleK13)",
+      "Hajari15Cycles.k13OrbitTable.match_1 (Hajari15Cycles.CounterexampleK13)",
+      "Hajari15Cycles.k15OrbitTable (Hajari15Cycles.CounterexampleK13)",
+      "Hajari15Cycles.matthewsParams (Hajari15Cycles.ListedCycles)",
+      "Hajari15Cycles.matthewsStart (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.negStep (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.oddCount (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.orbit (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.parityOf (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.parityWord (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.runPow2 (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.runPow2._f (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.runPow2.match_1 (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.runPow2.match_3 (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.stopCond (Hajari15Cycles.SmallModuliSweeps)",
+      "Hajari15Cycles.word15 (Hajari15Cycles.Defs)",
+      "Hajari15Cycles.word3 (Hajari15Cycles.Defs)"
+    ],
+    "custom_definition_count": 59,
+    "spec_comparator_checked": 44,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "Hajari15Cycles.main_prop_listed": "∀ {k : ℤ}, 3 ≤ k → Odd k → (∀ (i s : ℤ), Hajari15Cycles.IsMatthewsParam k i s → Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.matthewsStart k i s) 3 ∧ Hajari15Cycles.parityWord k (Hajari15Cycles.matthewsStart k i s) 3 = Hajari15Cycles.word3) ∧ (∀ (i₁ s₁ i₂ s₂ : ℤ), Hajari15Cycles.IsMatthewsParam k i₁ s₁ → Hajari15Cycles.IsMatthewsParam k i₂ s₂ → (i₁, s₁) ≠ (i₂, s₂) → Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₁ s₁) 3) (Hajari15Cycles.cycleSet k (Hajari15Cycles.matthewsStart k i₂ s₂) 3)) ∧ ↑(Hajari15Cycles.matthewsParams k).card = (k ^ 2 - 1) / 4 ∧ ∀ (m : ℤ), 1 ≤ m → Odd m → (Hajari15Cycles.OnListedCycle k (-m) ↔ Odd (m / k) ∧ 1 ≤ m / k ∧ m / k ≤ k - 2 ∧ Even (m % k))",
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean": "∀ {k m : ℤ}, 3 ≤ k → Odd k → Odd m → (Hajari15Cycles.OnListedCycle k (-m) ↔ ∃ (i : ℤ) (r : ℤ), m = k * i + r ∧ 0 ≤ r ∧ r ≤ k - 1 ∧ Odd i ∧ 1 ≤ i ∧ i ≤ k - 2 ∧ Even r)",
+      "Hajari15Cycles.main_prop_k13": "Hajari15Cycles.IsPrimitiveCycle 13 (-33) 15 ∧ Hajari15Cycles.parityWord 13 (-33) 15 = Hajari15Cycles.word15 ∧ Hajari15Cycles.oddCount 13 (-33) 15 = 5 ∧ Hajari15Cycles.evenCount 13 (-33) 15 = 10 ∧ Hajari15Cycles.orbit 13 (-33) 9 = -154847784 ∧ (∀ n < 15, |Hajari15Cycles.orbit 13 (-33) n| ≤ 154847784) ∧ (Hajari15Cycles.matthewsParams 13).card = 42 ∧ ∀ (n : ℕ), ¬Hajari15Cycles.OnListedCycle 13 (Hajari15Cycles.orbit 13 (-33) n)",
+      "Hajari15Cycles.k13_unique_min_abs": "∀ (n : ℕ), 0 < n → n < 15 → |(-33)| < |Hajari15Cycles.orbit 13 (-33) n|",
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam": "∀ {k j c : ℤ}, Odd k → 1 ≤ k → Odd j → Even c → (Hajari15Cycles.AllTenCarryValues k j c ↔ Hajari15Cycles.IsFamilyParam k j c)",
+      "Hajari15Cycles.allTenCarries_iff_familyParam": "∀ {k j c : ℤ}, Odd k → 1 ≤ k → Odd j → Even c → (Hajari15Cycles.AllTenCarries k j c ↔ 3 ≤ j ∧ 2 ≤ c ∧ max (5 * j) (5 * c + 3) ≤ k ∧ k ≤ 9 * j - 4)",
+      "Hajari15Cycles.family_returns_and_parityWord": "∀ {k j c : ℤ}, Hajari15Cycles.IsFamilyParam k j c → Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) 15 = Hajari15Cycles.familyStart k j c ∧ Hajari15Cycles.parityWord k (Hajari15Cycles.familyStart k j c) 15 = Hajari15Cycles.word15",
+      "Hajari15Cycles.family_isPrimitiveCycle": "∀ {k j c : ℤ}, Hajari15Cycles.IsFamilyParam k j c → Hajari15Cycles.IsPrimitiveCycle k (Hajari15Cycles.familyStart k j c) 15",
+      "Hajari15Cycles.family_strict_min_abs": "∀ {k j c : ℤ}, Hajari15Cycles.IsFamilyParam k j c → ∀ (n : ℕ), 0 < n → n < 15 → |Hajari15Cycles.familyStart k j c| < |Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n|",
+      "Hajari15Cycles.family_not_onListedCycle": "∀ {k j c : ℤ}, Hajari15Cycles.IsFamilyParam k j c → ∀ (n : ℕ), ¬Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k (Hajari15Cycles.familyStart k j c) n)",
+      "Hajari15Cycles.family_pairwise_disjoint": "∀ {k j₁ c₁ j₂ c₂ : ℤ}, Hajari15Cycles.IsFamilyParam k j₁ c₁ → Hajari15Cycles.IsFamilyParam k j₂ c₂ → (j₁, c₁) ≠ (j₂, c₂) → Disjoint (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₁ c₁) 15) (Hajari15Cycles.cycleSet k (Hajari15Cycles.familyStart k j₂ c₂) 15)",
+      "Hajari15Cycles.mem_familyPairs_iff": "∀ {k j c : ℤ}, 15 ≤ k → Odd k → ((j, c) ∈ Hajari15Cycles.familyPairs k ↔ Hajari15Cycles.IsFamilyParam k j c)",
+      "Hajari15Cycles.card_familyPairs": "∀ {k : ℤ}, 15 ≤ k → Odd k → ↑(Hajari15Cycles.familyPairs k).card = Hajari15Cycles.familyCountFormula k ∧ ↑(Hajari15Cycles.familyPairs k).card = (⌊(↑k - 5) / 10⌋ - ⌈(↑k - 5) / 18⌉ + 1) * ⌊(↑k - 3) / 10⌋ ∧ 1 ≤ (Hajari15Cycles.familyPairs k).card",
+      "Hajari15Cycles.familyCount_quadratic_error": "∀ {k : ℤ}, 15 ≤ k → Odd k → |↑(Hajari15Cycles.familyPairs k).card - ↑k ^ 2 / 225| ≤ 9 / 50 * ↑k ∧ |225 * ↑(Hajari15Cycles.familyPairs k).card - k ^ 2| ≤ 41 * k",
+      "Hajari15Cycles.familyCount_asymptotic_ratio": "∀ (ε : ℚ), 0 < ε → ∃ (K : ℤ), ∀ (k : ℤ), K ≤ k → Odd k → |↑(Hajari15Cycles.familyPairs k).card / ↑k ^ 2 - 1 / 225| < ε",
+      "Hajari15Cycles.main_prop_sweep_bound": "∀ {k x : ℤ} {L : ℕ}, 3 ≤ k → x < 0 → Hajari15Cycles.IsCycle k x L → 1 ≤ Hajari15Cycles.oddCount k x L → 2 * Hajari15Cycles.oddCount k x L ≤ Hajari15Cycles.evenCount k x L → (∃ n < L, Even (Hajari15Cycles.orbit k x n) ∧ Hajari15Cycles.orbit k x n < 0 ∧ |Hajari15Cycles.orbit k x n| < 2 * (k - 1) * k ^ 2) ∧ ∃ z ∈ Hajari15Cycles.cycleSet k x L, Odd z ∧ z < 0 ∧ |z| < 2 * (k - 1) * k",
+      "Hajari15Cycles.main_threshold_and_incompleteness": "(∀ k ∈ {3, 5, 7, 9, 11}, ∀ (x : ℤ) (L : ℕ), x < 0 → Hajari15Cycles.IsPrimitiveCycle k x L → 1 ≤ Hajari15Cycles.oddCount k x L → 2 * Hajari15Cycles.oddCount k x L ≤ Hajari15Cycles.evenCount k x L → Hajari15Cycles.OnListedCycle k x) ∧ (∀ (x : ℤ) (L : ℕ), x < 0 → Hajari15Cycles.IsPrimitiveCycle 13 x L → 1 ≤ Hajari15Cycles.oddCount 13 x L → 2 * Hajari15Cycles.oddCount 13 x L ≤ Hajari15Cycles.evenCount 13 x L → Hajari15Cycles.OnListedCycle 13 x ∨ L = 15 ∧ Hajari15Cycles.cycleSet 13 x L = Hajari15Cycles.cycleSet 13 (-33) 15) ∧ (∀ (x : ℤ) (L : ℕ), x < 0 → Hajari15Cycles.IsPrimitiveCycle 15 x L → 1 ≤ Hajari15Cycles.oddCount 15 x L → 2 * Hajari15Cycles.oddCount 15 x L ≤ Hajari15Cycles.evenCount 15 x L → Hajari15Cycles.OnListedCycle 15 x ∨ L = 15 ∧ Hajari15Cycles.cycleSet 15 x L = Hajari15Cycles.cycleSet 15 (-43) 15) ∧ ∀ (k : ℤ), 13 ≤ k → Odd k → ∃ x < 0, Hajari15Cycles.IsPrimitiveCycle k x 15 ∧ ∀ (n : ℕ), ¬Hajari15Cycles.OnListedCycle k (Hajari15Cycles.orbit k x n)",
+      "Hajari15Cycles.k15_smallest_family_witness": "Hajari15Cycles.IsPrimitiveCycle 15 (-43) 15 ∧ Hajari15Cycles.parityWord 15 (-43) 15 = Hajari15Cycles.word15 ∧ Hajari15Cycles.orbit 15 (-43) 9 = -479699360 ∧ (∀ n < 15, |Hajari15Cycles.orbit 15 (-43) n| ≤ 479699360) ∧ (∀ (n : ℕ), 0 < n → n < 15 → |(-43)| < |Hajari15Cycles.orbit 15 (-43) n|) ∧ ∀ (n : ℕ), ¬Hajari15Cycles.OnListedCycle 15 (Hajari15Cycles.orbit 15 (-43) n)"
+    },
+    "statement_sha256": {
+      "Hajari15Cycles.main_prop_listed": "a6f1a618e9c15c0d7134dcbe1504047414238a33524c69f774e7e489bb9aeab3",
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean": "600d36ee865613f5f02e051e6ccec5883dcee98301ae3a2916e9ac75512579d6",
+      "Hajari15Cycles.main_prop_k13": "1e2607144bbe5d39f1e6f62c52577cfa8be1654ec766548b78df000faf4a074a",
+      "Hajari15Cycles.k13_unique_min_abs": "68729b31c4dccc295aedbff63273d060fa72d049b3653d9f2b841bde1a364e70",
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam": "efbb239b6a17bb16ad3500f039172676976e1ae9438a0ab8711f4aa328db5347",
+      "Hajari15Cycles.allTenCarries_iff_familyParam": "3e2730d19442bbe3f18dc4c9005e8c496b4aa543fa5d3f5130364f67cea0eb19",
+      "Hajari15Cycles.family_returns_and_parityWord": "2c5d5daa757736ff7cafa37c6291f0c639d4701ff959f5374d7d753ee07221c1",
+      "Hajari15Cycles.family_isPrimitiveCycle": "3789386ac947904fb4bf756fa435c61e7e8e78e9d7e5b9f255ad9ad8d4aa4c65",
+      "Hajari15Cycles.family_strict_min_abs": "1c22d0dc4fa7956557b347185a685891de3b5f15d86155e76fbec1b9033dfcc8",
+      "Hajari15Cycles.family_not_onListedCycle": "cb259e4b69968d2269922326f0f92e40589b71bdf9557ad94ff3414966b065fa",
+      "Hajari15Cycles.family_pairwise_disjoint": "b1f550f9e569fdeb170ceddf3654423bda64687c66eb340e53d1a0635ae32205",
+      "Hajari15Cycles.mem_familyPairs_iff": "4ccd4320d1c7693bec6e0107ce76b35e2678305c8c296ef1ab9fd78909dc40d6",
+      "Hajari15Cycles.card_familyPairs": "cacd94ede49fea3f6d47daf463231c8307df7d5f72f71d700f6c872b66ea3818",
+      "Hajari15Cycles.familyCount_quadratic_error": "2a80d15a1e9cd6772f1d0d93f441d0b8272f9b7cf9b77622c5ba17f20b276394",
+      "Hajari15Cycles.familyCount_asymptotic_ratio": "e9efd303b792b8c07316a710948c0146c137b376eaacdcba6b3091f549407461",
+      "Hajari15Cycles.main_prop_sweep_bound": "273ff87fef6c1c28ad89d7400a8b9182d4ca06bf895dbdd1e96c49af42f41dbd",
+      "Hajari15Cycles.main_threshold_and_incompleteness": "0fd0037ac2e1a278cf8eed03eb9b99b89342dd338f09e3ed4adad4d72de111e6",
+      "Hajari15Cycles.k15_smallest_family_witness": "8ae7bdcd3028528934579ed4b09d9ed735d3814e822c22edd0a9e6d326b558f8"
+    },
+    "binders": {
+      "Hajari15Cycles.main_prop_listed": 3,
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean": 5,
+      "Hajari15Cycles.main_prop_k13": 0,
+      "Hajari15Cycles.k13_unique_min_abs": 3,
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam": 7,
+      "Hajari15Cycles.allTenCarries_iff_familyParam": 7,
+      "Hajari15Cycles.family_returns_and_parityWord": 4,
+      "Hajari15Cycles.family_isPrimitiveCycle": 4,
+      "Hajari15Cycles.family_strict_min_abs": 7,
+      "Hajari15Cycles.family_not_onListedCycle": 5,
+      "Hajari15Cycles.family_pairwise_disjoint": 8,
+      "Hajari15Cycles.mem_familyPairs_iff": 5,
+      "Hajari15Cycles.card_familyPairs": 3,
+      "Hajari15Cycles.familyCount_quadratic_error": 3,
+      "Hajari15Cycles.familyCount_asymptotic_ratio": 2,
+      "Hajari15Cycles.main_prop_sweep_bound": 8,
+      "Hajari15Cycles.main_threshold_and_incompleteness": 0,
+      "Hajari15Cycles.k15_smallest_family_witness": 0
+    },
+    "nonvacuity": {
+      "Hajari15Cycles.main_prop_listed": "∃ (k : ℤ) (_ : 3 ≤ k) (_ : Odd k), True",
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean": "∃ (k : ℤ) (m : ℤ) (_ : 3 ≤ k) (_ : Odd k) (_ : Odd m), True",
+      "Hajari15Cycles.main_prop_k13": "True",
+      "Hajari15Cycles.k13_unique_min_abs": "∃ (n : ℕ) (_ : 0 < n) (_ : n < 15), True",
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Odd k) (_ : 1 ≤ k) (_ : Odd j) (_ : Even c), True",
+      "Hajari15Cycles.allTenCarries_iff_familyParam": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Odd k) (_ : 1 ≤ k) (_ : Odd j) (_ : Even c), True",
+      "Hajari15Cycles.family_returns_and_parityWord": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c), True",
+      "Hajari15Cycles.family_isPrimitiveCycle": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c), True",
+      "Hajari15Cycles.family_strict_min_abs": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c) (n : ℕ) (_ : 0 < n) (_ : n < 15), True",
+      "Hajari15Cycles.family_not_onListedCycle": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c) (n : ℕ), True",
+      "Hajari15Cycles.family_pairwise_disjoint": "∃ (k : ℤ) (j₁ : ℤ) (c₁ : ℤ) (j₂ : ℤ) (c₂ : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j₁ c₁) (_ : Hajari15Cycles.IsFamilyParam k j₂ c₂) (_ : (j₁, c₁) ≠ (j₂, c₂)), True",
+      "Hajari15Cycles.mem_familyPairs_iff": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : 15 ≤ k) (_ : Odd k), True",
+      "Hajari15Cycles.card_familyPairs": "∃ (k : ℤ) (_ : 15 ≤ k) (_ : Odd k), True",
+      "Hajari15Cycles.familyCount_quadratic_error": "∃ (k : ℤ) (_ : 15 ≤ k) (_ : Odd k), True",
+      "Hajari15Cycles.familyCount_asymptotic_ratio": "∃ (ε : ℚ) (_ : 0 < ε), True",
+      "Hajari15Cycles.main_prop_sweep_bound": "∃ (k : ℤ) (x : ℤ) (L : ℕ) (_ : 3 ≤ k) (_ : x < 0) (_ : Hajari15Cycles.IsCycle k x L) (_ : 1 ≤ Hajari15Cycles.oddCount k x L) (_ : 2 * Hajari15Cycles.oddCount k x L ≤ Hajari15Cycles.evenCount k x L), True",
+      "Hajari15Cycles.main_threshold_and_incompleteness": "True",
+      "Hajari15Cycles.k15_smallest_family_witness": "True"
+    },
+    "witnesses": {
+      "Hajari15Cycles.allTenCarries_iff_familyParam": [
+        "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
+        "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous"
+      ],
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam": [
+        "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
+        "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous"
+      ],
+      "Hajari15Cycles.card_familyPairs": [
+        "Hajari15Cycles.card_familyPairs_nonvacuous",
+        "Hajari15Cycles.familyCount_quadratic_error_nonvacuous"
+      ],
+      "Hajari15Cycles.familyCount_asymptotic_ratio": [
+        "Hajari15Cycles.familyCount_asymptotic_ratio_nonvacuous"
+      ],
+      "Hajari15Cycles.familyCount_quadratic_error": [
+        "Hajari15Cycles.card_familyPairs_nonvacuous",
+        "Hajari15Cycles.familyCount_quadratic_error_nonvacuous"
+      ],
+      "Hajari15Cycles.family_isPrimitiveCycle": [
+        "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
+        "Hajari15Cycles.family_returns_and_parityWord_nonvacuous"
+      ],
+      "Hajari15Cycles.family_not_onListedCycle": [
+        "Hajari15Cycles.family_not_onListedCycle_nonvacuous"
+      ],
+      "Hajari15Cycles.family_pairwise_disjoint": [
+        "Hajari15Cycles.family_pairwise_disjoint_nonvacuous"
+      ],
+      "Hajari15Cycles.family_returns_and_parityWord": [
+        "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
+        "Hajari15Cycles.family_returns_and_parityWord_nonvacuous"
+      ],
+      "Hajari15Cycles.family_strict_min_abs": [
+        "Hajari15Cycles.family_strict_min_abs_nonvacuous"
+      ],
+      "Hajari15Cycles.k13_unique_min_abs": [
+        "Hajari15Cycles.k13_unique_min_abs_nonvacuous"
+      ],
+      "Hajari15Cycles.k15_smallest_family_witness": [],
+      "Hajari15Cycles.main_prop_k13": [],
+      "Hajari15Cycles.main_prop_listed": [
+        "Hajari15Cycles.main_prop_listed_nonvacuous"
+      ],
+      "Hajari15Cycles.main_prop_sweep_bound": [
+        "Hajari15Cycles.main_prop_sweep_bound_nonvacuous"
+      ],
+      "Hajari15Cycles.main_threshold_and_incompleteness": [],
+      "Hajari15Cycles.mem_familyPairs_iff": [
+        "Hajari15Cycles.mem_familyPairs_iff_nonvacuous"
+      ],
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean": [
+        "Hajari15Cycles.onListedCycle_neg_iff_euclidean_nonvacuous"
+      ]
+    },
+    "surface": [
+      "Hajari15Cycles.OnListedCycle",
+      "Hajari15Cycles.matthewsStart",
+      "Hajari15Cycles.cycleSet",
+      "Hajari15Cycles.orbit",
+      "Hajari15Cycles.hajariMap",
+      "Hajari15Cycles.IsMatthewsParam",
+      "Hajari15Cycles.matthewsParams",
+      "Hajari15Cycles.word3",
+      "Hajari15Cycles.Parity.E",
+      "Hajari15Cycles.Parity",
+      "Hajari15Cycles.Parity.O",
+      "Hajari15Cycles.parityWord",
+      "Hajari15Cycles.parityOf",
+      "Hajari15Cycles.IsPrimitiveCycle",
+      "Hajari15Cycles.evenCount",
+      "Hajari15Cycles.oddCount",
+      "Hajari15Cycles.word15",
+      "Hajari15Cycles.IsFamilyParam",
+      "Hajari15Cycles.AllTenCarryValues",
+      "Hajari15Cycles.AllTenCarries",
+      "Hajari15Cycles.familyStart",
+      "Hajari15Cycles.familyPairs",
+      "Hajari15Cycles.familyCountFormula",
+      "Hajari15Cycles.familyCCount",
+      "Hajari15Cycles.familyJCount",
+      "Hajari15Cycles.IsCycle"
+    ],
+    "domain_model_surface": [
+      "Hajari15Cycles.OnListedCycle",
+      "Hajari15Cycles.matthewsStart",
+      "Hajari15Cycles.cycleSet",
+      "Hajari15Cycles.orbit",
+      "Hajari15Cycles.hajariMap",
+      "Hajari15Cycles.IsMatthewsParam",
+      "Hajari15Cycles.matthewsParams",
+      "Hajari15Cycles.word3",
+      "Hajari15Cycles.Parity",
+      "Hajari15Cycles.parityWord",
+      "Hajari15Cycles.parityOf",
+      "Hajari15Cycles.IsPrimitiveCycle",
+      "Hajari15Cycles.evenCount",
+      "Hajari15Cycles.oddCount",
+      "Hajari15Cycles.word15",
+      "Hajari15Cycles.IsFamilyParam",
+      "Hajari15Cycles.AllTenCarryValues",
+      "Hajari15Cycles.AllTenCarries",
+      "Hajari15Cycles.familyStart",
+      "Hajari15Cycles.familyPairs",
+      "Hajari15Cycles.familyCountFormula",
+      "Hajari15Cycles.familyCCount",
+      "Hajari15Cycles.familyJCount",
+      "Hajari15Cycles.IsCycle"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.AllTenCarryValues",
+        "details": [
+          "Int.fdiv",
+          "Int.fdiv at HAdd.hAdd",
+          "Int.fdiv at HSub.hSub",
+          "Int.fdiv at Neg.neg"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.card_familyPairs",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "Hajari15Cycles.evenCount",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.familyCCount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.familyCount_asymptotic_ratio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.familyCount_quadratic_error",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.familyJCount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.familyPairs",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "Hajari15Cycles.familyPairs",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.hajariMap",
+        "details": [
+          "Int.fdiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "Hajari15Cycles.hajariMap",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.main_prop_listed",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "Hajari15Cycles.main_prop_listed",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Hajari15Cycles.matthewsParams",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "Hajari15Cycles.matthewsParams",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "Hajari15Cycles.oddCount",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "Hajari15Cycles.parityOf",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous",
+        "statement": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Odd k) (_ : 1 ≤ k) (_ : Odd j) (_ : Even c), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.card_familyPairs_nonvacuous",
+        "statement": "∃ (k : ℤ) (_ : 15 ≤ k) (_ : Odd k), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.word3",
+          "Hajari15Cycles.Parity.O",
+          "Hajari15Cycles.Parity.E"
+        ],
+        "name": "Hajari15Cycles.sanity_word3_neg",
+        "statement": "Hajari15Cycles.word3 ≠ [Hajari15Cycles.Parity.O, Hajari15Cycles.Parity.O, Hajari15Cycles.Parity.E]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.familyCCount"
+        ],
+        "name": "Hajari15Cycles.sanity_familyCCount_pos",
+        "statement": "Hajari15Cycles.familyCCount 15 = 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
+        "statement": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.word15",
+          "Hajari15Cycles.word3"
+        ],
+        "name": "Hajari15Cycles.sanity_word15_neg",
+        "statement": "Hajari15Cycles.word15 ≠ Hajari15Cycles.word3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.family_returns_and_parityWord_nonvacuous",
+        "statement": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.OnListedCycle"
+        ],
+        "name": "Hajari15Cycles.sanity_onListedCycle_neg",
+        "statement": "¬Hajari15Cycles.OnListedCycle 13 (-33)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.AllTenCarries"
+        ],
+        "name": "Hajari15Cycles.sanity_allTenCarries_neg",
+        "statement": "¬Hajari15Cycles.AllTenCarries 13 3 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.cycleSet"
+        ],
+        "name": "Hajari15Cycles.sanity_cycleSet_neg",
+        "statement": "-5 ∉ Hajari15Cycles.cycleSet 3 (-3) 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.hajariMap"
+        ],
+        "name": "Hajari15Cycles.sanity_hajariMap_pos_even",
+        "statement": "Hajari15Cycles.hajariMap 13 (-5544) = -427"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.orbit"
+        ],
+        "name": "Hajari15Cycles.sanity_orbit_neg",
+        "statement": "Hajari15Cycles.orbit 3 (-3) 1 ≠ -3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.IsMatthewsParam"
+        ],
+        "name": "Hajari15Cycles.sanity_isMatthewsParam_neg",
+        "statement": "¬Hajari15Cycles.IsMatthewsParam 3 2 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.main_prop_listed_nonvacuous",
+        "statement": "∃ (k : ℤ) (_ : 3 ≤ k) (_ : Odd k), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsMatthewsParam"
+        ],
+        "name": "Hajari15Cycles.sanity_isMatthewsParam_pos",
+        "statement": "Hajari15Cycles.IsMatthewsParam 3 1 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.familyStart"
+        ],
+        "name": "Hajari15Cycles.sanity_familyStart_pos",
+        "statement": "Hajari15Cycles.familyStart 15 3 2 = -43"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.familyCount_asymptotic_ratio_nonvacuous",
+        "statement": "∃ (ε : ℚ) (_ : 0 < ε), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsCycle"
+        ],
+        "name": "Hajari15Cycles.sanity_isCycle_pos",
+        "statement": "Hajari15Cycles.IsCycle 3 (-3) 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.familyPairs"
+        ],
+        "name": "Hajari15Cycles.sanity_familyPairs_neg",
+        "statement": "(3, 4) ∉ Hajari15Cycles.familyPairs 15"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
+        "statement": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Odd k) (_ : 1 ≤ k) (_ : Odd j) (_ : Even c), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.matthewsStart"
+        ],
+        "name": "Hajari15Cycles.sanity_matthewsStart_neg",
+        "statement": "Hajari15Cycles.matthewsStart 3 1 0 ≠ -5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.AllTenCarryValues"
+        ],
+        "name": "Hajari15Cycles.sanity_allTenCarryValues_neg",
+        "statement": "¬Hajari15Cycles.AllTenCarryValues 13 3 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.mem_familyPairs_iff_nonvacuous",
+        "statement": "∃ (k : ℤ) (_j : ℤ) (_c : ℤ) (_ : 15 ≤ k) (_ : Odd k), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.sanity_isFamilyParam_pos",
+        "statement": "Hajari15Cycles.IsFamilyParam 15 3 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.familyCCount"
+        ],
+        "name": "Hajari15Cycles.sanity_familyCCount_neg",
+        "statement": "Hajari15Cycles.familyCCount 15 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.evenCount"
+        ],
+        "name": "Hajari15Cycles.sanity_evenCount_pos",
+        "statement": "Hajari15Cycles.evenCount 3 (-3) 3 = 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.orbit"
+        ],
+        "name": "Hajari15Cycles.sanity_orbit_pos",
+        "statement": "Hajari15Cycles.orbit 3 (-3) 3 = -3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsCycle",
+          "Hajari15Cycles.oddCount",
+          "Hajari15Cycles.evenCount"
+        ],
+        "name": "Hajari15Cycles.main_prop_sweep_bound_nonvacuous",
+        "statement": "∃ (k : ℤ) (x : ℤ) (L : ℕ) (_ : 3 ≤ k) (_ : x < 0) (_ : Hajari15Cycles.IsCycle k x L) (_ : 1 ≤ Hajari15Cycles.oddCount k x L) (_ : 2 * Hajari15Cycles.oddCount k x L ≤ Hajari15Cycles.evenCount k x L), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.AllTenCarryValues"
+        ],
+        "name": "Hajari15Cycles.sanity_allTenCarryValues_pos",
+        "statement": "Hajari15Cycles.AllTenCarryValues 15 3 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.parityWord",
+          "Hajari15Cycles.Parity.O",
+          "Hajari15Cycles.Parity.E"
+        ],
+        "name": "Hajari15Cycles.sanity_parityWord_pos",
+        "statement": "Hajari15Cycles.parityWord 3 (-3) 3 = [Hajari15Cycles.Parity.O, Hajari15Cycles.Parity.E, Hajari15Cycles.Parity.E]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.familyPairs"
+        ],
+        "name": "Hajari15Cycles.sanity_familyPairs_pos",
+        "statement": "(3, 2) ∈ Hajari15Cycles.familyPairs 15"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.IsPrimitiveCycle"
+        ],
+        "name": "Hajari15Cycles.sanity_isPrimitiveCycle_neg",
+        "statement": "¬Hajari15Cycles.IsPrimitiveCycle 3 (-3) 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.word15"
+        ],
+        "name": "Hajari15Cycles.sanity_word15_pos",
+        "statement": "Hajari15Cycles.word15.length = 15"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.onListedCycle_neg_iff_euclidean_nonvacuous",
+        "statement": "∃ (k : ℤ) (m : ℤ) (_ : 3 ≤ k) (_ : Odd k) (_ : Odd m), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.cycleSet"
+        ],
+        "name": "Hajari15Cycles.sanity_cycleSet_pos",
+        "statement": "-24 ∈ Hajari15Cycles.cycleSet 3 (-3) 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.familyStart"
+        ],
+        "name": "Hajari15Cycles.sanity_familyStart_neg",
+        "statement": "Hajari15Cycles.familyStart 15 3 2 ≠ -33"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.familyJCount"
+        ],
+        "name": "Hajari15Cycles.sanity_familyJCount_pos",
+        "statement": "Hajari15Cycles.familyJCount 15 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.parityOf",
+          "Hajari15Cycles.Parity.O"
+        ],
+        "name": "Hajari15Cycles.sanity_parityOf_pos",
+        "statement": "Hajari15Cycles.parityOf (-33) = Hajari15Cycles.Parity.O"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.parityWord",
+          "Hajari15Cycles.Parity.E"
+        ],
+        "name": "Hajari15Cycles.sanity_parityWord_neg",
+        "statement": "Hajari15Cycles.parityWord 3 (-3) 3 ≠ [Hajari15Cycles.Parity.E, Hajari15Cycles.Parity.E, Hajari15Cycles.Parity.E]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.word3",
+          "Hajari15Cycles.Parity.O",
+          "Hajari15Cycles.Parity.E"
+        ],
+        "name": "Hajari15Cycles.sanity_word3_pos",
+        "statement": "Hajari15Cycles.word3 = [Hajari15Cycles.Parity.O, Hajari15Cycles.Parity.E, Hajari15Cycles.Parity.E]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.k13_unique_min_abs_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 0 < n) (_ : n < 15), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.hajariMap"
+        ],
+        "name": "Hajari15Cycles.sanity_hajariMap_pos_odd",
+        "statement": "Hajari15Cycles.hajariMap 13 (-33) = -5544"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.evenCount"
+        ],
+        "name": "Hajari15Cycles.sanity_evenCount_neg",
+        "statement": "Hajari15Cycles.evenCount 3 (-3) 3 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.hajariMap"
+        ],
+        "name": "Hajari15Cycles.sanity_hajariMap_neg",
+        "statement": "Hajari15Cycles.hajariMap 13 (-5544) ≠ -426"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.family_strict_min_abs_nonvacuous",
+        "statement": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c) (n : ℕ) (_ : 0 < n) (_ : n < 15), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.OnListedCycle"
+        ],
+        "name": "Hajari15Cycles.sanity_onListedCycle_pos",
+        "statement": "Hajari15Cycles.OnListedCycle 13 (-25)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.sanity_isFamilyParam_neg",
+        "statement": "¬Hajari15Cycles.IsFamilyParam 13 3 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.IsCycle"
+        ],
+        "name": "Hajari15Cycles.sanity_isCycle_neg",
+        "statement": "¬Hajari15Cycles.IsCycle 3 (-3) 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.Parity",
+          "Hajari15Cycles.parityOf",
+          "Hajari15Cycles.Parity.O"
+        ],
+        "name": "Hajari15Cycles.sanity_parityOf_neg",
+        "statement": "Hajari15Cycles.parityOf (-5544) ≠ Hajari15Cycles.Parity.O"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Hajari15Cycles.familyCount_quadratic_error_nonvacuous",
+        "statement": "∃ (k : ℤ) (_ : 15 ≤ k) (_ : Odd k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.oddCount"
+        ],
+        "name": "Hajari15Cycles.sanity_oddCount_neg",
+        "statement": "Hajari15Cycles.oddCount 3 (-3) 3 ≠ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.familyCountFormula"
+        ],
+        "name": "Hajari15Cycles.sanity_familyCountFormula_neg",
+        "statement": "Hajari15Cycles.familyCountFormula 15 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsPrimitiveCycle"
+        ],
+        "name": "Hajari15Cycles.sanity_isPrimitiveCycle_pos",
+        "statement": "Hajari15Cycles.IsPrimitiveCycle 3 (-3) 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.familyCountFormula"
+        ],
+        "name": "Hajari15Cycles.sanity_familyCountFormula_pos",
+        "statement": "Hajari15Cycles.familyCountFormula 15 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.AllTenCarries"
+        ],
+        "name": "Hajari15Cycles.sanity_allTenCarries_pos",
+        "statement": "Hajari15Cycles.AllTenCarries 15 3 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.matthewsParams"
+        ],
+        "name": "Hajari15Cycles.sanity_matthewsParams_pos",
+        "statement": "(1, 0) ∈ Hajari15Cycles.matthewsParams 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.family_not_onListedCycle_nonvacuous",
+        "statement": "∃ (k : ℤ) (j : ℤ) (c : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j c) (x : ℕ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.matthewsStart"
+        ],
+        "name": "Hajari15Cycles.sanity_matthewsStart_pos",
+        "statement": "Hajari15Cycles.matthewsStart 3 1 0 = -3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.familyJCount"
+        ],
+        "name": "Hajari15Cycles.sanity_familyJCount_neg",
+        "statement": "Hajari15Cycles.familyJCount 15 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.oddCount"
+        ],
+        "name": "Hajari15Cycles.sanity_oddCount_pos",
+        "statement": "Hajari15Cycles.oddCount 3 (-3) 3 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Hajari15Cycles.matthewsParams"
+        ],
+        "name": "Hajari15Cycles.sanity_matthewsParams_neg",
+        "statement": "(2, 0) ∉ Hajari15Cycles.matthewsParams 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Hajari15Cycles.IsFamilyParam"
+        ],
+        "name": "Hajari15Cycles.family_pairwise_disjoint_nonvacuous",
+        "statement": "∃ (k : ℤ) (j₁ : ℤ) (c₁ : ℤ) (j₂ : ℤ) (c₂ : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j₁ c₁) (_ : Hajari15Cycles.IsFamilyParam k j₂ c₂) (_ : (j₁, c₁) ≠ (j₂, c₂)), True"
+      }
+    ]
+  },
+  "target": "Hajari15Cycles",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Hajari15Cycles/Sanity.lean",
+  "source_files": 12,
+  "sources_sha256": "149ee1518c3db1a985cb11c01abff49ac4cdc3e46f1512bb8fb71c3e66fb3932",
+  "per_file_sha256": {
+    "Hajari15Cycles.lean": "e76fb32c0705423888c88857c9e997699035f31f28117434bbaf202edd77d6e7",
+    "Hajari15Cycles/CounterexampleK13.lean": "d64ba43f88de9ee535e0205b1b71904687eb2520e8287809459b509ee4aa70ec",
+    "Hajari15Cycles/Defs.lean": "dd04e890953b9f773207e87f8f4138d1c3d1a7664dd3bc0286f1bf7e76a0f4d2",
+    "Hajari15Cycles/ListedCycles.lean": "2626d24addee07e236e80478617d645dee168e284308ee7ecba312351651c64b",
+    "Hajari15Cycles/Main.lean": "7c86049eb1034a1786f337398f1d80136f316d692d4b4b21986d66fb1bb55585",
+    "Hajari15Cycles/PaperDraft2.lean": "83de4b118dee896c773ff70bd79726d347bc901a7a19cba2d5d4cad94c4716e0",
+    "Hajari15Cycles/QuadraticFamily.lean": "fdc34c4ecd3be4e0d6c914f61a9daaf0b969a9d1723c82240241d58cea1dcabb",
+    "Hajari15Cycles/Sanity.lean": "37a8ce58c59d586ac0d1de9b08ef93187502f85937c0bf2c1cff4f550f38a8a8",
+    "Hajari15Cycles/SmallModuliSweeps.lean": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
+    "Hajari15Cycles/SweepBound.lean": "4f8d7a80d9fed54781105e73b6999214890598a8804907083757420eadb7b048",
+    "Hajari15Cycles/Verify.lean": "ae40e334b74aba53c0ba24750106e59c3695702ff1f5140bab44b96d292ab715",
+    "Hajari15Cycles/VerifyDraft2.lean": "e45865e7101580c8e72ea5a3b68e46273c8024ac3b94b107084473eb319b9774"
+  },
+  "inputs_sha256": {
+    "Hajari15Cycles/Verify.lean": "ae40e334b74aba53c0ba24750106e59c3695702ff1f5140bab44b96d292ab715",
+    "Hajari15Cycles.lean": "e76fb32c0705423888c88857c9e997699035f31f28117434bbaf202edd77d6e7",
+    "Hajari15Cycles/CounterexampleK13.lean": "d64ba43f88de9ee535e0205b1b71904687eb2520e8287809459b509ee4aa70ec",
+    "Hajari15Cycles/Defs.lean": "dd04e890953b9f773207e87f8f4138d1c3d1a7664dd3bc0286f1bf7e76a0f4d2",
+    "Hajari15Cycles/ListedCycles.lean": "2626d24addee07e236e80478617d645dee168e284308ee7ecba312351651c64b",
+    "Hajari15Cycles/Main.lean": "7c86049eb1034a1786f337398f1d80136f316d692d4b4b21986d66fb1bb55585",
+    "Hajari15Cycles/QuadraticFamily.lean": "fdc34c4ecd3be4e0d6c914f61a9daaf0b969a9d1723c82240241d58cea1dcabb",
+    "Hajari15Cycles/SmallModuliSweeps.lean": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
+    "Hajari15Cycles/SweepBound.lean": "4f8d7a80d9fed54781105e73b6999214890598a8804907083757420eadb7b048",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0"
+  },
+  "per_file_code_signatures": {
+    "Hajari15Cycles.lean": {
+      "code_sha256": "4f3d03301ee8893236da8e4c280f09f61c3b5ef88cd2e1e6c29d213f06a8d585",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/CounterexampleK13.lean": {
+      "code_sha256": "84536189418b02eb0725a1982ebc5bd3d4946c76f474cb8848dbb646d9e299d7",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Defs.lean": {
+      "code_sha256": "c1011bc3d5c1c30c25301fc1e1c10e3456533d141c53e770d9862bf8fed5c508",
+      "code_lines": 394,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "mod_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "mod_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          286,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "mod_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          383,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/ListedCycles.lean": {
+      "code_sha256": "7769dff38999659969d6e2777156afa3c916f9ec96dde8fc271b5a0710c61289",
+      "code_lines": 266,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "mod_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "mod_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Main.lean": {
+      "code_sha256": "66512f1250dfe95f8251691d56823825f231964c304d006d4d25d3e9ea8e94ac",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/PaperDraft2.lean": {
+      "code_sha256": "84d10f9c00fe1a19181ac4b34e81c354d238f9db8fc9f645ba3f2da508c7ac6a",
+      "code_lines": 233,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/QuadraticFamily.lean": {
+      "code_sha256": "f94c06918627539dec9daa8f3200dc6e572b6209942f4b37be63daf3085cb25e",
+      "code_lines": 656,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          382,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "mod_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ],
+        [
+          408,
+          false,
+          "decl_doc"
+        ],
+        [
+          410,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          426,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "decl_doc"
+        ],
+        [
+          449,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          477,
+          false,
+          "decl_doc"
+        ],
+        [
+          504,
+          false,
+          "decl_doc"
+        ],
+        [
+          571,
+          false,
+          "decl_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          629,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Sanity.lean": {
+      "code_sha256": "8b36bbdd6dc0e295c06c25599419a836500cfec312aef4ec89f4780d401ec012",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/SmallModuliSweeps.lean": {
+      "code_sha256": "651c10949500199884e7312bfb5d7f23b78e430c859bfaa3e9008f17795de183",
+      "code_lines": 296,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/SweepBound.lean": {
+      "code_sha256": "85ddafb345db140a570bb15126d1d61483b716adbd8b4dba635909795ab0e6c9",
+      "code_lines": 292,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "mod_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Verify.lean": {
+      "code_sha256": "6da73f1fae3324b2d4e5a99f5d6940845710943861e5a7b31b6779e8b9988a8b",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/VerifyDraft2.lean": {
+      "code_sha256": "67c76be49bd5e5c293957cff9f033add9673f0f5734587d555a081868e4aabd0",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0",
+    "lakefile.toml": "70132956299aed299f31d26a065592852a31722b7764c13e9e8553541d5f8473"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Hajari15Cycles.main_prop_listed_nonvacuous",
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean_nonvacuous",
+      "Hajari15Cycles.k13_unique_min_abs_nonvacuous",
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous",
+      "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
+      "Hajari15Cycles.isFamilyParam_15_3_2",
+      "Hajari15Cycles.isFamilyParam_25_5_2",
+      "Hajari15Cycles.isFamilyParam_25_5_4",
+      "Hajari15Cycles.family_returns_and_parityWord_nonvacuous",
+      "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
+      "Hajari15Cycles.family_strict_min_abs_nonvacuous",
+      "Hajari15Cycles.family_not_onListedCycle_nonvacuous",
+      "Hajari15Cycles.family_pairwise_disjoint_nonvacuous",
+      "Hajari15Cycles.mem_familyPairs_iff_nonvacuous",
+      "Hajari15Cycles.card_familyPairs_nonvacuous",
+      "Hajari15Cycles.familyCount_quadratic_error_nonvacuous",
+      "Hajari15Cycles.familyCount_asymptotic_ratio_nonvacuous",
+      "Hajari15Cycles.main_prop_sweep_bound_nonvacuous",
+      "Hajari15Cycles.sanity_hajariMap_pos_odd",
+      "Hajari15Cycles.sanity_hajariMap_pos_even",
+      "Hajari15Cycles.sanity_hajariMap_neg",
+      "Hajari15Cycles.sanity_orbit_pos",
+      "Hajari15Cycles.sanity_orbit_neg",
+      "Hajari15Cycles.sanity_isCycle_pos",
+      "Hajari15Cycles.sanity_isCycle_neg",
+      "Hajari15Cycles.sanity_isPrimitiveCycle_pos",
+      "Hajari15Cycles.sanity_isPrimitiveCycle_neg",
+      "Hajari15Cycles.sanity_cycleSet_pos",
+      "Hajari15Cycles.sanity_cycleSet_neg",
+      "Hajari15Cycles.sanity_parityOf_pos",
+      "Hajari15Cycles.sanity_parityOf_neg",
+      "Hajari15Cycles.sanity_parityWord_pos",
+      "Hajari15Cycles.sanity_parityWord_neg",
+      "Hajari15Cycles.sanity_word3_pos",
+      "Hajari15Cycles.sanity_word3_neg",
+      "Hajari15Cycles.sanity_word15_pos",
+      "Hajari15Cycles.sanity_word15_neg",
+      "Hajari15Cycles.sanity_oddCount_pos",
+      "Hajari15Cycles.sanity_oddCount_neg",
+      "Hajari15Cycles.sanity_evenCount_pos",
+      "Hajari15Cycles.sanity_evenCount_neg",
+      "Hajari15Cycles.sanity_matthewsStart_pos",
+      "Hajari15Cycles.sanity_matthewsStart_neg",
+      "Hajari15Cycles.sanity_isMatthewsParam_pos",
+      "Hajari15Cycles.sanity_isMatthewsParam_neg",
+      "Hajari15Cycles.sanity_onListedCycle_pos",
+      "Hajari15Cycles.sanity_onListedCycle_neg",
+      "Hajari15Cycles.sanity_matthewsParams_pos",
+      "Hajari15Cycles.sanity_matthewsParams_neg",
+      "Hajari15Cycles.sanity_isFamilyParam_pos",
+      "Hajari15Cycles.sanity_isFamilyParam_neg",
+      "Hajari15Cycles.sanity_familyStart_pos",
+      "Hajari15Cycles.sanity_familyStart_neg",
+      "Hajari15Cycles.sanity_allTenCarries_pos",
+      "Hajari15Cycles.sanity_allTenCarries_neg",
+      "Hajari15Cycles.sanity_allTenCarryValues_pos",
+      "Hajari15Cycles.sanity_allTenCarryValues_neg",
+      "Hajari15Cycles.sanity_familyJCount_pos",
+      "Hajari15Cycles.sanity_familyJCount_neg",
+      "Hajari15Cycles.sanity_familyCCount_pos",
+      "Hajari15Cycles.sanity_familyCCount_neg",
+      "Hajari15Cycles.sanity_familyCountFormula_pos",
+      "Hajari15Cycles.sanity_familyCountFormula_neg",
+      "Hajari15Cycles.sanity_familyPairs_pos",
+      "Hajari15Cycles.sanity_familyPairs_neg"
+    ],
+    "nonvacuous_witnesses": 15,
+    "positive_tests": 30,
+    "negative_tests": 20,
+    "errors": []
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

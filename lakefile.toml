@@ -1,6 +1,6 @@
 name = "hajari_15_cycles"
 version = "0.1.0"
-defaultTargets = ["Hajari15Cycles", "Hajari15Cycles.PaperDraft2", "Challenge", "Solution"]
+defaultTargets = ["Hajari15Cycles", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false

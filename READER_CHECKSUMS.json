@@ -1,0 +1,54 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "9f15feb157027d6559d37f70f4515d414f342edc8760afe8c33d0facfff18e2c",
+      "source_lines": 66,
+      "reader_sha256": "05eb227efd5c287adab68d2168e9b3ea5114dccb33cb2530ec1299baee97a485",
+      "reader_lines": 71,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Hajari15Cycles/fidelity.json",
+      "source_sha256": "6d679aae9da621d1b41f9ba968398237aafb1cbfde9dde7a52a41f722b8132bc",
+      "source_lines": 331,
+      "reader_sha256": "4a3c1c3464169642b6be25f1f39714044f3e67ca3d21072b76a98569c6924a26",
+      "reader_lines": 286,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Hajari15Cycles/receipt.json",
+      "source_sha256": "d8ed772196bdcbd16489190703fa4fbd11b5c5dd75a37ee1f08e1833dea1152f",
+      "source_lines": 2812,
+      "reader_sha256": "fea67bd45dd8c6653ba15bec233c5370e72bd1d87ee0bce1f865a6b9e2b839e1",
+      "reader_lines": 2697,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "cf25357a35efb78638255adb868244a81bacc53e2aff1a5a908a00479908eead",
+      "source_lines": 61,
+      "reader_sha256": "ff9a644232fe6422313a787d6335f1a66afd26926f9f59678cb719a93a3ae811",
+      "reader_lines": 63,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "2b4abd8ae0e49495257261439873f0e1a9c4e78adbcc5f46ab906c0018ab6e0e",
+      "source_lines": 220,
+      "reader_sha256": "1759fab3e0e4860b5c3c09bbc0f8b67bbc8f7fda8dddb0698ec32ba76f605026",
+      "reader_lines": 220,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "source_lines": 96,
+      "reader_sha256": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}
