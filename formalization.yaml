@@ -15,7 +15,7 @@ project:
     disjoint unlisted primitive 15-cycles with |F(k) - k^2/225| <= (9/50)k and
     F(k)/k^2 -> 1/225. Negative cycles with a >= 1 odd and b >= 2a even steps
     visit even |y| < 2(k - 1)k^2 and odd |z| < 2(k - 1)k; kernel sweeps
-    classify all such cycles for k <= 15. Generated and checked by AI systems.
+    classify all such cycles for odd 3 <= k <= 15. Generated and checked by AI systems.
     No human mathematician has yet refereed the proof.
     https://mathdiscoveries.org/results/hajari-15-cycles
   authors:
