@@ -3,34 +3,155 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "9f15feb157027d6559d37f70f4515d414f342edc8760afe8c33d0facfff18e2c",
-      "source_lines": 66,
-      "reader_sha256": "05eb227efd5c287adab68d2168e9b3ea5114dccb33cb2530ec1299baee97a485",
-      "reader_lines": 71,
-      "summary": "standalone reader metadata export"
+      "path": "Hajari15Cycles/CounterexampleK13.lean",
+      "source_sha256": "d222ed0fd1572d4733e84092e167576d94ceee6ca9d520edcd633405a4c5d796",
+      "source_lines": 200,
+      "reader_sha256": "d222ed0fd1572d4733e84092e167576d94ceee6ca9d520edcd633405a4c5d796",
+      "reader_lines": 200,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d64ba43f88de9ee535e0205b1b71904687eb2520e8287809459b509ee4aa70ec",
+      "dossier_code_sha256": "84536189418b02eb0725a1982ebc5bd3d4946c76f474cb8848dbb646d9e299d7",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Hajari15Cycles/Sanity.lean",
+      "source_sha256": "23f5b809df016e679f39ee100ebeeffdb650638958d930576dcc8ec64467520c",
+      "source_lines": 201,
+      "reader_sha256": "23f5b809df016e679f39ee100ebeeffdb650638958d930576dcc8ec64467520c",
+      "reader_lines": 201,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "37a8ce58c59d586ac0d1de9b08ef93187502f85937c0bf2c1cff4f550f38a8a8",
+      "dossier_code_sha256": "8b36bbdd6dc0e295c06c25599419a836500cfec312aef4ec89f4780d401ec012",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "Hajari15Cycles/fidelity.json",
       "source_sha256": "6d679aae9da621d1b41f9ba968398237aafb1cbfde9dde7a52a41f722b8132bc",
       "source_lines": 331,
-      "reader_sha256": "4a3c1c3464169642b6be25f1f39714044f3e67ca3d21072b76a98569c6924a26",
-      "reader_lines": 286,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "885027cd13e14e4de32012f892a1dadba7a23093105d2ffc9f1530360428c2a6",
+      "reader_lines": 287,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "Hajari15Cycles/receipt.json",
-      "source_sha256": "d8ed772196bdcbd16489190703fa4fbd11b5c5dd75a37ee1f08e1833dea1152f",
-      "source_lines": 2812,
-      "reader_sha256": "fea67bd45dd8c6653ba15bec233c5370e72bd1d87ee0bce1f865a6b9e2b839e1",
-      "reader_lines": 2697,
+      "source_sha256": "80a5409aa47b31505cfeee519fb7b3a555e0268ef2db6e1ee4fec189a832298b",
+      "source_lines": 3062,
+      "reader_sha256": "c3d4399f53435e375569633cd46ee547ad5251934711720fcf098395132c610d",
+      "reader_lines": 2695,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "cf25357a35efb78638255adb868244a81bacc53e2aff1a5a908a00479908eead",
+      "source_sha256": "bca11116f94a804527696e3e919224ad6e6483c8c46d7dbd12f064b05e7d78b6",
       "source_lines": 61,
-      "reader_sha256": "ff9a644232fe6422313a787d6335f1a66afd26926f9f59678cb719a93a3ae811",
+      "reader_sha256": "c85713da47a8fb2fc6ffd2f93d8f27ed8b160b2003254de6b015b49b3df18ec0",
       "reader_lines": 63,
       "summary": "reader checksum note added"
     },

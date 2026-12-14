@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "Hajari15Cycles",
   "spec_module": "Challenge",
-  "sources_sha256": "149ee1518c3db1a985cb11c01abff49ac4cdc3e46f1512bb8fb71c3e66fb3932",
+  "sources_sha256": "4eb777f6668adedddbdc169637fd77e0de9e5fa820ddad2477a62a957ab90484",
   "verdict": "PASS",
   "blocking_reds": 0,
   "claims": [
@@ -282,5 +282,6 @@
     "disclosures": [
       "The computation ban was observed. No orbit simulation, search for witnesses, numerical experiment, or arithmetic replay was performed."
     ]
-  }
+  },
+  "shipped_source_files": 12
 }

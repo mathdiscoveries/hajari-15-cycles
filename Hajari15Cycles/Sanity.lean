@@ -11,11 +11,11 @@ public import Hajari15Cycles
 import Mathlib.Tactic
 
 /-!
-# Non-Vacuity Witnesses and Definition Tests (`Hajari15Cycles.Sanity`)
+# Hypothesis-Satisfiability Witnesses and Definition Tests (`Hajari15Cycles.Sanity`)
 
 Exercises every testable definition exposed by `Challenge.lean` with both
 affirmative and negative kernel-checked theorems, and supplies exact
-`∃ …, True` non-vacuity witnesses for every binder-bearing compared theorem
+`∃ …, True` hypothesis-satisfiability witnesses for every binder-bearing compared theorem
 in `Challenge.lean`.
 -/
 
@@ -23,7 +23,7 @@ in `Challenge.lean`.
 
 namespace Hajari15Cycles
 
-/-! ### Non-vacuity witnesses for all binder-bearing compared theorems -/
+/-! ### Hypothesis-satisfiability witnesses for all binder-bearing compared theorems -/
 
 theorem main_prop_listed_nonvacuous :
     ∃ k : ℤ, ∃ _ : 3 ≤ k, ∃ _ : Odd k, True :=

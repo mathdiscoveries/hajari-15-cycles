@@ -90,8 +90,11 @@ theorem k13_unique_min_abs :
   intro n hn hlt
   interval_cases n <;> decide
 
-/-- Direct Euclidean check that `33 = 2 * 13 + 7` fails Proposition 1's criterion, and `-33`
-never enters any of the 42 Matthews listed 3-cycles at `k = 13`. -/
+/-- Neither `-33` nor any of its iterates lies on any of the 42 Matthews listed 3-cycles at
+`k = 13`: the proof applies `not_onListedCycle_of_primitive_ne_three` to the primitive period
+mismatch `15 ≠ 3` for `-33` and, via `isPrimitiveCycle_of_mem_cycleSet`, for every iterate
+`orbit 13 (-33) n` (separately, for the starting point, `33 = 2 * 13 + 7` fails Proposition 1's
+Euclidean membership criterion). -/
 theorem k13_not_listed :
     ¬ OnListedCycle 13 (-33) ∧
     (∀ n : ℕ, ¬ OnListedCycle 13 (orbit 13 (-33) n)) := by

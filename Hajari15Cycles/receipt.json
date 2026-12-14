@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "Hajari15Cycles/Verify.lean",
-  "declarations_verified": 126,
-  "axioms_stdout_sha256": "f6b9a3d71cc5b9c3a4deac9546e973540252a1c385b85370f8b40cb407afb78a",
+  "print_axioms_statements": 126,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -283,6 +282,1081 @@
     },
     "errors": []
   },
+  "target": "Hajari15Cycles",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Hajari15Cycles/Sanity.lean",
+  "source_files": 12,
+  "sources_sha256": "4eb777f6668adedddbdc169637fd77e0de9e5fa820ddad2477a62a957ab90484",
+  "per_file_sha256": {
+    "Hajari15Cycles.lean": "e76fb32c0705423888c88857c9e997699035f31f28117434bbaf202edd77d6e7",
+    "Hajari15Cycles/CounterexampleK13.lean": "d222ed0fd1572d4733e84092e167576d94ceee6ca9d520edcd633405a4c5d796",
+    "Hajari15Cycles/Defs.lean": "dd04e890953b9f773207e87f8f4138d1c3d1a7664dd3bc0286f1bf7e76a0f4d2",
+    "Hajari15Cycles/ListedCycles.lean": "2626d24addee07e236e80478617d645dee168e284308ee7ecba312351651c64b",
+    "Hajari15Cycles/Main.lean": "7c86049eb1034a1786f337398f1d80136f316d692d4b4b21986d66fb1bb55585",
+    "Hajari15Cycles/PaperDraft2.lean": "83de4b118dee896c773ff70bd79726d347bc901a7a19cba2d5d4cad94c4716e0",
+    "Hajari15Cycles/QuadraticFamily.lean": "fdc34c4ecd3be4e0d6c914f61a9daaf0b969a9d1723c82240241d58cea1dcabb",
+    "Hajari15Cycles/Sanity.lean": "23f5b809df016e679f39ee100ebeeffdb650638958d930576dcc8ec64467520c",
+    "Hajari15Cycles/SmallModuliSweeps.lean": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
+    "Hajari15Cycles/SweepBound.lean": "4f8d7a80d9fed54781105e73b6999214890598a8804907083757420eadb7b048",
+    "Hajari15Cycles/Verify.lean": "ae40e334b74aba53c0ba24750106e59c3695702ff1f5140bab44b96d292ab715",
+    "Hajari15Cycles/VerifyDraft2.lean": "e45865e7101580c8e72ea5a3b68e46273c8024ac3b94b107084473eb319b9774"
+  },
+  "inputs_sha256": {
+    "Hajari15Cycles/Verify.lean": "ae40e334b74aba53c0ba24750106e59c3695702ff1f5140bab44b96d292ab715",
+    "Hajari15Cycles.lean": "e76fb32c0705423888c88857c9e997699035f31f28117434bbaf202edd77d6e7",
+    "Hajari15Cycles/CounterexampleK13.lean": "d222ed0fd1572d4733e84092e167576d94ceee6ca9d520edcd633405a4c5d796",
+    "Hajari15Cycles/Defs.lean": "dd04e890953b9f773207e87f8f4138d1c3d1a7664dd3bc0286f1bf7e76a0f4d2",
+    "Hajari15Cycles/ListedCycles.lean": "2626d24addee07e236e80478617d645dee168e284308ee7ecba312351651c64b",
+    "Hajari15Cycles/Main.lean": "7c86049eb1034a1786f337398f1d80136f316d692d4b4b21986d66fb1bb55585",
+    "Hajari15Cycles/QuadraticFamily.lean": "fdc34c4ecd3be4e0d6c914f61a9daaf0b969a9d1723c82240241d58cea1dcabb",
+    "Hajari15Cycles/SmallModuliSweeps.lean": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
+    "Hajari15Cycles/SweepBound.lean": "4f8d7a80d9fed54781105e73b6999214890598a8804907083757420eadb7b048",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0"
+  },
+  "per_file_code_signatures": {
+    "Hajari15Cycles.lean": {
+      "code_sha256": "4f3d03301ee8893236da8e4c280f09f61c3b5ef88cd2e1e6c29d213f06a8d585",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/CounterexampleK13.lean": {
+      "code_sha256": "84536189418b02eb0725a1982ebc5bd3d4946c76f474cb8848dbb646d9e299d7",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Defs.lean": {
+      "code_sha256": "c1011bc3d5c1c30c25301fc1e1c10e3456533d141c53e770d9862bf8fed5c508",
+      "code_lines": 394,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "mod_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "mod_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          286,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "mod_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          383,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/ListedCycles.lean": {
+      "code_sha256": "7769dff38999659969d6e2777156afa3c916f9ec96dde8fc271b5a0710c61289",
+      "code_lines": 266,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "mod_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "mod_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "mod_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Main.lean": {
+      "code_sha256": "66512f1250dfe95f8251691d56823825f231964c304d006d4d25d3e9ea8e94ac",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/PaperDraft2.lean": {
+      "code_sha256": "84d10f9c00fe1a19181ac4b34e81c354d238f9db8fc9f645ba3f2da508c7ac6a",
+      "code_lines": 233,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/QuadraticFamily.lean": {
+      "code_sha256": "f94c06918627539dec9daa8f3200dc6e572b6209942f4b37be63daf3085cb25e",
+      "code_lines": 656,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          382,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "mod_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ],
+        [
+          408,
+          false,
+          "decl_doc"
+        ],
+        [
+          410,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          426,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "decl_doc"
+        ],
+        [
+          449,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          477,
+          false,
+          "decl_doc"
+        ],
+        [
+          504,
+          false,
+          "decl_doc"
+        ],
+        [
+          571,
+          false,
+          "decl_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          629,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Sanity.lean": {
+      "code_sha256": "8b36bbdd6dc0e295c06c25599419a836500cfec312aef4ec89f4780d401ec012",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/SmallModuliSweeps.lean": {
+      "code_sha256": "651c10949500199884e7312bfb5d7f23b78e430c859bfaa3e9008f17795de183",
+      "code_lines": 296,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/SweepBound.lean": {
+      "code_sha256": "85ddafb345db140a570bb15126d1d61483b716adbd8b4dba635909795ab0e6c9",
+      "code_lines": 292,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "mod_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/Verify.lean": {
+      "code_sha256": "6da73f1fae3324b2d4e5a99f5d6940845710943861e5a7b31b6779e8b9988a8b",
+      "code_lines": 128,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Hajari15Cycles/VerifyDraft2.lean": {
+      "code_sha256": "67c76be49bd5e5c293957cff9f033add9673f0f5734587d555a081868e4aabd0",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0",
+    "lakefile.toml": "70132956299aed299f31d26a065592852a31722b7764c13e9e8553541d5f8473"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Hajari15Cycles.main_prop_listed_nonvacuous",
+      "Hajari15Cycles.onListedCycle_neg_iff_euclidean_nonvacuous",
+      "Hajari15Cycles.k13_unique_min_abs_nonvacuous",
+      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous",
+      "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
+      "Hajari15Cycles.family_returns_and_parityWord_nonvacuous",
+      "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
+      "Hajari15Cycles.family_strict_min_abs_nonvacuous",
+      "Hajari15Cycles.family_not_onListedCycle_nonvacuous",
+      "Hajari15Cycles.family_pairwise_disjoint_nonvacuous",
+      "Hajari15Cycles.mem_familyPairs_iff_nonvacuous",
+      "Hajari15Cycles.card_familyPairs_nonvacuous",
+      "Hajari15Cycles.familyCount_quadratic_error_nonvacuous",
+      "Hajari15Cycles.familyCount_asymptotic_ratio_nonvacuous",
+      "Hajari15Cycles.main_prop_sweep_bound_nonvacuous",
+      "Hajari15Cycles.sanity_hajariMap_pos_odd",
+      "Hajari15Cycles.sanity_hajariMap_pos_even",
+      "Hajari15Cycles.sanity_hajariMap_neg",
+      "Hajari15Cycles.sanity_orbit_pos",
+      "Hajari15Cycles.sanity_orbit_neg",
+      "Hajari15Cycles.sanity_isCycle_pos",
+      "Hajari15Cycles.sanity_isCycle_neg",
+      "Hajari15Cycles.sanity_isPrimitiveCycle_pos",
+      "Hajari15Cycles.sanity_isPrimitiveCycle_neg",
+      "Hajari15Cycles.sanity_cycleSet_pos",
+      "Hajari15Cycles.sanity_cycleSet_neg",
+      "Hajari15Cycles.sanity_parityOf_pos",
+      "Hajari15Cycles.sanity_parityOf_neg",
+      "Hajari15Cycles.sanity_parityWord_pos",
+      "Hajari15Cycles.sanity_parityWord_neg",
+      "Hajari15Cycles.sanity_word3_pos",
+      "Hajari15Cycles.sanity_word3_neg",
+      "Hajari15Cycles.sanity_word15_pos",
+      "Hajari15Cycles.sanity_word15_neg",
+      "Hajari15Cycles.sanity_oddCount_pos",
+      "Hajari15Cycles.sanity_oddCount_neg",
+      "Hajari15Cycles.sanity_evenCount_pos",
+      "Hajari15Cycles.sanity_evenCount_neg",
+      "Hajari15Cycles.sanity_matthewsStart_pos",
+      "Hajari15Cycles.sanity_matthewsStart_neg",
+      "Hajari15Cycles.sanity_isMatthewsParam_pos",
+      "Hajari15Cycles.sanity_isMatthewsParam_neg",
+      "Hajari15Cycles.sanity_onListedCycle_pos",
+      "Hajari15Cycles.sanity_onListedCycle_neg",
+      "Hajari15Cycles.sanity_matthewsParams_pos",
+      "Hajari15Cycles.sanity_matthewsParams_neg",
+      "Hajari15Cycles.sanity_isFamilyParam_pos",
+      "Hajari15Cycles.sanity_isFamilyParam_neg",
+      "Hajari15Cycles.sanity_familyStart_pos",
+      "Hajari15Cycles.sanity_familyStart_neg",
+      "Hajari15Cycles.sanity_allTenCarries_pos",
+      "Hajari15Cycles.sanity_allTenCarries_neg",
+      "Hajari15Cycles.sanity_allTenCarryValues_pos",
+      "Hajari15Cycles.sanity_allTenCarryValues_neg",
+      "Hajari15Cycles.sanity_familyJCount_pos",
+      "Hajari15Cycles.sanity_familyJCount_neg",
+      "Hajari15Cycles.sanity_familyCCount_pos",
+      "Hajari15Cycles.sanity_familyCCount_neg",
+      "Hajari15Cycles.sanity_familyCountFormula_pos",
+      "Hajari15Cycles.sanity_familyCountFormula_neg",
+      "Hajari15Cycles.sanity_familyPairs_pos",
+      "Hajari15Cycles.sanity_familyPairs_neg"
+    ],
+    "nonvacuous_witnesses": 15,
+    "positive_tests": 27,
+    "negative_tests": 20,
+    "errors": []
+  },
+  "declarations_verified": 126,
+  "axioms_stdout_sha256": "f6b9a3d71cc5b9c3a4deac9546e973540252a1c385b85370f8b40cb407afb78a",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1610,1082 +2684,6 @@
         "statement": "∃ (k : ℤ) (j₁ : ℤ) (c₁ : ℤ) (j₂ : ℤ) (c₂ : ℤ) (_ : Hajari15Cycles.IsFamilyParam k j₁ c₁) (_ : Hajari15Cycles.IsFamilyParam k j₂ c₂) (_ : (j₁, c₁) ≠ (j₂, c₂)), True"
       }
     ]
-  },
-  "target": "Hajari15Cycles",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "Hajari15Cycles/Sanity.lean",
-  "source_files": 12,
-  "sources_sha256": "149ee1518c3db1a985cb11c01abff49ac4cdc3e46f1512bb8fb71c3e66fb3932",
-  "per_file_sha256": {
-    "Hajari15Cycles.lean": "e76fb32c0705423888c88857c9e997699035f31f28117434bbaf202edd77d6e7",
-    "Hajari15Cycles/CounterexampleK13.lean": "d64ba43f88de9ee535e0205b1b71904687eb2520e8287809459b509ee4aa70ec",
-    "Hajari15Cycles/Defs.lean": "dd04e890953b9f773207e87f8f4138d1c3d1a7664dd3bc0286f1bf7e76a0f4d2",
-    "Hajari15Cycles/ListedCycles.lean": "2626d24addee07e236e80478617d645dee168e284308ee7ecba312351651c64b",
-    "Hajari15Cycles/Main.lean": "7c86049eb1034a1786f337398f1d80136f316d692d4b4b21986d66fb1bb55585",
-    "Hajari15Cycles/PaperDraft2.lean": "83de4b118dee896c773ff70bd79726d347bc901a7a19cba2d5d4cad94c4716e0",
-    "Hajari15Cycles/QuadraticFamily.lean": "fdc34c4ecd3be4e0d6c914f61a9daaf0b969a9d1723c82240241d58cea1dcabb",
-    "Hajari15Cycles/Sanity.lean": "37a8ce58c59d586ac0d1de9b08ef93187502f85937c0bf2c1cff4f550f38a8a8",
-    "Hajari15Cycles/SmallModuliSweeps.lean": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
-    "Hajari15Cycles/SweepBound.lean": "4f8d7a80d9fed54781105e73b6999214890598a8804907083757420eadb7b048",
-    "Hajari15Cycles/Verify.lean": "ae40e334b74aba53c0ba24750106e59c3695702ff1f5140bab44b96d292ab715",
-    "Hajari15Cycles/VerifyDraft2.lean": "e45865e7101580c8e72ea5a3b68e46273c8024ac3b94b107084473eb319b9774"
-  },
-  "inputs_sha256": {
-    "Hajari15Cycles/Verify.lean": "ae40e334b74aba53c0ba24750106e59c3695702ff1f5140bab44b96d292ab715",
-    "Hajari15Cycles.lean": "e76fb32c0705423888c88857c9e997699035f31f28117434bbaf202edd77d6e7",
-    "Hajari15Cycles/CounterexampleK13.lean": "d64ba43f88de9ee535e0205b1b71904687eb2520e8287809459b509ee4aa70ec",
-    "Hajari15Cycles/Defs.lean": "dd04e890953b9f773207e87f8f4138d1c3d1a7664dd3bc0286f1bf7e76a0f4d2",
-    "Hajari15Cycles/ListedCycles.lean": "2626d24addee07e236e80478617d645dee168e284308ee7ecba312351651c64b",
-    "Hajari15Cycles/Main.lean": "7c86049eb1034a1786f337398f1d80136f316d692d4b4b21986d66fb1bb55585",
-    "Hajari15Cycles/QuadraticFamily.lean": "fdc34c4ecd3be4e0d6c914f61a9daaf0b969a9d1723c82240241d58cea1dcabb",
-    "Hajari15Cycles/SmallModuliSweeps.lean": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
-    "Hajari15Cycles/SweepBound.lean": "4f8d7a80d9fed54781105e73b6999214890598a8804907083757420eadb7b048",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0"
-  },
-  "per_file_code_signatures": {
-    "Hajari15Cycles.lean": {
-      "code_sha256": "4f3d03301ee8893236da8e4c280f09f61c3b5ef88cd2e1e6c29d213f06a8d585",
-      "code_lines": 8,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/CounterexampleK13.lean": {
-      "code_sha256": "84536189418b02eb0725a1982ebc5bd3d4946c76f474cb8848dbb646d9e299d7",
-      "code_lines": 128,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "mod_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/Defs.lean": {
-      "code_sha256": "c1011bc3d5c1c30c25301fc1e1c10e3456533d141c53e770d9862bf8fed5c508",
-      "code_lines": 394,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "mod_doc"
-        ],
-        [
-          99,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "mod_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ],
-        [
-          158,
-          false,
-          "decl_doc"
-        ],
-        [
-          179,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          212,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "decl_doc"
-        ],
-        [
-          253,
-          false,
-          "decl_doc"
-        ],
-        [
-          260,
-          false,
-          "decl_doc"
-        ],
-        [
-          286,
-          false,
-          "decl_doc"
-        ],
-        [
-          290,
-          false,
-          "decl_doc"
-        ],
-        [
-          300,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          304,
-          false,
-          "decl_doc"
-        ],
-        [
-          307,
-          false,
-          "decl_doc"
-        ],
-        [
-          363,
-          false,
-          "mod_doc"
-        ],
-        [
-          363,
-          false,
-          "decl_doc"
-        ],
-        [
-          365,
-          false,
-          "decl_doc"
-        ],
-        [
-          374,
-          false,
-          "mod_doc"
-        ],
-        [
-          374,
-          false,
-          "decl_doc"
-        ],
-        [
-          376,
-          false,
-          "decl_doc"
-        ],
-        [
-          378,
-          false,
-          "decl_doc"
-        ],
-        [
-          380,
-          false,
-          "decl_doc"
-        ],
-        [
-          383,
-          false,
-          "decl_doc"
-        ],
-        [
-          388,
-          false,
-          "decl_doc"
-        ],
-        [
-          391,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/ListedCycles.lean": {
-      "code_sha256": "7769dff38999659969d6e2777156afa3c916f9ec96dde8fc271b5a0710c61289",
-      "code_lines": 266,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "mod_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "decl_doc"
-        ],
-        [
-          122,
-          false,
-          "decl_doc"
-        ],
-        [
-          129,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          185,
-          false,
-          "mod_doc"
-        ],
-        [
-          185,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          222,
-          false,
-          "decl_doc"
-        ],
-        [
-          239,
-          false,
-          "mod_doc"
-        ],
-        [
-          239,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/Main.lean": {
-      "code_sha256": "66512f1250dfe95f8251691d56823825f231964c304d006d4d25d3e9ea8e94ac",
-      "code_lines": 74,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/PaperDraft2.lean": {
-      "code_sha256": "84d10f9c00fe1a19181ac4b34e81c354d238f9db8fc9f645ba3f2da508c7ac6a",
-      "code_lines": 233,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          130,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          183,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/QuadraticFamily.lean": {
-      "code_sha256": "f94c06918627539dec9daa8f3200dc6e572b6209942f4b37be63daf3085cb25e",
-      "code_lines": 656,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "mod_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          131,
-          false,
-          "decl_doc"
-        ],
-        [
-          264,
-          false,
-          "decl_doc"
-        ],
-        [
-          291,
-          false,
-          "mod_doc"
-        ],
-        [
-          291,
-          false,
-          "decl_doc"
-        ],
-        [
-          300,
-          false,
-          "decl_doc"
-        ],
-        [
-          307,
-          false,
-          "decl_doc"
-        ],
-        [
-          314,
-          false,
-          "decl_doc"
-        ],
-        [
-          382,
-          false,
-          "decl_doc"
-        ],
-        [
-          396,
-          false,
-          "decl_doc"
-        ],
-        [
-          406,
-          false,
-          "mod_doc"
-        ],
-        [
-          406,
-          false,
-          "decl_doc"
-        ],
-        [
-          408,
-          false,
-          "decl_doc"
-        ],
-        [
-          410,
-          false,
-          "decl_doc"
-        ],
-        [
-          412,
-          false,
-          "decl_doc"
-        ],
-        [
-          426,
-          false,
-          "decl_doc"
-        ],
-        [
-          439,
-          false,
-          "decl_doc"
-        ],
-        [
-          442,
-          false,
-          "decl_doc"
-        ],
-        [
-          449,
-          false,
-          "decl_doc"
-        ],
-        [
-          455,
-          false,
-          "decl_doc"
-        ],
-        [
-          477,
-          false,
-          "decl_doc"
-        ],
-        [
-          504,
-          false,
-          "decl_doc"
-        ],
-        [
-          571,
-          false,
-          "decl_doc"
-        ],
-        [
-          604,
-          false,
-          "decl_doc"
-        ],
-        [
-          614,
-          false,
-          "decl_doc"
-        ],
-        [
-          629,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/Sanity.lean": {
-      "code_sha256": "8b36bbdd6dc0e295c06c25599419a836500cfec312aef4ec89f4780d401ec012",
-      "code_lines": 136,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          64,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/SmallModuliSweeps.lean": {
-      "code_sha256": "651c10949500199884e7312bfb5d7f23b78e430c859bfaa3e9008f17795de183",
-      "code_lines": 296,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "mod_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          107,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ],
-        [
-          204,
-          false,
-          "mod_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          219,
-          false,
-          "decl_doc"
-        ],
-        [
-          227,
-          false,
-          "decl_doc"
-        ],
-        [
-          235,
-          false,
-          "decl_doc"
-        ],
-        [
-          243,
-          false,
-          "decl_doc"
-        ],
-        [
-          251,
-          false,
-          "decl_doc"
-        ],
-        [
-          263,
-          false,
-          "decl_doc"
-        ],
-        [
-          275,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/SweepBound.lean": {
-      "code_sha256": "85ddafb345db140a570bb15126d1d61483b716adbd8b4dba635909795ab0e6c9",
-      "code_lines": 292,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "mod_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "mod_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          267,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/Verify.lean": {
-      "code_sha256": "6da73f1fae3324b2d4e5a99f5d6940845710943861e5a7b31b6779e8b9988a8b",
-      "code_lines": 128,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Hajari15Cycles/VerifyDraft2.lean": {
-      "code_sha256": "67c76be49bd5e5c293957cff9f033add9673f0f5734587d555a081868e4aabd0",
-      "code_lines": 135,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "ab7820332abb7f8e676533c6b56110d900e24d5d900013d818b1a84d9b2291d0",
-    "lakefile.toml": "70132956299aed299f31d26a065592852a31722b7764c13e9e8553541d5f8473"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "Hajari15Cycles.main_prop_listed_nonvacuous",
-      "Hajari15Cycles.onListedCycle_neg_iff_euclidean_nonvacuous",
-      "Hajari15Cycles.k13_unique_min_abs_nonvacuous",
-      "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous",
-      "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
-      "Hajari15Cycles.isFamilyParam_15_3_2",
-      "Hajari15Cycles.isFamilyParam_25_5_2",
-      "Hajari15Cycles.isFamilyParam_25_5_4",
-      "Hajari15Cycles.family_returns_and_parityWord_nonvacuous",
-      "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
-      "Hajari15Cycles.family_strict_min_abs_nonvacuous",
-      "Hajari15Cycles.family_not_onListedCycle_nonvacuous",
-      "Hajari15Cycles.family_pairwise_disjoint_nonvacuous",
-      "Hajari15Cycles.mem_familyPairs_iff_nonvacuous",
-      "Hajari15Cycles.card_familyPairs_nonvacuous",
-      "Hajari15Cycles.familyCount_quadratic_error_nonvacuous",
-      "Hajari15Cycles.familyCount_asymptotic_ratio_nonvacuous",
-      "Hajari15Cycles.main_prop_sweep_bound_nonvacuous",
-      "Hajari15Cycles.sanity_hajariMap_pos_odd",
-      "Hajari15Cycles.sanity_hajariMap_pos_even",
-      "Hajari15Cycles.sanity_hajariMap_neg",
-      "Hajari15Cycles.sanity_orbit_pos",
-      "Hajari15Cycles.sanity_orbit_neg",
-      "Hajari15Cycles.sanity_isCycle_pos",
-      "Hajari15Cycles.sanity_isCycle_neg",
-      "Hajari15Cycles.sanity_isPrimitiveCycle_pos",
-      "Hajari15Cycles.sanity_isPrimitiveCycle_neg",
-      "Hajari15Cycles.sanity_cycleSet_pos",
-      "Hajari15Cycles.sanity_cycleSet_neg",
-      "Hajari15Cycles.sanity_parityOf_pos",
-      "Hajari15Cycles.sanity_parityOf_neg",
-      "Hajari15Cycles.sanity_parityWord_pos",
-      "Hajari15Cycles.sanity_parityWord_neg",
-      "Hajari15Cycles.sanity_word3_pos",
-      "Hajari15Cycles.sanity_word3_neg",
-      "Hajari15Cycles.sanity_word15_pos",
-      "Hajari15Cycles.sanity_word15_neg",
-      "Hajari15Cycles.sanity_oddCount_pos",
-      "Hajari15Cycles.sanity_oddCount_neg",
-      "Hajari15Cycles.sanity_evenCount_pos",
-      "Hajari15Cycles.sanity_evenCount_neg",
-      "Hajari15Cycles.sanity_matthewsStart_pos",
-      "Hajari15Cycles.sanity_matthewsStart_neg",
-      "Hajari15Cycles.sanity_isMatthewsParam_pos",
-      "Hajari15Cycles.sanity_isMatthewsParam_neg",
-      "Hajari15Cycles.sanity_onListedCycle_pos",
-      "Hajari15Cycles.sanity_onListedCycle_neg",
-      "Hajari15Cycles.sanity_matthewsParams_pos",
-      "Hajari15Cycles.sanity_matthewsParams_neg",
-      "Hajari15Cycles.sanity_isFamilyParam_pos",
-      "Hajari15Cycles.sanity_isFamilyParam_neg",
-      "Hajari15Cycles.sanity_familyStart_pos",
-      "Hajari15Cycles.sanity_familyStart_neg",
-      "Hajari15Cycles.sanity_allTenCarries_pos",
-      "Hajari15Cycles.sanity_allTenCarries_neg",
-      "Hajari15Cycles.sanity_allTenCarryValues_pos",
-      "Hajari15Cycles.sanity_allTenCarryValues_neg",
-      "Hajari15Cycles.sanity_familyJCount_pos",
-      "Hajari15Cycles.sanity_familyJCount_neg",
-      "Hajari15Cycles.sanity_familyCCount_pos",
-      "Hajari15Cycles.sanity_familyCCount_neg",
-      "Hajari15Cycles.sanity_familyCountFormula_pos",
-      "Hajari15Cycles.sanity_familyCountFormula_neg",
-      "Hajari15Cycles.sanity_familyPairs_pos",
-      "Hajari15Cycles.sanity_familyPairs_neg"
-    ],
-    "nonvacuous_witnesses": 15,
-    "positive_tests": 30,
-    "negative_tests": 20,
-    "errors": []
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {
