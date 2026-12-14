@@ -43,7 +43,7 @@ Every binder-bearing compared theorem in `Challenge.lean` has a kernel-bound `âˆ
 lake build
 ```
 
-`Hajari15Cycles/Verify.lean` prints the axioms of all 126 public theorems in `Hajari15Cycles`. `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
+`Hajari15Cycles/Verify.lean` prints the axioms of all 126 public theorems in the seven modules imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`, `QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`). `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
 
 ## Prior Work and Antecedents
 

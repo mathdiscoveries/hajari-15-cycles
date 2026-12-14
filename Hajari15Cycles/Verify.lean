@@ -10,8 +10,9 @@ public import Hajari15Cycles
 /-!
 # Axiom Verification Audit for `Hajari15Cycles`
 
-Prints the Lean 4 kernel axioms used by 100% of public theorems in `Hajari15Cycles`
-(post #37 `hajari-15-cycles`). A clean pure-kernel audit must show ONLY Lean's standard
+Prints the Lean 4 kernel axioms used by all 126 public theorems in the seven modules
+imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`,
+`QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`). A clean pure-kernel audit must show ONLY Lean's standard
 axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
 -/

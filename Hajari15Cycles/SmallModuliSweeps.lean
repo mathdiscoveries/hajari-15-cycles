@@ -375,10 +375,13 @@ theorem sweep_k15_complete {x : ℤ} {L : ℕ}
     have hprim43 := k15_smallest_family_witness.1
     exact primitive_cycles_eq_of_mem hprim hprim43 hmem (mem_cycleSet_self hprim43.1)
 
-/-- **Exact Threshold Theorem (`k = 13` is the First Unlisted Balanced Cycle):**
+/-- **Small-Moduli Threshold Classification (`k ≤ 15`):**
 For every odd `k ∈ {3, 5, 7, 9, 11}`, Matthews's list exhausts all negative `b ≥ 2a` cycles
-(`E(k) = 0`), whereas for every odd `k ≥ 13` an unlisted primitive 15-cycle exists (and is unique
-at `k = 13` and `k = 15`). -/
+(`E(k) = 0`). At `k = 13` and `k = 15`, every negative `b ≥ 2a` cycle is listed or is the unique
+unlisted primitive 15-cycle through `-33` (respectively `-43`). Existence of an unlisted primitive
+15-cycle for every odd `k ≥ 13` is the separate theorem `matthews_incomplete_all_odd_ge_13`
+(`QuadraticFamily.lean`), which combines the `k = 13` witness with the symbolic family for
+`k ≥ 15`. -/
 theorem small_moduli_threshold_classification :
     (∀ k ∈ ({3, 5, 7, 9, 11} : Finset ℤ), ∀ x : ℤ, ∀ L : ℕ,
       x < 0 → IsPrimitiveCycle k x L →

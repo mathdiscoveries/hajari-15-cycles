@@ -132,26 +132,153 @@
       ]
     },
     {
+      "path": "Hajari15Cycles/SmallModuliSweeps.lean",
+      "source_sha256": "a81a4dbcb9cabe023ce90f0a507ab73c1f53435792c9e2bcd804201013f29555",
+      "source_lines": 406,
+      "reader_sha256": "a81a4dbcb9cabe023ce90f0a507ab73c1f53435792c9e2bcd804201013f29555",
+      "reader_lines": 406,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a88957a4c68957862edb49000ee0e6c8d03c6d39fcba149af742aea147760cc4",
+      "dossier_code_sha256": "651c10949500199884e7312bfb5d7f23b78e430c859bfaa3e9008f17795de183",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "Hajari15Cycles/fidelity.json",
       "source_sha256": "6d679aae9da621d1b41f9ba968398237aafb1cbfde9dde7a52a41f722b8132bc",
       "source_lines": 331,
-      "reader_sha256": "885027cd13e14e4de32012f892a1dadba7a23093105d2ffc9f1530360428c2a6",
+      "reader_sha256": "0138263baac23156c7a44af59770e13e602852e6179929bc065da5aa225a3897",
       "reader_lines": 287,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "Hajari15Cycles/receipt.json",
-      "source_sha256": "80a5409aa47b31505cfeee519fb7b3a555e0268ef2db6e1ee4fec189a832298b",
-      "source_lines": 3062,
-      "reader_sha256": "c3d4399f53435e375569633cd46ee547ad5251934711720fcf098395132c610d",
+      "source_sha256": "2fe5299edb259744fc71a186cab392f5be455c0da6f490f80654e378ff15c9bb",
+      "source_lines": 3063,
+      "reader_sha256": "163229a30ff43be74252b802ca42f0f60ace32c0ec5bc81a6a6c492884e2c00f",
       "reader_lines": 2695,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "bca11116f94a804527696e3e919224ad6e6483c8c46d7dbd12f064b05e7d78b6",
+      "source_sha256": "4242676f92a05d38800a05b7a0704ccdf44f345c156d0bafc63a222bc3b18b2d",
       "source_lines": 61,
-      "reader_sha256": "c85713da47a8fb2fc6ffd2f93d8f27ed8b160b2003254de6b015b49b3df18ec0",
+      "reader_sha256": "95e29bdac84af6d38609894bc099d65e1931729e9c0d9a8f7e18cbdf7f2c7749",
       "reader_lines": 63,
       "summary": "reader checksum note added"
     },
