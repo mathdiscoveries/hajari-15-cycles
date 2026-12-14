@@ -375,7 +375,7 @@ theorem sweep_k15_complete {x : ℤ} {L : ℕ}
     have hprim43 := k15_smallest_family_witness.1
     exact primitive_cycles_eq_of_mem hprim hprim43 hmem (mem_cycleSet_self hprim43.1)
 
-/-- **Small-Moduli Threshold Classification (`k ≤ 15`):**
+/-- **Small-Moduli Threshold Classification (odd `3 ≤ k ≤ 15`):**
 For every odd `k ∈ {3, 5, 7, 9, 11}`, Matthews's list exhausts all negative `b ≥ 2a` cycles
 (`E(k) = 0`). At `k = 13` and `k = 15`, every negative `b ≥ 2a` cycle is listed or is the unique
 unlisted primitive 15-cycle through `-33` (respectively `-43`). Existence of an unlisted primitive

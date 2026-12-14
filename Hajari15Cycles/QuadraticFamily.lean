@@ -14,7 +14,7 @@ public import Mathlib.Order.Interval.Finset.Nat
 import Mathlib.Tactic
 
 /-!
-# Theorem 3: Complete Quadratic 15-Cycle Family for Every Odd `k ≥ 15`
+# Theorem 3: A Quadratic Family of 15-Cycles for Every Odd `k ≥ 15`
 
 Formalizes all three parts of Theorem 3 (`thm:family`) of *The 15-step loops of Hajari's maps*
 (`hajari-15-cycles`):
@@ -30,6 +30,8 @@ Formalizes all three parts of Theorem 3 (`thm:family`) of *The 15-step loops of 
    satisfies `|x_0| < |x_n|` for all `1 ≤ n ≤ 14`, and distinct valid pairs `(j, c)` generate
    pairwise disjoint 15-cycles.
 3. **Exact counting formula `F(k)`, universal coverage for odd `k ≥ 15`, and quadratic growth:**
+   `F(k)` counts the family cycles only, i.e. the starts `-(j * k - c)` whose pair `(j, c)`
+   satisfies the carry conditions of part 1; it is not a count of all primitive 15-cycles.
    Proves the exact formula
    `F(k) = (⌊(k - 5)/10⌋ - ⌈(k - 5)/18⌉ + 1) * ⌊(k - 3)/10⌋ ≥ 1`
    for every odd `k ≥ 15`, explicit linear error bounds `|F(k) - k^2 / 225| ≤ (9/50) * k` (and

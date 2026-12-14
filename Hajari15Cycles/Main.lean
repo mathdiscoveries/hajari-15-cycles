@@ -24,7 +24,7 @@ Collects the top-level headline theorems formalizing *The 15-step loops of Hajar
   disjoint primitive 3-cycles with exact Euclidean-division membership criterion.
 - `main_prop_k13`: Proposition 2 — at `k = 13`, `x_0 = -33` generates a primitive 15-cycle
   peaking at `-154,847,784` omitted from all 42 listed 3-cycles.
-- `main_thm_family`: Theorem 3 — complete symbolic 15-cycle family, converse carry equivalence,
+- `main_thm_family`: Theorem 3 — a quadratic family of 15-cycles, converse carry equivalence,
   unique strict least magnitude, pairwise disjointness, exact counting formula `F(k) ≥ 1`, and
   quadratic growth `|F(k) - k^2 / 225| ≤ (9 / 50) * k`.
 - `main_prop_sweep_bound`: Proposition 4 — every negative cycle with `a ≥ 1` and `b ≥ 2a` visits
@@ -66,9 +66,10 @@ theorem main_prop_k13 :
     (∀ n : ℕ, ¬ OnListedCycle 13 (orbit 13 (-33) n)) :=
   prop_k13
 
-/-- **Headline Theorem 3 (Theorem 3):** Complete quadratic 15-cycle family for odd `k ≥ 15`,
+/-- **Headline Theorem 3 (Theorem 3):** A quadratic family of 15-cycles for odd `k ≥ 15`,
 converse carry equivalence, primitivity, unique strict least magnitude, pairwise disjointness,
-exact count `F(k)`, and linear error bound for `k^2 / 225`. -/
+exact count `F(k)` of the cycles whose parameters satisfy the carry conditions, and linear error
+bound for `k^2 / 225`. -/
 theorem main_thm_family :
     (∀ k j c : ℤ, Odd k → 1 ≤ k → Odd j → Even c →
       (AllTenCarryValues k j c ↔ IsFamilyParam k j c)) ∧

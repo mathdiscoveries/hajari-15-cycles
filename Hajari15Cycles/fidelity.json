@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "Hajari15Cycles",
   "spec_module": "Challenge",
-  "sources_sha256": "35a018b66e802794bd6b675c77e847df8477cd23565113b374034a7c7cc031d0",
+  "sources_sha256": "95d216d15a9ee162b9ca568904e84d5d179250ab03c0dc80717b2999d254e1c5",
   "verdict": "PASS",
   "blocking_reds": 0,
   "claims": [

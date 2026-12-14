@@ -223,7 +223,7 @@ theorem paper_prop4_sweep_bound :
   ⟨fun hk hx hcyc ha hb => prop_sweep_bound hk hx hcyc ha hb,
    fun hk hx hcyc ha hb => prop_sweep_bound_odd hk hx hcyc ha hb⟩
 
-/-- **Draft 2 Proposition 5 (Pure-Kernel Threshold Classification for `k ≤ 15` and Worked
+/-- **Draft 2 Proposition 5 (Pure-Kernel Threshold Classification for odd `3 ≤ k ≤ 15` and Worked
 Witnesses):** exact classification of all `b ≥ 2a` negative cycles for `k ∈ {3, 5, 7, 9, 11, 13, 15}`
 (`E(k) = 0` for `k ≤ 11`, unique `-33` at `k = 13`, unique `-43` at `k = 15`), universal
 incompleteness for all odd `k ≥ 13`, and exact pure-kernel verification of the worked `k = 3`,
