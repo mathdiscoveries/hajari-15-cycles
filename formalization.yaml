@@ -26,7 +26,7 @@ project:
 
 classification:
   arxiv: ["math.DS", "math.NT"]
-  msc2020: ["11B83", "11B37", "11Y55", "68V20"]
+  msc2020: ["11B83", "11B37", "11Y55"]
 
 sources:
   - title: "15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15"

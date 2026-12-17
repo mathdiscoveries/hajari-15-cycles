@@ -43,7 +43,7 @@ Every binder-bearing compared theorem in `Challenge.lean` has a kernel-bound `âˆ
 lake build
 ```
 
-`Hajari15Cycles/Verify.lean` prints the axioms of all 126 public theorems in the seven modules imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`, `QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`). `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
+`Hajari15Cycles/Verify.lean` prints the axioms of 126 explicitly listed public theorems in the seven modules imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`, `QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`). `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
 
 ## Prior Work and Antecedents
 
@@ -58,6 +58,6 @@ lake build
 
 ## Provenance and Review Status
 
-Generated and checked by AI systems. No human mathematician has yet refereed the proof. The package has not been submitted to the Palomar Registry, and no independent Palomar Comparator replay has been run.
+Generated and checked by AI systems. No human mathematician has yet refereed the proof. No independent Palomar Comparator replay has been run.
 
 Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
