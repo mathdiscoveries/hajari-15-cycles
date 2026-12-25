@@ -1,0 +1,8 @@
+Section 1: 44200 listed 3-cycles across 50 odd moduli (3 <= k <= 101), 0 failures
+Section 2 (k=13): -33 -> peak -154847784, 9/10 non-exact, 168^5/13^10 = 0.970762, recip = 1.030118
+Section 2 (k=15): -43 -> peak -479699360, remainders [13, 13, 3, 5, 10, 12, 12, 6, 4, 13]
+Section 3: symbolic x15==x0 verified; converse box 473536 agree, 0 differ (19532 members)
+Section 4: verified 735691 family cycles (k <= 201: 5727, k <= 401: 46627), 0 failures
+Section 5: live 50-modulus odd sweep matches sweeps-k3-101.tsv; E(101)=100, max_len=135; neg 10^6 (k<=11) listed-only, floors={3: 1565, 5: 821, 7: 1411, 9: 530, 11: 866}; pos 10^5 (all 50 odd k) 0 cycles (max descent steps=111879)
+Section 6: controls 4/4; Box 1 c13[-1]=-33, c15[-1]=-43
+ALL CHECKS PASSED
