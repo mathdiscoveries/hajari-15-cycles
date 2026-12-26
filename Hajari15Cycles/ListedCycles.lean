@@ -8,7 +8,9 @@ module
 public import Hajari15Cycles.Defs
 public import Mathlib.Data.Finset.Prod
 
-import Mathlib.Tactic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Proposition 1: Matthews's Listed 3-Cycles and Exact Euclidean Membership Criterion

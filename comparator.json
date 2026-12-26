@@ -4,8 +4,10 @@
   "theorem_names": [
     "Hajari15Cycles.main_prop_listed",
     "Hajari15Cycles.onListedCycle_neg_iff_euclidean",
+    "Hajari15Cycles.paper_prop1_listed",
     "Hajari15Cycles.main_prop_k13",
     "Hajari15Cycles.k13_unique_min_abs",
+    "Hajari15Cycles.paper_prop2_k13",
     "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam",
     "Hajari15Cycles.allTenCarries_iff_familyParam",
     "Hajari15Cycles.family_returns_and_parityWord",
@@ -17,9 +19,11 @@
     "Hajari15Cycles.card_familyPairs",
     "Hajari15Cycles.familyCount_quadratic_error",
     "Hajari15Cycles.familyCount_asymptotic_ratio",
+    "Hajari15Cycles.paper_thm3_family",
     "Hajari15Cycles.main_prop_sweep_bound",
     "Hajari15Cycles.main_threshold_and_incompleteness",
-    "Hajari15Cycles.k15_smallest_family_witness"
+    "Hajari15Cycles.k15_smallest_family_witness",
+    "Hajari15Cycles.paper_prop5_threshold_and_witnesses"
   ],
   "definition_names": [],
   "permitted_axioms": [

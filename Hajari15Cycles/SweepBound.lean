@@ -8,7 +8,14 @@ module
 public import Hajari15Cycles.Defs
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
-import Mathlib.Tactic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Data.Finset.Max
+import Mathlib.Tactic.ByContra
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
 
 /-!
 # Proposition 4: Magnitude Bound for Balanced and Contracting Negative Cycles

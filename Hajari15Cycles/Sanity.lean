@@ -8,7 +8,8 @@ module
 
 public import Hajari15Cycles
 
-import Mathlib.Tactic
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.NormNum
 
 /-!
 # Hypothesis-Satisfiability Witnesses and Definition Tests (`Hajari15Cycles.Sanity`)
@@ -197,5 +198,92 @@ theorem sanity_familyCountFormula_neg : familyCountFormula 15 ≠ 0 := by decide
 
 theorem sanity_familyPairs_pos : (3, 2) ∈ familyPairs 15 := by decide
 theorem sanity_familyPairs_neg : (3, 4) ∉ familyPairs 15 := by decide
+
+theorem sanity_k13OrbitTable_pos : k13OrbitTable 9 = -154847784 := rfl
+theorem sanity_k13OrbitTable_neg : k13OrbitTable 1 ≠ -33 := by decide
+
+theorem sanity_k15OrbitTable_pos : k15OrbitTable 9 = -479699360 := rfl
+theorem sanity_k15OrbitTable_neg : k15OrbitTable 1 ≠ -43 := by decide
+
+theorem sanity_famPoly_pos : famPoly 15 3 2 2 = -643 := rfl
+theorem sanity_famPoly_neg : famPoly 15 3 2 1 ≠ -43 := by decide
+
+/-! ### The three definitions restated for `Challenge.lean`
+
+`Challenge.lean` may not use a tactic inside a definition, so the branch for an index of at
+least 16, which cannot occur, is now closed by a term instead of `omega`. Each definition
+equals its former version by `rfl`. -/
+
+/-- `k13OrbitTable` as it was written before, with its impossible branch closed by `omega`. -/
+def k13OrbitTableBefore : Fin 16 → ℤ
+  | ⟨0, _⟩  => -33
+  | ⟨1, _⟩  => -5544
+  | ⟨2, _⟩  => -427
+  | ⟨3, _⟩  => -71736
+  | ⟨4, _⟩  => -5519
+  | ⟨5, _⟩  => -927192
+  | ⟨6, _⟩  => -71323
+  | ⟨7, _⟩  => -11982264
+  | ⟨8, _⟩  => -921713
+  | ⟨9, _⟩  => -154847784
+  | ⟨10, _⟩ => -11911368
+  | ⟨11, _⟩ => -916260
+  | ⟨12, _⟩ => -70482
+  | ⟨13, _⟩ => -5422
+  | ⟨14, _⟩ => -418
+  | ⟨15, _⟩ => -33
+  | ⟨_ + 16, h⟩ => absurd h (by omega)
+
+/-- `k15OrbitTable` as it was written before, with its impossible branch closed by `omega`. -/
+def k15OrbitTableBefore : Fin 16 → ℤ
+  | ⟨0, _⟩  => -43
+  | ⟨1, _⟩  => -9632
+  | ⟨2, _⟩  => -643
+  | ⟨3, _⟩  => -144032
+  | ⟨4, _⟩  => -9603
+  | ⟨5, _⟩  => -2151072
+  | ⟨6, _⟩  => -143405
+  | ⟨7, _⟩  => -32122720
+  | ⟨8, _⟩  => -2141515
+  | ⟨9, _⟩  => -479699360
+  | ⟨10, _⟩ => -31979958
+  | ⟨11, _⟩ => -2131998
+  | ⟨12, _⟩ => -142134
+  | ⟨13, _⟩ => -9476
+  | ⟨14, _⟩ => -632
+  | ⟨15, _⟩ => -43
+  | ⟨_ + 16, h⟩ => absurd h (by omega)
+
+/-- `famPoly` as it was written before, with its impossible branch closed by `omega`. -/
+def famPolyBefore (k j c : ℤ) : Fin 16 → ℤ
+  | ⟨0, _⟩  => -j * k + c
+  | ⟨1, _⟩  => -j * k ^ 3 + c * k ^ 2 + j * k - c
+  | ⟨2, _⟩  => -j * k ^ 2 + c * k + (j - 1)
+  | ⟨3, _⟩  => -j * k ^ 4 + c * k ^ 3 + (2 * j - 1) * k ^ 2 - c * k + (1 - j)
+  | ⟨4, _⟩  => -j * k ^ 3 + c * k ^ 2 + (2 * j - 1) * k + (-c - 1)
+  | ⟨5, _⟩  => -j * k ^ 5 + c * k ^ 4 + (3 * j - 1) * k ^ 3 + (-2 * c - 1) * k ^ 2 +
+               (1 - 2 * j) * k + (c + 1)
+  | ⟨6, _⟩  => -j * k ^ 4 + c * k ^ 3 + (3 * j - 1) * k ^ 2 + (-2 * c - 1) * k + (1 - 2 * j)
+  | ⟨7, _⟩  => -j * k ^ 6 + c * k ^ 5 + (4 * j - 1) * k ^ 4 + (-3 * c - 1) * k ^ 3 +
+               (2 - 5 * j) * k ^ 2 + (2 * c + 1) * k + (2 * j - 1)
+  | ⟨8, _⟩  => -j * k ^ 5 + c * k ^ 4 + (4 * j - 1) * k ^ 3 + (-3 * c - 1) * k ^ 2 +
+               (2 - 5 * j) * k + (2 * c + 1)
+  | ⟨9, _⟩  => -j * k ^ 7 + c * k ^ 6 + (5 * j - 1) * k ^ 5 + (-4 * c - 1) * k ^ 4 +
+               (3 - 9 * j) * k ^ 3 + (5 * c + 2) * k ^ 2 + (5 * j - 2) * k + (-2 * c - 1)
+  | ⟨10, _⟩ => -j * k ^ 6 + c * k ^ 5 + (5 * j - 1) * k ^ 4 + (-4 * c - 1) * k ^ 3 +
+               (3 - 9 * j) * k ^ 2 + (5 * c + 2) * k + (5 * j - 3)
+  | ⟨11, _⟩ => -j * k ^ 5 + c * k ^ 4 + (5 * j - 1) * k ^ 3 + (-4 * c - 1) * k ^ 2 +
+               (3 - 9 * j) * k + (5 * c + 2)
+  | ⟨12, _⟩ => -j * k ^ 4 + c * k ^ 3 + (5 * j - 1) * k ^ 2 + (-4 * c - 1) * k + (3 - 9 * j)
+  | ⟨13, _⟩ => -j * k ^ 3 + c * k ^ 2 + (5 * j - 1) * k + (-4 * c - 3)
+  | ⟨14, _⟩ => -j * k ^ 2 + c * k + (5 * j - 2)
+  | ⟨15, _⟩ => -j * k + c
+  | ⟨_ + 16, h⟩ => absurd h (by omega)
+
+theorem sanity_k13OrbitTable_eq_before : k13OrbitTable = k13OrbitTableBefore := rfl
+
+theorem sanity_k15OrbitTable_eq_before : k15OrbitTable = k15OrbitTableBefore := rfl
+
+theorem sanity_famPoly_eq_before : famPoly = famPolyBefore := rfl
 
 end Hajari15Cycles

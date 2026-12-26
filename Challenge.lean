@@ -19,7 +19,7 @@ public import Mathlib.Order.Interval.Finset.Nat
 /-!
 # Palomar Challenge: 15-Step Cycles in Hajari's Maps
 
-Statement-first specification for the 18 compared theorems of `Hajari15Cycles`:
+Statement-first specification for the 22 compared theorems of `Hajari15Cycles`:
 Matthews's `(k^2 - 1)/4` listed 3-cycles and Euclidean membership criterion,
 the sporadic `k = 13` unlisted 15-cycle through `-33`, the two-parameter
 quadratic family of unlisted 15-cycles for every odd `k ≥ 15` (with converse
@@ -164,6 +164,72 @@ def familyPairs (k : ℤ) : Finset (ℤ × ℤ) :=
   ((Finset.Icc mLo mHi).image (fun m : ℕ => (2 * (m : ℤ) + 1))) ×ˢ
     ((Finset.Icc 1 uHi).image (fun u : ℕ => (2 * (u : ℤ))))
 
+/-- Exact 16-entry trajectory table `x_0, ..., x_15` of `x_0 = -33` under `t_13` (Paper Table 1). -/
+def k13OrbitTable : Fin 16 → ℤ
+  | ⟨0, _⟩  => -33
+  | ⟨1, _⟩  => -5544
+  | ⟨2, _⟩  => -427
+  | ⟨3, _⟩  => -71736
+  | ⟨4, _⟩  => -5519
+  | ⟨5, _⟩  => -927192
+  | ⟨6, _⟩  => -71323
+  | ⟨7, _⟩  => -11982264
+  | ⟨8, _⟩  => -921713
+  | ⟨9, _⟩  => -154847784
+  | ⟨10, _⟩ => -11911368
+  | ⟨11, _⟩ => -916260
+  | ⟨12, _⟩ => -70482
+  | ⟨13, _⟩ => -5422
+  | ⟨14, _⟩ => -418
+  | ⟨15, _⟩ => -33
+  | ⟨_ + 16, h⟩ => absurd h (Nat.not_lt.mpr (Nat.le_add_left 16 _))
+
+/-- Exact 16-entry trajectory table `x_0, ..., x_15` of `x_0 = -43` (`j = 3, c = 2`) under `t_15`. -/
+def k15OrbitTable : Fin 16 → ℤ
+  | ⟨0, _⟩  => -43
+  | ⟨1, _⟩  => -9632
+  | ⟨2, _⟩  => -643
+  | ⟨3, _⟩  => -144032
+  | ⟨4, _⟩  => -9603
+  | ⟨5, _⟩  => -2151072
+  | ⟨6, _⟩  => -143405
+  | ⟨7, _⟩  => -32122720
+  | ⟨8, _⟩  => -2141515
+  | ⟨9, _⟩  => -479699360
+  | ⟨10, _⟩ => -31979958
+  | ⟨11, _⟩ => -2131998
+  | ⟨12, _⟩ => -142134
+  | ⟨13, _⟩ => -9476
+  | ⟨14, _⟩ => -632
+  | ⟨15, _⟩ => -43
+  | ⟨_ + 16, h⟩ => absurd h (Nat.not_lt.mpr (Nat.le_add_left 16 _))
+
+/-- The 15 explicit symbolic polynomials `x_0, ..., x_14` (and `x_15 = x_0`) from Section 3. -/
+def famPoly (k j c : ℤ) : Fin 16 → ℤ
+  | ⟨0, _⟩  => -j * k + c
+  | ⟨1, _⟩  => -j * k ^ 3 + c * k ^ 2 + j * k - c
+  | ⟨2, _⟩  => -j * k ^ 2 + c * k + (j - 1)
+  | ⟨3, _⟩  => -j * k ^ 4 + c * k ^ 3 + (2 * j - 1) * k ^ 2 - c * k + (1 - j)
+  | ⟨4, _⟩  => -j * k ^ 3 + c * k ^ 2 + (2 * j - 1) * k + (-c - 1)
+  | ⟨5, _⟩  => -j * k ^ 5 + c * k ^ 4 + (3 * j - 1) * k ^ 3 + (-2 * c - 1) * k ^ 2 +
+               (1 - 2 * j) * k + (c + 1)
+  | ⟨6, _⟩  => -j * k ^ 4 + c * k ^ 3 + (3 * j - 1) * k ^ 2 + (-2 * c - 1) * k + (1 - 2 * j)
+  | ⟨7, _⟩  => -j * k ^ 6 + c * k ^ 5 + (4 * j - 1) * k ^ 4 + (-3 * c - 1) * k ^ 3 +
+               (2 - 5 * j) * k ^ 2 + (2 * c + 1) * k + (2 * j - 1)
+  | ⟨8, _⟩  => -j * k ^ 5 + c * k ^ 4 + (4 * j - 1) * k ^ 3 + (-3 * c - 1) * k ^ 2 +
+               (2 - 5 * j) * k + (2 * c + 1)
+  | ⟨9, _⟩  => -j * k ^ 7 + c * k ^ 6 + (5 * j - 1) * k ^ 5 + (-4 * c - 1) * k ^ 4 +
+               (3 - 9 * j) * k ^ 3 + (5 * c + 2) * k ^ 2 + (5 * j - 2) * k + (-2 * c - 1)
+  | ⟨10, _⟩ => -j * k ^ 6 + c * k ^ 5 + (5 * j - 1) * k ^ 4 + (-4 * c - 1) * k ^ 3 +
+               (3 - 9 * j) * k ^ 2 + (5 * c + 2) * k + (5 * j - 3)
+  | ⟨11, _⟩ => -j * k ^ 5 + c * k ^ 4 + (5 * j - 1) * k ^ 3 + (-4 * c - 1) * k ^ 2 +
+               (3 - 9 * j) * k + (5 * c + 2)
+  | ⟨12, _⟩ => -j * k ^ 4 + c * k ^ 3 + (5 * j - 1) * k ^ 2 + (-4 * c - 1) * k + (3 - 9 * j)
+  | ⟨13, _⟩ => -j * k ^ 3 + c * k ^ 2 + (5 * j - 1) * k + (-4 * c - 3)
+  | ⟨14, _⟩ => -j * k ^ 2 + c * k + (5 * j - 2)
+  | ⟨15, _⟩ => -j * k + c
+  | ⟨_ + 16, h⟩ => absurd h (Nat.not_lt.mpr (Nat.le_add_left 16 _))
+
 /-- **Proposition 1:** Matthews's listed 3-cycles are valid, pairwise disjoint,
 numbered `(k^2 - 1)/4`, and characterized by Euclidean division. -/
 theorem main_prop_listed {k : ℤ} (hk : 3 ≤ k) (hk_odd : Odd k) :
@@ -187,6 +253,34 @@ theorem onListedCycle_neg_iff_euclidean {k m : ℤ} (hk : 3 ≤ k) (hk_odd : Odd
       ∃ i r, m = k * i + r ∧ 0 ≤ r ∧ r ≤ k - 1 ∧ Odd i ∧ 1 ≤ i ∧ i ≤ k - 2 ∧ Even r := by
   sorry
 
+/-- **Proposition 1, all parts:** the listed starting points are odd and negative,
+the three orbit values are explicit, and the cycles are primitive with parity word `OEE`,
+pairwise disjoint, `(k^2 - 1)/4` in number, and characterized by both division criteria. -/
+theorem paper_prop1_listed :
+    (∀ k : ℤ, 3 ≤ k → Odd k → ∀ i s, IsMatthewsParam k i s →
+      matthewsStart k i s < 0 ∧
+      Odd (matthewsStart k i s) ∧
+      orbit k (matthewsStart k i s) 1 = -(k * i + 2 * s) * (k ^ 2 - 1) ∧
+      orbit k (matthewsStart k i s) 2 = -k ^ 2 * i - 2 * s * k + i ∧
+      orbit k (matthewsStart k i s) 3 = matthewsStart k i s ∧
+      IsPrimitiveCycle k (matthewsStart k i s) 3 ∧
+      parityWord k (matthewsStart k i s) 3 = word3) ∧
+    (∀ k : ℤ, 3 ≤ k → Odd k → ∀ i₁ s₁ i₂ s₂, IsMatthewsParam k i₁ s₁ → IsMatthewsParam k i₂ s₂ →
+      (i₁, s₁) ≠ (i₂, s₂) →
+      Disjoint (cycleSet k (matthewsStart k i₁ s₁) 3)
+               (cycleSet k (matthewsStart k i₂ s₂) 3)) ∧
+    (∀ k : ℤ, 3 ≤ k → Odd k →
+      (∀ i s, (i, s) ∈ matthewsParams k ↔ IsMatthewsParam k i s) ∧
+      ((matthewsParams k).card : ℤ) = (k ^ 2 - 1) / 4 ∧
+      4 * ((matthewsParams k).card : ℤ) = k ^ 2 - 1) ∧
+    (∀ k : ℤ, 3 ≤ k → Odd k → ∀ m : ℤ, 1 ≤ m → Odd m →
+      (OnListedCycle k (-m) ↔
+        Odd (m / k) ∧ 1 ≤ m / k ∧ m / k ≤ k - 2 ∧ Even (m % k)) ∧
+      (OnListedCycle k (-m) ↔
+        ∃ i r, m = k * i + r ∧ 0 ≤ r ∧ r ≤ k - 1 ∧
+          Odd i ∧ 1 ≤ i ∧ i ≤ k - 2 ∧ Even r)) := by
+  sorry
+
 /-- **Proposition 2:** The `k = 13` counterexample (`x_0 = -33`). -/
 theorem main_prop_k13 :
     IsPrimitiveCycle 13 (-33) 15 ∧
@@ -202,6 +296,24 @@ theorem main_prop_k13 :
 /-- `x_0 = -33` is the unique element of strictly smallest absolute value on its 15-cycle. -/
 theorem k13_unique_min_abs :
     ∀ n, 0 < n → n < 15 → |(-33 : ℤ)| < |orbit 13 (-33) n| := by
+  sorry
+
+/-- **Proposition 2, all parts:** the `k = 13` cycle through `-33` with its full orbit table
+and the ten division remainders. -/
+theorem paper_prop2_k13 :
+    IsPrimitiveCycle 13 (-33) 15 ∧
+    parityWord 13 (-33) 15 = word15 ∧
+    oddCount 13 (-33) 15 = 5 ∧
+    evenCount 13 (-33) 15 = 10 ∧
+    (∀ n : Fin 16, orbit 13 (-33) n.1 = k13OrbitTable n) ∧
+    ([1, 3, 5, 7, 9, 10, 11, 12, 13, 14].map
+      (fun n => orbit 13 (-33) n - 13 * orbit 13 (-33) (n + 1)) =
+      [7, 11, 7, 5, 0, 12, 6, 4, 12, 11]) ∧
+    orbit 13 (-33) 9 = -154847784 ∧
+    (∀ n < 15, |orbit 13 (-33) n| ≤ 154847784) ∧
+    (∀ n, 0 < n → n < 15 → |(-33 : ℤ)| < |orbit 13 (-33) n|) ∧
+    (matthewsParams 13).card = 42 ∧
+    (∀ n : ℕ, ¬ OnListedCycle 13 (orbit 13 (-33) n)) := by
   sorry
 
 /-- Converse carry-value equivalence for the two-parameter 15-cycle family. -/
@@ -270,6 +382,37 @@ theorem familyCount_asymptotic_ratio :
       |((familyPairs k).card : ℚ) / (k : ℚ) ^ 2 - 1 / 225| < ε := by
   sorry
 
+/-- **Theorem 3, all parts:** the two-parameter family of primitive 15-cycles with its
+explicit orbit polynomials and step counts, disjointness, exact count, error bounds and
+density, and an unlisted primitive 15-cycle for every odd `k ≥ 13`. -/
+theorem paper_thm3_family :
+    (∀ k j c : ℤ, Odd k → 1 ≤ k → Odd j → Even c →
+      (AllTenCarryValues k j c ↔ IsFamilyParam k j c) ∧
+      (AllTenCarries k j c ↔ IsFamilyParam k j c)) ∧
+    (∀ k j c : ℤ, IsFamilyParam k j c →
+      (∀ n : Fin 16, orbit k (familyStart k j c) n.1 = famPoly k j c n) ∧
+      IsPrimitiveCycle k (familyStart k j c) 15 ∧
+      parityWord k (familyStart k j c) 15 = word15 ∧
+      oddCount k (familyStart k j c) 15 = 5 ∧
+      evenCount k (familyStart k j c) 15 = 10 ∧
+      (∀ n, 0 < n → n < 15 → |familyStart k j c| < |orbit k (familyStart k j c) n|) ∧
+      (∀ n : ℕ, ¬ OnListedCycle k (orbit k (familyStart k j c) n))) ∧
+    (∀ k j₁ c₁ j₂ c₂ : ℤ, IsFamilyParam k j₁ c₁ → IsFamilyParam k j₂ c₂ →
+      (j₁, c₁) ≠ (j₂, c₂) →
+      Disjoint (cycleSet k (familyStart k j₁ c₁) 15) (cycleSet k (familyStart k j₂ c₂) 15)) ∧
+    (∀ k : ℤ, 15 ≤ k → Odd k →
+      (∀ j c, (j, c) ∈ familyPairs k ↔ IsFamilyParam k j c) ∧
+      ((familyPairs k).card : ℤ) =
+        (⌊((k - 5 : ℚ) / 10)⌋ - ⌈((k - 5 : ℚ) / 18)⌉ + 1) * ⌊((k - 3 : ℚ) / 10)⌋ ∧
+      1 ≤ (familyPairs k).card ∧
+      |((familyPairs k).card : ℚ) - (k : ℚ) ^ 2 / 225| ≤ (9 / 50 : ℚ) * (k : ℚ) ∧
+      |225 * ((familyPairs k).card : ℤ) - k ^ 2| ≤ 41 * k) ∧
+    (∀ ε : ℚ, 0 < ε → ∃ K : ℤ, ∀ k : ℤ, K ≤ k → Odd k →
+      |((familyPairs k).card : ℚ) / (k : ℚ) ^ 2 - 1 / 225| < ε) ∧
+    (∀ k : ℤ, 13 ≤ k → Odd k →
+      ∃ x : ℤ, x < 0 ∧ IsPrimitiveCycle k x 15 ∧ ∀ n : ℕ, ¬ OnListedCycle k (orbit k x n)) := by
+  sorry
+
 /-- **Proposition 4:** Every negative cycle of `t_k` (`k ≥ 3`) with `a ≥ 1` odd steps and
 `b ≥ 2a` even steps visits an even negative element `|y| < 2 * (k - 1) * k^2` and an odd
 negative element `|z| < 2 * (k - 1) * k`. -/
@@ -306,6 +449,52 @@ theorem k15_smallest_family_witness :
     (∀ n < 15, |orbit 15 (-43) n| ≤ 479699360) ∧
     (∀ n, 0 < n → n < 15 → |(-43 : ℤ)| < |orbit 15 (-43) n|) ∧
     (∀ n : ℕ, ¬ OnListedCycle 15 (orbit 15 (-43) n)) := by
+  sorry
+
+/-- **Proposition 5, all parts:** the threshold classification for odd `3 ≤ k ≤ 15` with the
+worked orbits at `k = 3, 13, 15` and the selected counts. -/
+theorem paper_prop5_threshold_and_witnesses :
+    (∀ k ∈ ({3, 5, 7, 9, 11} : Finset ℤ), ∀ x : ℤ, ∀ L : ℕ,
+      x < 0 → IsPrimitiveCycle k x L →
+      1 ≤ oddCount k x L → 2 * oddCount k x L ≤ evenCount k x L → OnListedCycle k x) ∧
+    (∀ x : ℤ, ∀ L : ℕ, x < 0 → IsPrimitiveCycle 13 x L →
+      1 ≤ oddCount 13 x L → 2 * oddCount 13 x L ≤ evenCount 13 x L →
+      OnListedCycle 13 x ∨ (L = 15 ∧ cycleSet 13 x L = cycleSet 13 (-33) 15)) ∧
+    (∀ x : ℤ, ∀ L : ℕ, x < 0 → IsPrimitiveCycle 15 x L →
+      1 ≤ oddCount 15 x L → 2 * oddCount 15 x L ≤ evenCount 15 x L →
+      OnListedCycle 15 x ∨ (L = 15 ∧ cycleSet 15 x L = cycleSet 15 (-43) 15)) ∧
+    (∀ k : ℤ, 13 ≤ k → Odd k →
+      ∃ x : ℤ, x < 0 ∧ IsPrimitiveCycle k x 15 ∧ ∀ n : ℕ, ¬ OnListedCycle k (orbit k x n)) ∧
+    (orbit 3 7 0 = 7 ∧ orbit 3 7 1 = 56 ∧ orbit 3 7 2 = 18 ∧
+      orbit 3 7 3 = 6 ∧ orbit 3 7 4 = 2 ∧ orbit 3 7 5 = 0 ∧ orbit 3 7 6 = 0) ∧
+    (orbit 3 (-3) 0 = -3 ∧ orbit 3 (-3) 1 = -24 ∧ orbit 3 (-3) 2 = -8 ∧ orbit 3 (-3) 3 = -3 ∧
+      IsPrimitiveCycle 3 (-3) 3) ∧
+    (orbit 3 (-5) 0 = -5 ∧ orbit 3 (-5) 1 = -40 ∧ orbit 3 (-5) 2 = -14 ∧ orbit 3 (-5) 3 = -5 ∧
+      IsPrimitiveCycle 3 (-5) 3) ∧
+    (orbit 13 (-25) 0 = -25 ∧ orbit 13 (-25) 1 = -4200 ∧
+      orbit 13 (-25) 2 = -324 ∧ orbit 13 (-25) 3 = -25 ∧ OnListedCycle 13 (-25)) ∧
+    (∀ n : Fin 16, orbit 15 (-43) n.1 = k15OrbitTable n) ∧
+    ([1, 3, 5, 7, 9, 10, 11, 12, 13, 14].map
+      (fun n => orbit 15 (-43) n - 15 * orbit 15 (-43) (n + 1)) =
+      [13, 13, 3, 5, 10, 12, 12, 6, 4, 13]) ∧
+    (IsPrimitiveCycle 15 (-43) 15 ∧
+      parityWord 15 (-43) 15 = word15 ∧
+      orbit 15 (-43) 9 = -479699360 ∧
+      (∀ n < 15, |orbit 15 (-43) n| ≤ 479699360) ∧
+      (∀ n, 0 < n → n < 15 → |(-43 : ℤ)| < |orbit 15 (-43) n|) ∧
+      (∀ n : ℕ, ¬ OnListedCycle 15 (orbit 15 (-43) n))) ∧
+    ((matthewsParams 3).card = 2 ∧
+      (matthewsParams 13).card = 42 ∧
+      (matthewsParams 15).card = 56 ∧
+      (matthewsParams 101).card = 2550) ∧
+    ((familyPairs 15).card = 1 ∧
+      (familyPairs 45).card = 8 ∧
+      (familyPairs 61).card = 10 ∧
+      (familyPairs 95).card = 45 ∧
+      (familyPairs 101).card = 36 ∧
+      (familyPairs 201).card = 171 ∧
+      (familyPairs 401).card = 702 ∧
+      (familyPairs 1001).card = 4356) := by
   sorry
 
 end Hajari15Cycles

@@ -8,30 +8,34 @@ Lean 4 + Mathlib formalization refuting Keith R. Matthews's 2020 negative-start 
 
 ## Problem
 
-For an integer modulus `k >= 3`, Hajari's map `t_k : ℤ → ℤ` sends odd `x` to `(k^2 - 1) * x` and even `x` to mathematical floor division `⌊x / k⌋` (`Int.fdiv x k`, rounding toward `-∞`). Pruthviraj Hajari posed the positive-start convergence question on MathOverflow (Question 378293, December 2020); Keith R. Matthews extended `t_k` to negative integers on his odd-modulus web page (`hajari3.html`, 16 December 2020), listed `(k^2 - 1)/4` negative 3-cycles starting at `-(k*i + 2*s)` (`1 <= i <= k - 2` odd, `0 <= s <= (k - 1)/2`), and wrote cautiously that "it seems certain" every negative orbit eventually reaches one of them.
+For an odd modulus `k >= 3`, Hajari's map `t_k : ℤ → ℤ` sends odd `x` to `(k^2 - 1) * x` and even `x` to mathematical floor division `⌊x / k⌋` (`Int.fdiv x k`, rounding toward `-∞`). Pruthviraj Hajari posed the positive-start convergence question on MathOverflow (Question 378293, December 2020); Keith R. Matthews extended `t_k` to negative integers on his odd-modulus web page (`hajari3.html`, 16 December 2020), listed `(k^2 - 1)/4` negative 3-cycles starting at `-(k*i + 2*s)` (`1 <= i <= k - 2` odd, `0 <= s <= (k - 1)/2`), and wrote cautiously that "it seems certain" every negative orbit eventually reaches one of them.
 
 This formalization disproves that negative-start completeness claim for every odd `k >= 13`. Negative cycles leave Hajari's positive-start question untouched.
 
 ## Scope
 
-This package proves **18 compared theorems** in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`). `Solution.lean` and the `Hajari15Cycles` library contain zero `sorry` and zero `native_decide` and use only the standard axioms `propext`, `Classical.choice`, and `Quot.sound`. `Challenge.lean` holds the 18 theorem statements with intentional `sorry` specification placeholders, as required by the Palomar comparator format.
+This package proves **22 compared theorems** in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`). `Solution.lean` and the `Hajari15Cycles` library contain zero `sorry` and zero `native_decide` and use only the standard axioms `propext`, `Classical.choice`, and `Quot.sound`. `Challenge.lean` holds the 22 theorem statements with intentional `sorry` specification placeholders, as required by the Palomar comparator format.
 
-1. **Matthews's listed 3-cycles and Euclidean membership test (2 theorems):**
+1. **Matthews's listed 3-cycles and Euclidean membership test (3 theorems):**
    - `main_prop_listed`: all `(k^2 - 1)/4` Matthews starts generate pairwise disjoint primitive 3-cycles with parity word `OEE`, and for odd `m >= 1`, `-m` is on a listed 3-cycle iff `m / k` is odd in `[1, k - 2]` and `m % k` is even.
    - `onListedCycle_neg_iff_euclidean`: equivalent existential Euclidean-division characterization `m = k * i + r` (`0 <= r <= k - 1`, `i` odd in `[1, k - 2]`, `r` even).
-2. **Sporadic counterexample at `k = 13` (2 theorems):**
+   - `paper_prop1_listed`: Proposition 1 of the companion paper as one theorem, with the explicit values of the three orbit steps and the sign and parity of each starting point.
+2. **Sporadic counterexample at `k = 13` (3 theorems):**
    - `main_prop_k13`: `x_0 = -33` generates a primitive 15-cycle of `t_13` with parity word `OEOEOEOEOEEEEEE` (`5` odd, `10` even steps), peak `-154,847,784` at step 9, `42` listed cycles at `k = 13`, and no iterate on any listed 3-cycle.
    - `k13_unique_min_abs`: `|-33| < |orbit 13 (-33) n|` for every `0 < n < 15`.
-3. **Quadratic family of primitive 15-cycles for every odd `k >= 15` (11 theorems):**
+   - `paper_prop2_k13`: Proposition 2 as one theorem, with all 16 orbit values and the ten division remainders.
+3. **Quadratic family of primitive 15-cycles for every odd `k >= 15` (12 theorems):**
    - `allTenCarryValues_iff_isFamilyParam` and `allTenCarries_iff_familyParam`: for odd `k >= 1`, odd `j`, and even `c`, exact converse equivalence between the ten symbolic floor-division carry conditions (carry values / linear carry-window inequalities) and `j >= 3`, `c >= 2`, `max(5j, 5c + 3) <= k <= 9j - 4` (equivalently `IsFamilyParam k j c`).
    - `family_returns_and_parityWord`, `family_isPrimitiveCycle`, `family_strict_min_abs`, `family_not_onListedCycle`, and `family_pairwise_disjoint`: every valid `-(j*k - c)` generates an unlisted primitive 15-cycle with parity word `OEOEOEOEOEEEEEE` and unique strict least magnitude, and distinct pairs yield pairwise disjoint 15-cycles.
    - `mem_familyPairs_iff`, `card_familyPairs`, `familyCount_quadratic_error`, and `familyCount_asymptotic_ratio`: exact membership and counting formula `F(k) = (floor((k - 5)/10) - ceil((k - 5)/18) + 1) * floor((k - 3)/10) >= 1`, explicit linear error bounds `|F(k) - k^2/225| <= (9/50)k` and `|225*F(k) - k^2| <= 41k`, and asymptotic limit `F(k)/k^2 -> 1/225`.
-4. **Sweep magnitude bounds and exact odd `3 <= k <= 15` threshold classification (3 theorems):**
+   - `paper_thm3_family`: Theorem 3 as one theorem, with the explicit polynomials for the 16 orbit values and the `5` odd and `10` even steps, plus an unlisted primitive 15-cycle for every odd `k >= 13`.
+4. **Sweep magnitude bounds and exact odd `3 <= k <= 15` threshold classification (4 theorems):**
    - `main_prop_sweep_bound`: every negative cycle of `t_k` (`k >= 3`) with `a >= 1` odd steps and `b >= 2a` even steps contains an even negative element `|y| < 2(k - 1)k^2` and an odd negative element `|z| < 2(k - 1)k`.
    - `main_threshold_and_incompleteness`: pure-kernel exhaustive classification of all negative primitive cycles with `a >= 1` and `b >= 2a` for `k in {3, 5, 7, 9, 11}` (all listed), `k = 13` (listed or the 15-cycle of `-33`), and `k = 15` (listed or the 15-cycle of `-43`), plus universal incompleteness for every odd `k >= 13`.
    - `k15_smallest_family_witness`: explicit verification of `-43` at `k = 15` (primitive 15-cycle, peak `-479,699,360`, unique least magnitude, unlisted).
+   - `paper_prop5_threshold_and_witnesses`: Proposition 5 as one theorem, with the worked orbits at `k = 3`, `k = 13` and `k = 15` and the listed and family counts at selected `k`.
 
-`formalization.yaml` lists the plain-language reading of all 18 compared statements. Four unsettled open questions (`ConjectureLengthDiv3`, `ConjectureGrowthUpper`, `ConjectureMatthewsSmallK`, and `HajariPositiveConjecture`) are stated as `Prop` definitions in `Hajari15Cycles/Defs.lean` and remain open.
+`formalization.yaml` lists the plain-language reading of all 22 compared statements. Four unsettled open questions (`ConjectureLengthDiv3`, `ConjectureGrowthUpper`, `ConjectureMatthewsSmallK`, and `HajariPositiveConjecture`) are stated as `Prop` definitions in `Hajari15Cycles/Defs.lean` and remain open.
 
 ### Hypothesis-Satisfiability and Definition Tests
 
@@ -43,7 +47,7 @@ Every binder-bearing compared theorem in `Challenge.lean` has a kernel-bound `�
 lake build
 ```
 
-`Hajari15Cycles/Verify.lean` prints the axioms of 126 explicitly listed public theorems in the seven modules imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`, `QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`). `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
+`Hajari15Cycles/Verify.lean` prints the axioms of 133 explicitly listed public theorems in the eight modules imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`, `QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`, `PaperDraft2`). `Hajari15Cycles/receipt.json` records the kernel check on a cloud build machine, including the local comparison of `Challenge.lean` against `Solution.lean`.
 
 ## Prior Work and Antecedents
 

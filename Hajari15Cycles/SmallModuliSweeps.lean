@@ -10,7 +10,11 @@ public import Hajari15Cycles.ListedCycles
 public import Hajari15Cycles.CounterexampleK13
 public import Hajari15Cycles.SweepBound
 
-import Mathlib.Tactic
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
 
 /-!
 # Pure-Kernel Exhaustive Classification of Negative `b ≥ 2a` Cycles for `k ∈ {3, 5, 7, 9, 11, 13, 15}`

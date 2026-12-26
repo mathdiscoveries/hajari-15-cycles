@@ -12,3 +12,4 @@ public import Hajari15Cycles.QuadraticFamily
 public import Hajari15Cycles.SweepBound
 public import Hajari15Cycles.SmallModuliSweeps
 public import Hajari15Cycles.Main
+public import Hajari15Cycles.PaperDraft2

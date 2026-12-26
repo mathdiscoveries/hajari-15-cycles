@@ -8,7 +8,10 @@ module
 public import Hajari15Cycles.Defs
 public import Hajari15Cycles.ListedCycles
 
-import Mathlib.Tactic
+import Mathlib.Data.Fintype.Card
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.NormNum
 
 /-!
 # Proposition 2: The `k = 13` Counterexample (`x_0 = -33`) and Smallest Family Member (`k = 15`)
@@ -50,7 +53,7 @@ def k13OrbitTable : Fin 16 → ℤ
   | ⟨13, _⟩ => -5422
   | ⟨14, _⟩ => -418
   | ⟨15, _⟩ => -33
-  | ⟨_ + 16, h⟩ => absurd h (by omega)
+  | ⟨_ + 16, h⟩ => absurd h (Nat.not_lt.mpr (Nat.le_add_left 16 _))
 
 /-- Every entry `0 ≤ n ≤ 15` of `orbit 13 (-33) n` matches Paper Table 1 identically. -/
 theorem k13_orbit_table (n : Fin 16) :
@@ -159,7 +162,33 @@ def k15OrbitTable : Fin 16 → ℤ
   | ⟨13, _⟩ => -9476
   | ⟨14, _⟩ => -632
   | ⟨15, _⟩ => -43
-  | ⟨_ + 16, h⟩ => absurd h (by omega)
+  | ⟨_ + 16, h⟩ => absurd h (Nat.not_lt.mpr (Nat.le_add_left 16 _))
+
+/-- The 15 explicit symbolic polynomials `x_0, ..., x_14` (and `x_15 = x_0`) from Section 3. -/
+def famPoly (k j c : ℤ) : Fin 16 → ℤ
+  | ⟨0, _⟩  => -j * k + c
+  | ⟨1, _⟩  => -j * k ^ 3 + c * k ^ 2 + j * k - c
+  | ⟨2, _⟩  => -j * k ^ 2 + c * k + (j - 1)
+  | ⟨3, _⟩  => -j * k ^ 4 + c * k ^ 3 + (2 * j - 1) * k ^ 2 - c * k + (1 - j)
+  | ⟨4, _⟩  => -j * k ^ 3 + c * k ^ 2 + (2 * j - 1) * k + (-c - 1)
+  | ⟨5, _⟩  => -j * k ^ 5 + c * k ^ 4 + (3 * j - 1) * k ^ 3 + (-2 * c - 1) * k ^ 2 +
+               (1 - 2 * j) * k + (c + 1)
+  | ⟨6, _⟩  => -j * k ^ 4 + c * k ^ 3 + (3 * j - 1) * k ^ 2 + (-2 * c - 1) * k + (1 - 2 * j)
+  | ⟨7, _⟩  => -j * k ^ 6 + c * k ^ 5 + (4 * j - 1) * k ^ 4 + (-3 * c - 1) * k ^ 3 +
+               (2 - 5 * j) * k ^ 2 + (2 * c + 1) * k + (2 * j - 1)
+  | ⟨8, _⟩  => -j * k ^ 5 + c * k ^ 4 + (4 * j - 1) * k ^ 3 + (-3 * c - 1) * k ^ 2 +
+               (2 - 5 * j) * k + (2 * c + 1)
+  | ⟨9, _⟩  => -j * k ^ 7 + c * k ^ 6 + (5 * j - 1) * k ^ 5 + (-4 * c - 1) * k ^ 4 +
+               (3 - 9 * j) * k ^ 3 + (5 * c + 2) * k ^ 2 + (5 * j - 2) * k + (-2 * c - 1)
+  | ⟨10, _⟩ => -j * k ^ 6 + c * k ^ 5 + (5 * j - 1) * k ^ 4 + (-4 * c - 1) * k ^ 3 +
+               (3 - 9 * j) * k ^ 2 + (5 * c + 2) * k + (5 * j - 3)
+  | ⟨11, _⟩ => -j * k ^ 5 + c * k ^ 4 + (5 * j - 1) * k ^ 3 + (-4 * c - 1) * k ^ 2 +
+               (3 - 9 * j) * k + (5 * c + 2)
+  | ⟨12, _⟩ => -j * k ^ 4 + c * k ^ 3 + (5 * j - 1) * k ^ 2 + (-4 * c - 1) * k + (3 - 9 * j)
+  | ⟨13, _⟩ => -j * k ^ 3 + c * k ^ 2 + (5 * j - 1) * k + (-4 * c - 3)
+  | ⟨14, _⟩ => -j * k ^ 2 + c * k + (5 * j - 2)
+  | ⟨15, _⟩ => -j * k + c
+  | ⟨_ + 16, h⟩ => absurd h (Nat.not_lt.mpr (Nat.le_add_left 16 _))
 
 /-- Every entry `0 ≤ n ≤ 15` of `orbit 15 (-43) n` matches Section 2 identically. -/
 theorem k15_orbit_table (n : Fin 16) :

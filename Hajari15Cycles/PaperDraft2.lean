@@ -5,9 +5,16 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import Hajari15Cycles
+public import Hajari15Cycles.Defs
+public import Hajari15Cycles.ListedCycles
+public import Hajari15Cycles.CounterexampleK13
+public import Hajari15Cycles.QuadraticFamily
+public import Hajari15Cycles.SweepBound
+public import Hajari15Cycles.SmallModuliSweeps
+public import Hajari15Cycles.Main
 
-import Mathlib.Tactic
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.NormNum
 
 /-!
 # Draft 2 Headline Proposition Bundles for `Hajari15Cycles`

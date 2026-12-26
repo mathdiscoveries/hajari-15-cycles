@@ -10,9 +10,10 @@ public import Hajari15Cycles
 /-!
 # Axiom Verification Audit for `Hajari15Cycles`
 
-Prints the Lean 4 kernel axioms used by all 126 public theorems in the seven modules
+Prints the Lean 4 kernel axioms used by all 133 public theorems in the eight modules
 imported by the root `Hajari15Cycles.lean` (`Defs`, `ListedCycles`, `CounterexampleK13`,
-`QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`). A clean pure-kernel audit must show ONLY Lean's standard
+`QuadraticFamily`, `SweepBound`, `SmallModuliSweeps`, `Main`, `PaperDraft2`). `PaperDraft2`
+states each numbered result of the paper as one theorem. A clean pure-kernel audit must show ONLY Lean's standard
 axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
 -/
@@ -156,3 +157,12 @@ axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 #print axioms Hajari15Cycles.main_thm_family
 #print axioms Hajari15Cycles.main_prop_sweep_bound
 #print axioms Hajari15Cycles.main_threshold_and_incompleteness
+
+-- PaperDraft2.lean (7 public theorems)
+#print axioms Hajari15Cycles.family_oddCount_evenCount
+#print axioms Hajari15Cycles.familyPairs_card_selected_values
+#print axioms Hajari15Cycles.paper_prop1_listed
+#print axioms Hajari15Cycles.paper_prop2_k13
+#print axioms Hajari15Cycles.paper_thm3_family
+#print axioms Hajari15Cycles.paper_prop4_sweep_bound
+#print axioms Hajari15Cycles.paper_prop5_threshold_and_witnesses

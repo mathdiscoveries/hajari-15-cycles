@@ -12,7 +12,13 @@ public import Mathlib.Data.Int.Cast.Basic
 public import Mathlib.Data.Rat.Floor
 public import Mathlib.Logic.Function.Iterate
 
-import Mathlib.Tactic
+import Mathlib.Tactic.ByContra
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.WLOG
 
 /-!
 # Core Definitions, Floor-Division Fidelity, Cycles, and Open Questions for `Hajari15Cycles`

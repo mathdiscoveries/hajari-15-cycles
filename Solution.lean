@@ -11,7 +11,7 @@ public import Hajari15Cycles
 /-!
 # Palomar Solution: 15-Step Cycles in Hajari's Maps
 
-Direct pure-kernel re-export of `Hajari15Cycles`, proving all 18 compared
+Direct pure-kernel re-export of `Hajari15Cycles`, proving all 22 compared
 theorems of `Challenge.lean` (`comparator.json`) with zero `sorry`, zero
 `native_decide`, and the standard axioms (`propext`, `Classical.choice`,
 `Quot.sound`) only.

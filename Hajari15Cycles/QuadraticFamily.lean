@@ -11,7 +11,14 @@ public import Hajari15Cycles.CounterexampleK13
 public import Mathlib.Order.Interval.Finset.Defs
 public import Mathlib.Order.Interval.Finset.Nat
 
-import Mathlib.Tactic
+import Mathlib.Data.Fintype.Card
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
 
 /-!
 # Theorem 3: A Quadratic Family of 15-Cycles for Every Odd `k ≥ 15`
@@ -126,32 +133,6 @@ theorem isFamilyParam_k_ge_15 {k j c : ℤ} (hp : IsFamilyParam k j c) : 15 ≤ 
   have hj3 : 3 ≤ j := hp.2.2.1
   have h5j : 5 * j ≤ k := le_trans (le_max_left _ _) hp.2.2.2.2.2.1
   omega
-
-/-- The 15 explicit symbolic polynomials `x_0, ..., x_14` (and `x_15 = x_0`) from Section 3. -/
-def famPoly (k j c : ℤ) : Fin 16 → ℤ
-  | ⟨0, _⟩  => -j * k + c
-  | ⟨1, _⟩  => -j * k ^ 3 + c * k ^ 2 + j * k - c
-  | ⟨2, _⟩  => -j * k ^ 2 + c * k + (j - 1)
-  | ⟨3, _⟩  => -j * k ^ 4 + c * k ^ 3 + (2 * j - 1) * k ^ 2 - c * k + (1 - j)
-  | ⟨4, _⟩  => -j * k ^ 3 + c * k ^ 2 + (2 * j - 1) * k + (-c - 1)
-  | ⟨5, _⟩  => -j * k ^ 5 + c * k ^ 4 + (3 * j - 1) * k ^ 3 + (-2 * c - 1) * k ^ 2 +
-               (1 - 2 * j) * k + (c + 1)
-  | ⟨6, _⟩  => -j * k ^ 4 + c * k ^ 3 + (3 * j - 1) * k ^ 2 + (-2 * c - 1) * k + (1 - 2 * j)
-  | ⟨7, _⟩  => -j * k ^ 6 + c * k ^ 5 + (4 * j - 1) * k ^ 4 + (-3 * c - 1) * k ^ 3 +
-               (2 - 5 * j) * k ^ 2 + (2 * c + 1) * k + (2 * j - 1)
-  | ⟨8, _⟩  => -j * k ^ 5 + c * k ^ 4 + (4 * j - 1) * k ^ 3 + (-3 * c - 1) * k ^ 2 +
-               (2 - 5 * j) * k + (2 * c + 1)
-  | ⟨9, _⟩  => -j * k ^ 7 + c * k ^ 6 + (5 * j - 1) * k ^ 5 + (-4 * c - 1) * k ^ 4 +
-               (3 - 9 * j) * k ^ 3 + (5 * c + 2) * k ^ 2 + (5 * j - 2) * k + (-2 * c - 1)
-  | ⟨10, _⟩ => -j * k ^ 6 + c * k ^ 5 + (5 * j - 1) * k ^ 4 + (-4 * c - 1) * k ^ 3 +
-               (3 - 9 * j) * k ^ 2 + (5 * c + 2) * k + (5 * j - 3)
-  | ⟨11, _⟩ => -j * k ^ 5 + c * k ^ 4 + (5 * j - 1) * k ^ 3 + (-4 * c - 1) * k ^ 2 +
-               (3 - 9 * j) * k + (5 * c + 2)
-  | ⟨12, _⟩ => -j * k ^ 4 + c * k ^ 3 + (5 * j - 1) * k ^ 2 + (-4 * c - 1) * k + (3 - 9 * j)
-  | ⟨13, _⟩ => -j * k ^ 3 + c * k ^ 2 + (5 * j - 1) * k + (-4 * c - 3)
-  | ⟨14, _⟩ => -j * k ^ 2 + c * k + (5 * j - 2)
-  | ⟨15, _⟩ => -j * k + c
-  | ⟨_ + 16, h⟩ => absurd h (by omega)
 
 theorem famPoly_zero (k j c : ℤ) : famPoly k j c ⟨0, by decide⟩ = familyStart k j c := by
   unfold famPoly familyStart

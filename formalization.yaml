@@ -4,10 +4,10 @@ version: "v0.4"
 project:
   name: "15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15"
   description: >-
-    For integer k >= 3, Hajari's map t_k on Z sends odd x to (k^2 - 1)x and
-    even x to floor(x / k). For odd k >= 3, Keith R. Matthews (2020) listed
+    For odd k >= 3, Hajari's map t_k on Z sends odd x to (k^2 - 1)x and
+    even x to floor(x / k). Keith R. Matthews (2020) listed
     (k^2 - 1)/4 negative 3-cycles and wrote it seemed certain every negative
-    orbit enters one. This Lean 4 + Mathlib formalization proves 18 compared
+    orbit enters one. This Lean 4 + Mathlib formalization proves 22 compared
     theorems refuting completeness for all odd k >= 13. The listed 3-cycles are
     primitive and pairwise disjoint with an exact Euclidean-division membership
     criterion. At k = 13, -33 gives an unlisted primitive 15-cycle peaking at
@@ -37,7 +37,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25338207"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion catalog page and preprint describing the 5 main results (exposed here as 18 compared theorems) plus secondary external sweeps and 4 unsettled open questions. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/hajari-15-cycles."
+    note: "Companion catalog page and preprint describing the 5 main results (exposed here as 22 compared theorems) plus secondary external sweeps and 4 unsettled open questions. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/hajari-15-cycles."
   - title: "Conjecture of Pruthviraj Hajari (odd k >= 3)"
     authors:
       - "Keith R. Matthews"
@@ -129,7 +129,7 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Paywalled journal body remains unread; zbMATH review Zbl 0773.11019 and Lagarias (2003) entry 176 were read for general background on piecewise-affine generalized 3x+1 maps."
-  - title: "OEIS A050096: Multiply-and-divide sequence for (8, 3)"
+  - title: "OEIS A050096: a(n) = floor(a(n-1)/3) if this is positive and not yet in the sequence, otherwise a(n) = 8*a(n-1)."
     authors:
       - "Clark Kimberling"
     id: "https://oeis.org/A050096"
@@ -150,7 +150,7 @@ sources:
     note: "Neighbouring result on cycles of generalized Collatz maps; seen as a search snippet only, original journal text not read."
 
 status:
-  scope: "Lean 4 + Mathlib formalization of 18 compared theorems (Challenge.lean, Solution.lean, comparator.json), all proved unconditionally with zero sorry, zero native_decide, and standard axioms only in Solution.lean and the Hajari15Cycles library; Challenge.lean intentionally holds 18 sorry specification placeholders as required by the Palomar comparator format. Every binder-bearing compared theorem carries a kernel-bound hypothesis-satisfiability witness in Hajari15Cycles/Sanity.lean, and every exposed definition carries affirmative and negative tests. Four open questions (whether every nonzero cycle has b = 2a, whether total unlisted cycles satisfy E_all(k) = O(k^2), whether Matthews's list is complete for k <= 11 including b < 2a, and Hajari's positive-start question) are stated as Propositions in Hajari15Cycles/Defs.lean and remain open."
+  scope: "Lean 4 + Mathlib formalization of 22 compared theorems (Challenge.lean, Solution.lean, comparator.json), all proved unconditionally with zero sorry, zero native_decide, and standard axioms only in Solution.lean and the Hajari15Cycles library; Challenge.lean intentionally holds 22 sorry specification placeholders as required by the Palomar comparator format. Every binder-bearing compared theorem carries a kernel-bound hypothesis-satisfiability witness in Hajari15Cycles/Sanity.lean, and every exposed definition carries affirmative and negative tests. Four open questions (whether every nonzero cycle has b = 2a, whether total unlisted cycles satisfy E_all(k) = O(k^2), whether Matthews's list is complete for k <= 11 including b < 2a, and Hajari's positive-start question) are stated as Propositions in Hajari15Cycles/Defs.lean and remain open."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -160,23 +160,23 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud build VM"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out the mathematical work, Lean 4 formalization, and statement-fidelity checks, while mechanical checking was performed by the Lean 4 kernel."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 18 compared theorems match the informal claims unconditionally with zero external hypotheses. Four open questions (ConjectureLengthDiv3, ConjectureGrowthUpper, ConjectureMatthewsSmallK, and HajariPositiveConjecture) are stated in Hajari15Cycles/Defs.lean without claiming proofs. Secondary Python sweeps beyond Lean kernel scale (k = 17..101 and k <= 1,001) live only in the companion preprint and are outside the compared Lean theorem set."
+  divergences: "All 22 compared theorems match the informal claims unconditionally with zero external hypotheses. Four open questions (ConjectureLengthDiv3, ConjectureGrowthUpper, ConjectureMatthewsSmallK, and HajariPositiveConjecture) are stated in Hajari15Cycles/Defs.lean without claiming proofs. Secondary Python sweeps beyond Lean kernel scale (k = 17..101 and k <= 1,001) live only in the companion preprint and are outside the compared Lean theorem set."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Kernel-checked in a full Lean 4.35 build of Hajari15Cycles/Verify.lean on a cloud build machine, with the local specification comparison recorded in Hajari15Cycles/receipt.json (zero sorry and zero native_decide in Solution.lean and the Hajari15Cycles library; Challenge.lean intentionally holds 18 sorry placeholders). An automated statement-fidelity assessment mapped all 18 formal Lean theorem statements, their definitions, and their hypothesis-satisfiability witness references against their informal mathematical statements; the pinned Hajari15Cycles/fidelity.json records the claim-mapping ledger and domain/quantifier signoffs. Independent Palomar Comparator replay has not been run. No human mathematician has yet refereed the proof."
+  notes: "Kernel-checked in a full Lean 4.35 build of Hajari15Cycles/Verify.lean on a cloud build machine, with the local specification comparison recorded in Hajari15Cycles/receipt.json (zero sorry and zero native_decide in Solution.lean and the Hajari15Cycles library; Challenge.lean intentionally holds 22 sorry placeholders). An automated statement-fidelity assessment mapped all 22 formal Lean theorem statements, their definitions, and their hypothesis-satisfiability witness references against their informal mathematical statements; the pinned Hajari15Cycles/fidelity.json records the claim-mapping ledger and domain/quantifier signoffs. Independent Palomar Comparator replay has not been run. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "Hajari15Cycles"
@@ -185,10 +185,14 @@ alignment:
       informal: "For every odd k >= 3, all (k^2 - 1)/4 Matthews starts -(k*i + 2*s) generate pairwise disjoint primitive 3-cycles with parity word OEE, and a negative odd integer -m lies on a listed 3-cycle iff m/k is odd in [1, k - 2] and m%k is even."
     - name: "onListedCycle_neg_iff_euclidean"
       informal: "For every odd k >= 3 and odd m, -m lies on a Matthews listed 3-cycle iff m = k*i + r with 0 <= r <= k - 1, i odd in [1, k - 2], and r even."
+    - name: "paper_prop1_listed"
+      informal: "For every odd k >= 3 and valid (i, s), -(k*i + 2s) is odd and negative, its next two orbit values are -(k*i + 2s)(k^2 - 1) and -k^2*i - 2sk + i, and it generates a primitive 3-cycle with parity word OEE; distinct pairs give disjoint cycles, there are (k^2 - 1)/4 pairs, and both division criteria for listed -m hold."
     - name: "main_prop_k13"
       informal: "At k = 13, x_0 = -33 generates a primitive 15-cycle with parity word OEOEOEOEOEEEEEE (5 odd, 10 even steps), peak -154,847,784 at step 9, 42 listed Matthews pairs, and no iterate on any listed 3-cycle."
     - name: "k13_unique_min_abs"
       informal: "At k = 13, |-33| < |orbit 13 (-33) n| for every 0 < n < 15."
+    - name: "paper_prop2_k13"
+      informal: "At k = 13, -33 generates a primitive 15-cycle with parity word OEOEOEOEOEEEEEE, the 16 tabulated orbit values, the ten tabulated division remainders, peak -154,847,784 at step 9, unique least magnitude |-33|, and no iterate on any of the 42 listed 3-cycles."
     - name: "allTenCarryValues_iff_isFamilyParam"
       informal: "For odd k >= 1, odd j, and even c, all ten floor-division carry equalities hold simultaneously iff IsFamilyParam k j c holds."
     - name: "allTenCarries_iff_familyParam"
@@ -211,10 +215,14 @@ alignment:
       informal: "For every odd k >= 15, |F(k) - k^2/225| <= (9/50)k over Q and |225*F(k) - k^2| <= 41k over Z."
     - name: "familyCount_asymptotic_ratio"
       informal: "As odd k -> infinity, (familyPairs k).card / k^2 converges to 1/225."
+    - name: "paper_thm3_family"
+      informal: "For odd k >= 1, odd j and even c, each form of the ten carry conditions is equivalent to IsFamilyParam k j c; every family member follows the explicit orbit polynomials on an unlisted primitive 15-cycle with 5 odd and 10 even steps; distinct pairs give disjoint cycles; the count F(k), its error bounds and its density 1/225 hold; and an unlisted primitive 15-cycle exists for every odd k >= 13."
     - name: "main_prop_sweep_bound"
       informal: "Every negative cycle of t_k (k >= 3) with a >= 1 odd steps and b >= 2a even steps visits an even negative y with |y| < 2(k - 1)k^2 and an odd negative z with |z| < 2(k - 1)k."
     - name: "main_threshold_and_incompleteness"
       informal: "Every negative primitive cycle with a >= 1 and b >= 2a is listed for k in {3, 5, 7, 9, 11}, listed or the cycle of -33 at k = 13, listed or the cycle of -43 at k = 15, and an unlisted primitive 15-cycle exists for every odd k >= 13."
     - name: "k15_smallest_family_witness"
       informal: "At k = 15, -43 generates a primitive 15-cycle with parity word OEOEOEOEOEEEEEE, peak -479,699,360 at step 9, unique least magnitude |-43|, and no iterate on any listed 3-cycle."
+    - name: "paper_prop5_threshold_and_witnesses"
+      informal: "The threshold classification for odd k from 3 to 15 of negative primitive cycles with a >= 1 and b >= 2a, an unlisted primitive 15-cycle for every odd k >= 13, the worked orbits of 7, -3 and -5 at k = 3, -25 at k = 13 and -43 at k = 15, and the listed and family counts at selected k."
 acknowledgements: "Built on Lean 4 and Mathlib; neighbouring results found in the full prior-work search: J. L. Rouet and M. R. Feix, A generalization of the Collatz problem. Building cycles and a stochastic approach (doi:10.1023/A:1015122111180, 2002)."

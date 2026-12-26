@@ -12,8 +12,6 @@ public import Hajari15Cycles.QuadraticFamily
 public import Hajari15Cycles.SweepBound
 public import Hajari15Cycles.SmallModuliSweeps
 
-import Mathlib.Tactic
-
 /-!
 # Main Entry Points for `Hajari15Cycles`
 
