@@ -369,7 +369,7 @@ def check_section3_symbolic_family(e: GroupedEmitter) -> None:
     for step, (a, b, d), m in conds:
         rem_tex = fmt_linear_tex(a, b, d)
         lo_tex = '0' if m == 0 else ('-k' if m == -1 else f'{m}k')
-        hi_tex = '0' if (m + 1) == 0 else ('k' if (m + 1) == 1 else f'{m + 1}k')
+        hi_tex = '0' if (m + 1) == 0 else ('k' if m == 0 else '-k')
         carry_lines.append(
             f'$x_{{{step}}}$ & ${rem_tex}$ & ${lo_tex} \\le {rem_tex} < {hi_tex}$ & ${m}$ \\\\'
         )
