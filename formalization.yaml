@@ -44,18 +44,18 @@ sources:
     id: "http://www.numbertheory.org/php/hajari3.html"
     type: other
     location: "http://www.numbertheory.org/php/hajari3.html (last modified 16 December 2020)"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Read in full from archived copy. Extends Hajari's map to negative integers, lists the (k^2 - 1)/4 negative 3-cycles, and states cautiously that it seems certain every negative orbit enters one of them; this formalization refutes that completeness claim for every odd k >= 13."
+    note: "Read in full from archived copy. Extends Hajari's map to negative integers and lists (k^2 - 1)/4 negative 3-cycles with their starting points and three values, without a proof. main_prop_listed and paper_prop1_listed independently prove that these are 3-cycles, and also that they are primitive, pairwise disjoint and (k^2 - 1)/4 in number. The membership test for the listed cycles (last parts of both theorems, and onListedCycle_neg_iff_euclidean) is not on the page; it is first presented in the companion preprint. The page also says that it seems certain that every negative orbit enters a listed cycle; the preprint and this formalization refute that for every odd k >= 13."
   - title: "Conjecture of Pruthviraj Hajari (k = 3)"
     authors:
       - "Keith R. Matthews"
     id: "http://www.numbertheory.org/php/hajari.html"
     type: other
     location: "http://www.numbertheory.org/php/hajari.html (last modified 5 June 2026)"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Read in full from archived copy. Treats the k = 3 map t_3 and lists the two negative 3-cycles through -3 and -5; companion pages hajari1.html, hajari2.html, and index collatz.html were also read in full."
+    note: "Read in full from archived copy. Treats the k = 3 map t_3 and lists the two negative 3-cycles through -3 and -5, without a proof. The clauses of paper_prop5_threshold_and_witnesses on -3 and -5 independently prove that both are primitive 3-cycles; its other clauses are first presented in the companion preprint. Companion pages hajari1.html, hajari2.html, and index collatz.html were also read in full."
   - title: "Does this iterating process always returns to 0 for positive a_0?"
     authors:
       - "Pruthviraj Hajari"
@@ -170,7 +170,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 22 compared theorems match the informal claims unconditionally with zero external hypotheses. Four open questions (ConjectureLengthDiv3, ConjectureGrowthUpper, ConjectureMatthewsSmallK, and HajariPositiveConjecture) are stated in Hajari15Cycles/Defs.lean without claiming proofs. Secondary Python sweeps beyond Lean kernel scale (k = 17..101 and k <= 1,001) live only in the companion preprint and are outside the compared Lean theorem set."
+  divergences: "All 22 compared theorems match the informal claims unconditionally with zero external hypotheses. Four open questions (ConjectureLengthDiv3, ConjectureGrowthUpper, ConjectureMatthewsSmallK, and HajariPositiveConjecture) are stated in Hajari15Cycles/Defs.lean without claiming proofs. Secondary Python sweeps beyond Lean kernel scale (k = 17..101 and k <= 1,001) are reported in the companion preprint; their programs and data are in paper/ of the public repository. They are outside the compared Lean theorem set."
 
 review:
   status: agent-reviewed
