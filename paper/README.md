@@ -18,7 +18,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-26-v6 of the paper.
+These files belong to the edition 2026-12-26-v7 of the paper.
 
 ## Checksums
 
