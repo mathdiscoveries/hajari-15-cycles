@@ -4,21 +4,23 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact replay of every computed number in `hajari-15-cycles`. | Sections 2, 3, 4, 7 | 44 s |
+| `paper/compute.py` | Hermetic exact replay of every computed number in `hajari-15-cycles`. | Sections 2, 3, 4, 7 | 45 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for standalone `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
 
-| Statement | Proof | Program |
+Programs may also serve as cross-checks. A cross-check repeats a result established independently.
+
+| Statement | Proof and assumptions | Program and role |
 | --- | --- | --- |
-| Prop. 7 (Section 4 secondary): Hermetic stdlib Python replay (compute.py, cross-checked against data/sweeps-k3-101.tsv) certifies from scratch the 473,536-triple converse box (0 disagreements), all 735,691 family 15-cycles (15 <= k <= 1,001), 44,200 listed 3-cycles (3 <= k <= 101), even-range sweeps through k = 25, exhaustive odd-range b >= 2a sweeps across all 50 odd moduli 3 <= k <= 101 (E_{>=2}(101) = 100, lengths 15..135 attained by -211, b = 2a on every cycle found, exact Fraction bounds 64/10000 <= E_{>=2}(k)/k^2 <= 114/10000 for 33 <= k <= 101 with min 24/61^2 at k = 61 and max 102/95^2 at k = 95), [-10^6, -1] negative sweeps (k <= 11) + pure-integer b < 2a length floors (1,565, 821, 1,411, 530, 866), positive-start sweeps [1, 10^5] across all 50 odd 3 <= k <= 101 (0 cycles, 0 unresolved), and 4/4 negative-mutation controls | by the program, not in Lean | `paper/compute.py` |
+| Prop. 7 (Section 4 secondary): Hermetic stdlib Python replay (compute.py, cross-checked against data/sweeps-k3-101.tsv) certifies from scratch the 473,536-triple converse box (0 disagreements), all 735,691 family 15-cycles (15 <= k <= 1,001), 44,200 listed 3-cycles (3 <= k <= 101), even-range sweeps through k = 25, exhaustive odd-range b >= 2a sweeps across all 50 odd moduli 3 <= k <= 101 (E_{>=2}(101) = 100, lengths 15..135 attained by -211, b = 2a on every cycle found, exact Fraction bounds 64/10000 <= E_{>=2}(k)/k^2 <= 114/10000 for 33 <= k <= 101 with min 24/61^2 at k = 61 and max 102/95^2 at k = 95), [-10^6, -1] negative sweeps (k <= 11) + pure-integer b < 2a length floors (1,565, 821, 1,411, 530, 866), positive-start sweeps [1, 10^5] across all 50 odd 3 <= k <= 101 (0 cycles, 0 unresolved), and 4/4 negative-mutation controls | The full claim relies on a certificate. Secondary external compute-scale replay beyond Lean kernel scale (not in main-result or abstract denominators). Fully replayed from scratch by hermetic stdlib Python compute.py and cross-checked against portable data/sweeps-k3-101.tsv. | `paper/compute.py` (Hermetic standard-library Python verifier independently replaying all secondary Section 4 computations, sweeps through k = 101, b < 2a length floors, positive-start sweeps to 10^5, and cross-checking data/sweeps-k3-101.tsv from scratch.) |
 
 ## How to run
 
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-26-v7 of the paper.
+These files belong to the edition 2026-12-28-v8 of the paper.
 
 ## Checksums
 
