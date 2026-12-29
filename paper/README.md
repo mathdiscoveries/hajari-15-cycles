@@ -18,13 +18,13 @@ Programs may also serve as cross-checks. A cross-check repeats a result establis
 ## How to run
 
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
-They need Python 3 and no other package.
+The Python import scan found no third-party imports.
 
 These files belong to the edition 2026-12-28-v8 of the paper.
 
 ## Checksums
 
-`SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+`SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `57ff80b5908b5f8ab91bdedd3c1d324dfcad8ffb0c0ff4b0724aea108d8520ad`; of this copy: `96a24afd537fbf610551361b29ffbe6c30816f3e37af8183caeba34ea0af50ff`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.

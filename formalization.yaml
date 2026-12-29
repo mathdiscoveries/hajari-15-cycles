@@ -147,10 +147,10 @@ sources:
     location: "Journal of Statistical Physics 107 (2002), 1283-1298, doi:10.1023/A:1015122111180"
     relationship: background
     author_endorsement: not-contacted
-    note: "Neighbouring result on cycles of generalized Collatz maps; seen as a search snippet only, original journal text not read."
+    note: "Neighbouring result on cycles of generalized Collatz maps; initially seen as a search snippet, with the Crossref record also consulted on 2026-12-25, original journal text not read."
 
 status:
-  scope: "Lean 4 + Mathlib formalization of 22 compared theorems (Challenge.lean, Solution.lean, comparator.json), all proved unconditionally with zero sorry, zero native_decide, and standard axioms only in Solution.lean and the Hajari15Cycles library; Challenge.lean intentionally holds 22 sorry specification placeholders as required by the Palomar comparator format. Every binder-bearing compared theorem carries a kernel-bound hypothesis-satisfiability witness in Hajari15Cycles/Sanity.lean, and every exposed definition carries affirmative and negative tests. Four open questions (whether every nonzero cycle has b = 2a, whether total unlisted cycles satisfy E_all(k) = O(k^2), whether Matthews's list is complete for k <= 11 including b < 2a, and Hajari's positive-start question) are stated as Propositions in Hajari15Cycles/Defs.lean and remain open."
+  scope: "Lean 4 + Mathlib formalization of 22 compared theorems (Challenge.lean, Solution.lean, comparator.json), all proved unconditionally with zero sorry, zero native_decide, and standard axioms only in Solution.lean and the Hajari15Cycles library; Challenge.lean intentionally holds 22 sorry specification placeholders as required by the Palomar comparator format. Every binder-bearing compared theorem carries a kernel-bound hypothesis-satisfiability witness in Hajari15Cycles/Sanity.lean, and every exposed definition carries affirmative and negative tests. Four open questions (whether every nonzero cycle has b = 2a, whether total unlisted cycles satisfy E_all(k) = O(k^2), whether Matthews's list is complete for k <= 11 including b < 2a, and Hajari's positive-start question) are stated as Propositions in Hajari15Cycles/Defs.lean and remain open. Hajari15Cycles/Verify.lean lists the axioms of 133 declarations; 71 theorems in Hajari15Cycles/Sanity.lean are tests outside that list."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]

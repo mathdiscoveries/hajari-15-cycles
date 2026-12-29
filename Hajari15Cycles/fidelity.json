@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "d527aa22f9f54f5fd64eaf40f0ec3ef83bc90d15a91bfe749836193e97991db1",
+  "sources_sha256": "cc64c6194a428144fc6b14d6aaebe80a6698c9de005f166bc056e5882c82a879",
   "scope": {
     "axiom_reports": 133,
-    "specification_definitions": 31,
     "compared_theorems": 22,
     "supporting": 111,
-    "note": "Verify.lean queries 133 named library theorems, including the 22 comparisons and 111 supporting theorems. VerifyDraft2.lean repeats the same list. Private helpers and definitions have no separate reports in that list. The comparator reports 31 definitions. The packet presents 27 explicit model declarations. The 71 sanity theorems are separate."
+    "note": "Hajari15Cycles/Verify.lean runs #print axioms on 133 declarations: the 22 library theorems that prove the statements compared in Challenge.lean and 111 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. It follows #print axioms in Hajari15Cycles/Verify.lean."
   },
   "claims": [
     {
+      "id": "C1",
       "claim_id": "C1",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 3`, every valid Matthews parameter pair `(i, s)` generates a primitive 3-cycle of `t_k` starting at `-(k * i + 2 * s)` with parity word `OEE`; distinct valid pairs generate pairwise disjoint 3-cycles; the number of valid pairs equals `(k^2 - 1) / 4`; and for every odd integer `m ≥ 1`, `-m` lies on a Matthews listed 3-cycle if and only if the integer quotient `m / k` is odd with `1 ≤ m / k ≤ k - 2` and the remainder `m % k` is even.",
@@ -20,9 +20,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.main_prop_listed_nonvacuous",
-      "id": "C1"
+      "justification": "With odd k ≥ 3, the four conjuncts give least period three and word OEE for each valid start, set disjointness for distinct pairs, the exact cardinality and the quotient criterion for positive odd m. mem_matthewsParams_iff identifies the counted set with the valid pairs."
     },
     {
+      "id": "C2",
       "claim_id": "C2",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 3` and every odd integer `m`, `-m` lies on a Matthews listed 3-cycle of `t_k` if and only if there exist integers `i` and `r` with `m = k * i + r`, `0 ≤ r ≤ k - 1`, `i` odd, `1 ≤ i ≤ k - 2`, and `r` even.",
@@ -32,9 +33,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.onListedCycle_neg_iff_euclidean_nonvacuous",
-      "id": "C2"
+      "justification": "Only oddness is required of m. Lean quantifies over integer i and r in both directions of the criterion, with m = ki + r, the inclusive quotient and remainder bounds, odd i and even r. Membership permits every phase of a listed cycle."
     },
     {
+      "id": "C3",
       "claim_id": "C3",
       "is_main": false,
       "informal_statement": "At `k = 13`, the integer `x_0 = -33` generates a primitive 15-cycle of `t_13` with parity word `OEOEOEOEOEEEEEE`, `5` odd steps and `10` even steps, peaking at `orbit 13 (-33) 9 = -154,847,784` with `|orbit 13 (-33) n| ≤ 154,847,784` for all `n < 15`; there are `42` Matthews listed parameter pairs at `k = 13`; and no iterate `orbit 13 (-33) n` (`n ∈ ℕ`) lies on any Matthews listed 3-cycle.",
@@ -43,9 +45,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C3"
+      "justification": "At k = 13 the conjunction gives least period 15 for −33, word15, counts 5 and 10, the signed value at time 9, the absolute bound through time 14 and 42 listed pairs. The exclusion quantifies over all natural times."
     },
     {
+      "id": "C4",
       "claim_id": "C4",
       "is_main": false,
       "informal_statement": "At `k = 13`, `-33` has strictly smallest absolute value along its 15-cycle: `|-33| < |orbit 13 (-33) n|` for every integer `n` with `0 < n < 15`.",
@@ -55,9 +58,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.k13_unique_min_abs_nonvacuous",
-      "id": "C4"
+      "justification": "The strict comparison with |−33| holds at every natural time strictly between 0 and 15. These are precisely the integers 1 through 14 in the claim. The return at 15 is excluded."
     },
     {
+      "id": "C5",
       "claim_id": "C5",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 1`, odd integer `j`, and even integer `c`, all ten floor-division carry equalities `AllTenCarryValues k j c` hold simultaneously if and only if `IsFamilyParam k j c` holds (`j ≥ 3`, `c ≥ 2`, and `max(5j, 5c + 3) ≤ k ≤ 9j - 4`).",
@@ -67,9 +71,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.allTenCarryValues_iff_isFamilyParam_nonvacuous",
-      "id": "C5"
+      "justification": "Odd k ≥ 1, odd j and even c are the outer hypotheses. The ten signed Int.fdiv equalities, including the carry −2 at 3 − 9j, are equivalent to the entire IsFamilyParam predicate. The lower bounds on j and c are consequences in the forward direction."
     },
     {
+      "id": "C6",
       "claim_id": "C6",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 1`, odd integer `j`, and even integer `c`, all ten linear carry-window inequalities `AllTenCarries k j c` hold simultaneously if and only if `3 ≤ j`, `2 ≤ c`, and `max(5j, 5c + 3) ≤ k ≤ 9j - 4`.",
@@ -79,9 +84,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.allTenCarries_iff_familyParam_nonvacuous",
-      "id": "C6"
+      "justification": "Both directions relate all ten closed-left, open-right windows to j ≥ 3, c ≥ 2 and the two inclusive bounds on k. The parity assumptions and k ≥ 1 match the ledger, including k below 15."
     },
     {
+      "id": "C7",
       "claim_id": "C7",
       "is_main": false,
       "informal_statement": "For all integers `k, j, c` satisfying `IsFamilyParam k j c`, the orbit of `-(j * k - c)` under `t_k` returns to `-(j * k - c)` after `15` steps and has length-15 parity word `OEOEOEOEOEEEEEE`.",
@@ -91,9 +97,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.family_returns_and_parityWord_nonvacuous",
-      "id": "C7"
+      "justification": "Unfolding familyStart gives −(jk − c). The two conjuncts give the return at time 15 and the ordered parities at times 0 through 14. The odd positions in word15 are 0, 2, 4, 6 and 8."
     },
     {
+      "id": "C8",
       "claim_id": "C8",
       "is_main": false,
       "informal_statement": "For all integers `k, j, c` satisfying `IsFamilyParam k j c`, the starting point `-(j * k - c)` generates a primitive 15-cycle of `t_k`.",
@@ -103,9 +110,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.family_isPrimitiveCycle_nonvacuous",
-      "id": "C8"
+      "justification": "IsPrimitiveCycle requires a positive return time and excludes every smaller positive return. The proof uses the return and parities at 0, 1, 9 and 10 to rule out all proper divisor periods of 15."
     },
     {
+      "id": "C9",
       "claim_id": "C9",
       "is_main": false,
       "informal_statement": "For all integers `k, j, c` satisfying `IsFamilyParam k j c`, the starting point `-(j * k - c)` has strictly smallest absolute value along its 15-cycle: `|-(j * k - c)| < |orbit k (-(j * k - c)) n|` for every `0 < n < 15`.",
@@ -115,9 +123,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.family_strict_min_abs_nonvacuous",
-      "id": "C9"
+      "justification": "For any admissible triple, the inequality compares the absolute value of the start strictly with that of each iterate at times 1 through 14. The closing repeat is outside this interval."
     },
     {
+      "id": "C10",
       "claim_id": "C10",
       "is_main": false,
       "informal_statement": "For all integers `k, j, c` satisfying `IsFamilyParam k j c` and every `n ∈ ℕ`, the iterate `orbit k (-(j * k - c)) n` does not lie on any Matthews listed 3-cycle of `t_k`.",
@@ -127,9 +136,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.family_not_onListedCycle_nonvacuous",
-      "id": "C10"
+      "justification": "The natural time n is arbitrary, including zero and later laps. Each iterate retains least period 15, which precludes membership in the full three-state set of any valid Matthews pair."
     },
     {
+      "id": "C11",
       "claim_id": "C11",
       "is_main": false,
       "informal_statement": "For every integer `k` and distinct valid parameter pairs `(j₁, c₁) ≠ (j₂, c₂)` satisfying `IsFamilyParam k j₁ c₁` and `IsFamilyParam k j₂ c₂`, the 15-cycles starting at `-(j₁ * k - c₁)` and `-(j₂ * k - c₂)` have disjoint cycle sets.",
@@ -139,9 +149,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.family_pairwise_disjoint_nonvacuous",
-      "id": "C11"
+      "justification": "The two admissibility hypotheses share the same k. Inequality of the ordered pairs suffices for Disjoint on the two sets of all states before the return. The proof uses injectivity of the starts and their strict magnitude minima."
     },
     {
+      "id": "C12",
       "claim_id": "C12",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 15` and all integers `j, c`, the pair `(j, c)` belongs to `familyPairs k` if and only if `IsFamilyParam k j c` holds.",
@@ -151,9 +162,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.mem_familyPairs_iff_nonvacuous",
-      "id": "C12"
+      "justification": "For odd k ≥ 15 the equivalence ranges over all integer pairs. Unfolding the product of images yields j = 2m + 1 and c = 2u. The two inclusive intervals give exactly the admissibility inequalities in both directions."
     },
     {
+      "id": "C13",
       "claim_id": "C13",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 15`, the cardinality `F(k) = (familyPairs k).card` equals `familyCountFormula k`, equals `(⌊(k - 5)/10⌋ - ⌈(k - 5)/18⌉ + 1) * ⌊(k - 3)/10⌋` (with rational floor and ceiling), and satisfies `F(k) ≥ 1`.",
@@ -163,9 +175,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.card_familyPairs_nonvacuous",
-      "id": "C13"
+      "justification": "At every odd k ≥ 15 the actual cardinality equals both the integer product and the displayed rational floor and ceiling expression. The last conjunct gives at least one pair. int_ceil_sub5_div18 verifies the shifted numerator."
     },
     {
+      "id": "C14",
       "claim_id": "C14",
       "is_main": false,
       "informal_statement": "For every odd integer `k ≥ 15`, `F(k) = (familyPairs k).card` satisfies `|F(k) - k^2 / 225| ≤ (9 / 50) * k` over `ℚ` and `|225 * F(k) - k^2| ≤ 41 * k` over `ℤ`.",
@@ -175,9 +188,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.familyCount_quadratic_error_nonvacuous",
-      "id": "C14"
+      "justification": "Both bounds use the cardinality of familyPairs at the same odd k ≥ 15. The first is rational with leading term k²/225 and coefficient 9/50. The second is integral with absolute error bounded by 41k after scaling."
     },
     {
+      "id": "C15",
       "claim_id": "C15",
       "is_main": false,
       "informal_statement": "For every rational `ε > 0`, there exists an integer `K` such that every odd integer `k ≥ K` satisfies `|(familyPairs k).card / k^2 - 1 / 225| < ε`.",
@@ -187,9 +201,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.familyCount_asymptotic_ratio_nonvacuous",
-      "id": "C15"
+      "justification": "The order of quantifiers is positive rational ε, an integer K, then all odd integers k ≥ K. The proof takes K = max(15, ⌈1/ε⌉ + 1) and obtains the strict rational ratio bound for the cardinality."
     },
     {
+      "id": "C16",
       "claim_id": "C16",
       "is_main": true,
       "informal_statement": "For every integer `k ≥ 3`, every negative integer `x < 0`, and every cycle `IsCycle k x L` of `t_k` with `oddCount k x L ≥ 1` and `evenCount k x L ≥ 2 * oddCount k x L`, the cycle contains an even negative iterate `orbit k x n` (`n < L`) with `|orbit k x n| < 2 * (k - 1) * k^2` and an odd negative element `z ∈ cycleSet k x L` with `|z| < 2 * (k - 1) * k`.",
@@ -199,9 +214,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "Hajari15Cycles.main_prop_sweep_bound_nonvacuous",
-      "id": "C16"
+      "justification": "IsCycle allows any positive return length at every integer k ≥ 3. Under negativity, a ≥ 1 and b ≥ 2a, Lean supplies a negative even iterate before L and a negative odd member of the cycle set. Their strict bounds are 2(k − 1)k² and 2(k − 1)k respectively."
     },
     {
+      "id": "C17",
       "claim_id": "C17",
       "is_main": false,
       "informal_statement": "For every `k ∈ {3, 5, 7, 9, 11}`, every negative primitive cycle of `t_k` with `a ≥ 1` odd steps and `b ≥ 2a` even steps lies on a Matthews listed 3-cycle; at `k = 13`, every such cycle is either listed or has length `15` with the exact cycle set of `-33`; at `k = 15`, every such cycle is either listed or has length `15` with the exact cycle set of `-43`; and for every odd `k ≥ 13`, there exists a negative integer generating a primitive 15-cycle of `t_k` with no iterate on any Matthews listed 3-cycle.",
@@ -210,9 +226,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C17"
+      "justification": "The classification assumes negative primitive cycles with a ≥ 1 and b ≥ 2a. It gives listed membership through the specified five moduli and, at 13 and 15, the alternative of length 15 with equality of the respective cycle sets. The separate existence clause covers every odd k ≥ 13 with exclusion at every time."
     },
     {
+      "id": "C18",
       "claim_id": "C18",
       "is_main": false,
       "informal_statement": "At `k = 15`, the smallest family member `x_0 = -43` (`j = 3, c = 2`) generates a primitive 15-cycle of `t_15` with parity word `OEOEOEOEOEEEEEE`, peaking at `orbit 15 (-43) 9 = -479,699,360` with `|orbit 15 (-43) n| ≤ 479,699,360` for all `n < 15`, unique strict least magnitude `|-43| < |orbit 15 (-43) n|` for `0 < n < 15`, and no iterate on any Matthews listed 3-cycle.",
@@ -221,9 +238,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C18"
+      "justification": "The theorem gives all dynamics at −43, including word15, the peak at time 9, both magnitude comparisons and exclusion at every time. The first admissible modulus follows from isFamilyParam_k_ge_15. sanity_isFamilyParam_pos and sanity_familyStart_pos identify (15,3,2) and −43. C12 and the count one in C22 give uniqueness there. The strict minimum compares states within this orbit."
     },
     {
+      "id": "C19",
       "claim_id": "C19",
       "is_main": true,
       "informal_statement": "For every odd integer `k ≥ 3`: (a) every valid Matthews pair `(i, s)` has starting point `x_0 = -(k * i + 2 * s)` negative and odd, with `x_1 = -(k * i + 2 * s) * (k^2 - 1)`, `x_2 = -k^2 * i - 2 * s * k + i` and `x_3 = x_0`, and generates a primitive 3-cycle with parity word `OEE`; (b) distinct valid pairs generate disjoint 3-cycles; (c) `matthewsParams k` contains exactly the valid pairs, their number is `(k^2 - 1) / 4`, and four times that number is `k^2 - 1`; (d) for every odd integer `m ≥ 1`, `-m` lies on a listed 3-cycle if and only if `m / k` is odd with `1 ≤ m / k ≤ k - 2` and `m % k` is even, and also if and only if `m = k * i + r` for some odd `i` with `1 ≤ i ≤ k - 2` and even `r` with `0 ≤ r ≤ k - 1`.",
@@ -232,9 +250,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C19"
+      "justification": "Each part takes odd k ≥ 3. The start is negative and odd, the three iterates match the formulas, and the word and least period are explicit. Lean also gives disjointness, exact parameter membership and both cardinality identities. Both criteria here assume positive odd m, as C19 specifies."
     },
     {
+      "id": "C20",
       "claim_id": "C20",
       "is_main": true,
       "informal_statement": "At `k = 13`, `x_0 = -33` generates a primitive 15-cycle of `t_13` with parity word `OEOEOEOEOEEEEEE`, `5` odd and `10` even steps; the 16 values `x_0, ..., x_15` are those of `k13OrbitTable`; the remainders `x_n - 13 * x_{n+1}` at the ten even steps `n = 1, 3, 5, 7, 9, 10, 11, 12, 13, 14` are `7, 11, 7, 5, 0, 12, 6, 4, 12, 11`; `x_9 = -154,847,784` and `|x_n| ≤ 154,847,784` for `n < 15`; `|-33| < |x_n|` for `0 < n < 15`; there are `42` listed pairs at `k = 13`; and no iterate lies on a listed 3-cycle.",
@@ -243,9 +262,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C20"
+      "justification": "The statement includes the primitive cycle, ordered word, both counts, extrema, 42 pairs and all-time exclusion. Fin 16 includes the closing return. Mapping the signed residual over the specified indices gives the exact ordered list, including zero at time 9."
     },
     {
+      "id": "C21",
       "claim_id": "C21",
       "is_main": true,
       "informal_statement": "(a) For every odd integer `k ≥ 1`, odd `j` and even `c`, `AllTenCarryValues k j c` holds if and only if `IsFamilyParam k j c` holds, and so does `AllTenCarries k j c`. (b) For all integers with `IsFamilyParam k j c`, the 16 values `x_0, ..., x_15` of the orbit of `-(j * k - c)` under `t_k` equal `famPoly k j c`; the start generates a primitive 15-cycle with parity word `OEOEOEOEOEEEEEE`, `5` odd and `10` even steps; it has strictly smallest absolute value among `x_0, ..., x_14`; and no iterate lies on a listed 3-cycle. (c) Distinct valid pairs `(j, c)` at the same `k` generate disjoint 15-cycles. (d) For every odd `k ≥ 15`, `familyPairs k` contains exactly the valid pairs, and `F(k) = (familyPairs k).card` equals `(⌊(k - 5)/10⌋ - ⌈(k - 5)/18⌉ + 1) * ⌊(k - 3)/10⌋`, is at least `1`, and satisfies `|F(k) - k^2 / 225| ≤ (9 / 50) * k` and `|225 * F(k) - k^2| ≤ 41 * k`. (e) For every rational `ε > 0` there is an integer `K` such that `|F(k) / k^2 - 1 / 225| < ε` for every odd `k ≥ K`. (f) For every odd `k ≥ 13` there is a negative integer generating a primitive 15-cycle of `t_k` with no iterate on a listed 3-cycle.",
@@ -254,9 +274,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C21"
+      "justification": "The six conjuncts cover the two carry equivalences, the polynomial orbit through time 15 with all stated dynamics, disjointness, exact membership and count with both errors, the rational limit and universal existence. The count starts at odd k ≥ 15. The final clause also covers 13 via the sporadic cycle."
     },
     {
+      "id": "C22",
       "claim_id": "C22",
       "is_main": true,
       "informal_statement": "(a) The four statements of C17. (b) Under `t_3`, the orbit of `7` begins `7, 56, 18, 6, 2, 0, 0`; the orbit of `-3` begins `-3, -24, -8, -3` and the orbit of `-5` begins `-5, -40, -14, -5`, and both generate primitive 3-cycles. (c) Under `t_13`, the orbit of `-25` begins `-25, -4200, -324, -25`, and `-25` lies on a listed 3-cycle. (d) Under `t_15`, the 16 values `x_0, ..., x_15` of the orbit of `-43` are those of `k15OrbitTable`, and the remainders `x_n - 15 * x_{n+1}` at the ten even steps `n = 1, 3, 5, 7, 9, 10, 11, 12, 13, 14` are `13, 13, 3, 5, 10, 12, 12, 6, 4, 13`; the statements of C18 hold for `-43`. (e) The number of listed pairs is `2, 42, 56, 2550` at `k = 3, 13, 15, 101`, and `F(k)` is `1, 8, 10, 45, 36, 171, 702, 4356` at `k = 15, 45, 61, 95, 101, 201, 401, 1001`.",
@@ -265,134 +286,134 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "id": "C22"
+      "justification": "The first four conjuncts repeat C17. The remaining ones give the full short trajectories and stated primitive or listed facts, the table through time 15 at −43, the ordered residuals, all C18 dynamics and both series of actual cardinalities. The first-modulus identification of −43 uses the parameter facts in C18 and the count at 15."
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "Hajari15Cycles.AllTenCarryValues",
       "kind": "division_operator",
-      "justification": "Each of the ten signed numerators uses Int.fdiv with positive k in C5 and C21. The interval qk ≤ R < (q+1)k determines each carry, including −2."
+      "justification": "Each signed expression is divided by k with Int.fdiv. The equivalences assume positive k, so fdiv_eq_iff_of_pos gives the window mk ≤ R < (m + 1)k even for negative R."
     },
     {
       "declaration": "Hajari15Cycles.card_familyPairs",
       "kind": "division_operator",
-      "justification": "The quotients by 10 and 18 are rational before floor and ceiling. The resulting integer product is compared with the cast cardinality."
+      "justification": "The three quotients inside floor and ceiling are rational, with positive denominators 10, 18 and 10. Rounding produces integers before the product is compared with the cast cardinality."
     },
     {
       "declaration": "Hajari15Cycles.evenCount",
       "kind": "modulo_operator",
-      "justification": "Remainder zero modulo positive 2 detects even signed states. The filter counts time indices below L with multiplicity of visits."
+      "justification": "Each index in Finset.range L contributes exactly when its signed orbit value has zero remainder modulo 2. mod_two_eq_zero_iff_even validates the test on negative integers as well."
     },
     {
       "declaration": "Hajari15Cycles.famPoly",
       "kind": "nat_truncating_sub",
-      "justification": "The polynomial coefficients and values are in ℤ. Natural exponents and finite indices introduce no truncated coefficient differences."
+      "justification": "The polynomial arguments and values are integers. Subtracting c in the flagged branch, like the other coefficient subtractions, preserves negative results. The natural indices and exponents do not change this type."
     },
     {
       "declaration": "Hajari15Cycles.familyCCount",
       "kind": "division_operator",
-      "justification": "Integer division of k−3 by positive 10 gives the floor used for the upper bound on c/2."
+      "justification": "The integer quotient of k − 3 by positive 10 is its floor, the upper endpoint for u with c = 2u. At k ≥ 15 it is at least one."
     },
     {
       "declaration": "Hajari15Cycles.familyCount_asymptotic_ratio",
       "kind": "division_operator",
-      "justification": "The normalized cardinality and 1/225 are rational. Odd k excludes zero and the proof chooses K at least 15."
+      "justification": "The cardinality and k are cast into ℚ before division by k². Oddness rules out zero and the proof chooses a threshold at least 15. The comparison value 1/225 is rational."
     },
     {
       "declaration": "Hajari15Cycles.familyCount_quadratic_error",
       "kind": "division_operator",
-      "justification": "The cast of k precedes division by 225 and 9/50 is rational. The independent integer estimate uses no division."
+      "justification": "The term k²/225 and coefficient 9/50 use rational division with positive constant denominators. The separate bound with multiplier 225 uses integer arithmetic throughout."
     },
     {
       "declaration": "Hajari15Cycles.familyJCount",
       "kind": "division_operator",
-      "justification": "The two integer divisions are floors. The identity ⌊(k+12)/18⌋ = ⌈(k−5)/18⌉ implements the lower endpoint, including exact multiples."
+      "justification": "The positive divisors 10 and 18 give integer floors. int_ceil_sub5_div18 proves that flooring (k + 12)/18 gives the ceiling of (k − 5)/18. Adding one includes both endpoints."
     },
     {
       "declaration": "Hajari15Cycles.familyPairs",
       "kind": "division_operator",
-      "justification": "Signed division by 18 and 10 gives the inclusive bounds on m and u for j = 2m+1 and c = 2u. The membership equivalence checks both directions."
+      "justification": "Integer division by 18 and 10 computes the endpoints for m and u before conversion. The lower endpoint for m uses the shifted numerator k + 12, giving the intended ceiling."
     },
     {
       "declaration": "Hajari15Cycles.familyPairs",
       "kind": "nat_truncating_sub",
-      "justification": "For k ≥ 15 all three signed quotients are at least one before conversion to ℕ. No endpoint is clipped on the claimed domain."
+      "justification": "Int.toNat clamps negative values to zero. For odd k ≥ 15 all three quotients are at least one, as checked in mem_familyPairs_iff. card_familyPairs also verifies the interval lengths after conversion."
     },
     {
       "declaration": "Hajari15Cycles.hajariMap",
       "kind": "division_operator",
-      "justification": "Int.fdiv rounds toward negative infinity for positive k. For example −5544 divided by 13 gives −427. No claimed trajectory divides by zero."
+      "justification": "Int.fdiv rounds the even branch down for positive k. In particular −5544 divided by 13 gives −427. Lean totalizes division at zero, which the claimed orbit domains exclude."
     },
     {
       "declaration": "Hajari15Cycles.hajariMap",
       "kind": "modulo_operator",
-      "justification": "An integer remainder unequal to zero modulo 2 selects multiplication for either sign of odd input."
+      "justification": "For an integer of either sign a nonzero remainder modulo 2 is equivalent to oddness. This selects multiplication exactly on odd states."
     },
     {
       "declaration": "Hajari15Cycles.main_prop_listed",
       "kind": "division_operator",
-      "justification": "For odd k ≥ 3 the numerator k²−1 is divisible by 4. The other quotient m/k is Euclidean with positive divisor."
+      "justification": "For odd k ≥ 3, card_matthewsParams proves four times the cardinality equals k² − 1, so division by 4 is exact. The quotient m/k is Euclidean because k is positive."
     },
     {
       "declaration": "Hajari15Cycles.main_prop_listed",
       "kind": "modulo_operator",
-      "justification": "For positive k the remainder m % k lies between zero and k−1. Its evenness recovers the parameter 2s."
+      "justification": "The integer remainder m % k lies in [0,k) for k ≥ 3. Its evenness makes it exactly an allowed 2s in the positive odd m criterion."
     },
     {
       "declaration": "Hajari15Cycles.main_prop_sweep_bound",
       "kind": "nat_truncating_sub",
-      "justification": "Both bounds use k−1 in ℤ with k ≥ 3. The natural step counts and index do not participate in this subtraction."
+      "justification": "Both occurrences of k − 1 are integer subtractions. The natural indices and counts enter bounds and inequalities without subtraction. In the proof the count difference b − 2a is exact by hypothesis."
     },
     {
       "declaration": "Hajari15Cycles.matthewsParams",
       "kind": "division_operator",
-      "justification": "For k = 2m+1 the integer quotient (k−1)/2 is exactly m, giving the correct sizes m and m+1."
+      "justification": "The numerator k − 1 is even for the odd moduli in the counting theorem. Dividing in ℤ by 2 gives the exact half before conversion."
     },
     {
       "declaration": "Hajari15Cycles.matthewsParams",
       "kind": "nat_truncating_sub",
-      "justification": "Odd k ≥ 3 implies (k−1)/2 ≥ 1. Conversion to a natural number preserves the interval size."
+      "justification": "For odd k ≥ 3 the half is at least one and Int.toNat preserves it. The ranges ending before m and m + 1 enumerate precisely the valid pairs by mem_matthewsParams_iff."
     },
     {
       "declaration": "Hajari15Cycles.oddCount",
       "kind": "modulo_operator",
-      "justification": "The nonzero integer remainder modulo 2 counts precisely odd states at indices below L, including negative states."
+      "justification": "The nonzero remainder test modulo 2 picks exactly the odd states of either sign. The filter is on indices, so repeated visits contribute separately."
     },
     {
       "declaration": "Hajari15Cycles.paper_prop1_listed",
       "kind": "division_operator",
-      "justification": "The fourfold cardinality equality proves division by 4 exact. Division of m by the positive modulus gives the quotient in the second criterion."
+      "justification": "The explicit identity 4 times the cardinality equals k² − 1 ensures exact integer division by 4. The membership quotient m/k has positive divisor k ≥ 3."
     },
     {
       "declaration": "Hajari15Cycles.paper_prop1_listed",
       "kind": "modulo_operator",
-      "justification": "The Euclidean remainder is the bounded r in the existential criterion. Its evenness agrees with the listed starts."
+      "justification": "The even remainder test uses Euclidean m % k. The companion existential form specifies the same range 0 ≤ r ≤ k − 1 and parity for r."
     },
     {
       "declaration": "Hajari15Cycles.paper_prop2_k13",
       "kind": "nat_truncating_sub",
-      "justification": "Each difference of an orbit value and 13 times the next value is in ℤ. The natural addition only advances the time index."
+      "justification": "The operands in xₙ − 13xₙ₊₁ are signed integers. Only the index increment n + 1 uses natural arithmetic, so a residual cannot be clipped by natural subtraction."
     },
     {
       "declaration": "Hajari15Cycles.paper_prop5_threshold_and_witnesses",
       "kind": "nat_truncating_sub",
-      "justification": "Each remainder at modulus 15 is a signed integer difference. Natural indices select consecutive states without truncating the remainder."
+      "justification": "The mapped residual xₙ − 15xₙ₊₁ uses integer orbit values and an integer multiplier. The natural list supplies indices, and the last index 14 accesses the return at 15."
     },
     {
       "declaration": "Hajari15Cycles.paper_thm3_family",
       "kind": "division_operator",
-      "justification": "Floor and ceiling are taken after rational division. The error coefficients and the normalized ratio are rational with nonzero denominators for odd k."
+      "justification": "The floor and ceiling inputs, error constants and ratio use ℚ. The constant divisors are positive and the ratio ranges over odd k, so k² is nonzero."
     },
     {
       "declaration": "Hajari15Cycles.paper_thm3_family",
       "kind": "nat_truncating_sub",
-      "justification": "Subtraction occurs in ℤ for rounded counts and scaled errors and in ℚ for unrounded inputs and normalized errors. The natural lower bound uses only an inequality."
+      "justification": "The differences inside the rounded expressions are rational. The difference of the rounded values is integral, as is the scaled error. Casting the cardinality before subtraction preserves signed errors."
     },
     {
       "declaration": "Hajari15Cycles.parityOf",
       "kind": "modulo_operator",
-      "justification": "The parity symbol uses the same nonzero integer remainder modulo 2 as the odd branch of the map, including on negative inputs."
+      "justification": "The test x % 2 ≠ 0 labels odd integers O and the zero remainder labels even integers E. The positive modulus makes the classification independent of the sign of x."
     }
   ],
   "verdict": "PASS",

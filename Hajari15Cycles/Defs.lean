@@ -35,7 +35,7 @@ Formalizes the foundational definitions for *The 15-step loops of Hajari's maps*
 3. **Orbits, primitive cycles, cycle sets, parity words, and monotonicity:** climbing and descending
    strict magnitude lemmas, disjointness from unique strict minimum magnitude, and period-divisor
    ruling via parity words.
-4. **Open questions (Conjecture 7):** stated faithfully as `Prop` without claiming proofs.
+4. **Open questions (Conjecture 6):** stated faithfully as `Prop` without claiming proofs.
 -/
 
 @[expose] public section
@@ -501,7 +501,7 @@ theorem oddCount_add_evenCount (k x : ℤ) (L : ℕ) :
   simp only [not_not, Finset.card_range] at h
   exact h
 
-/-! ## Section 5: Open Questions (Conjecture 7, Stated Faithfully, Not Claimed Proved) -/
+/-! ## Section 5: Open Questions (Conjecture 6, Stated Faithfully, Not Claimed Proved) -/
 
 /-- Matthews's listed starting point `-(k * i + 2 * s)`. -/
 def matthewsStart (k i s : ℤ) : ℤ :=
@@ -515,13 +515,13 @@ def IsMatthewsParam (k i s : ℤ) : Prop :=
 def OnListedCycle (k x : ℤ) : Prop :=
   ∃ i s, IsMatthewsParam k i s ∧ x ∈ cycleSet k (matthewsStart k i s) 3
 
-/-- **Open Question 1 (Conjecture 7(1)):** Every nonzero primitive cycle of `t_k` (odd `k ≥ 3`)
+/-- **Open Question 1 (Conjecture 6(1)):** Every nonzero primitive cycle of `t_k` (odd `k ≥ 3`)
 satisfies `b = 2a` (hence has length divisible by `3`). Stated faithfully; NOT claimed proved. -/
 def ConjectureLengthDiv3 : Prop :=
   ∀ k x : ℤ, Odd k → 3 ≤ k → x ≠ 0 → ∀ L : ℕ, IsPrimitiveCycle k x L →
     evenCount k x L = 2 * oddCount k x L
 
-/-- **Open Question 2 (Conjecture 7(2)):** For every odd `k ≥ 3`, the number of pairwise disjoint
+/-- **Open Question 2 (Conjecture 6(2)):** For every odd `k ≥ 3`, the number of pairwise disjoint
 unlisted negative primitive cycles of `t_k` is finite and bounded by `C * k^2` for a universal
 constant `C`. Stated faithfully; NOT claimed proved. -/
 def ConjectureGrowthUpper : Prop :=
@@ -530,7 +530,7 @@ def ConjectureGrowthUpper : Prop :=
       ∀ x : ℤ, ∀ L : ℕ, x < 0 → IsPrimitiveCycle k x L → ¬ OnListedCycle k x →
         ∃ y ∈ S, y ∈ cycleSet k x L
 
-/-- **Open Question 3 (Conjecture 7(3), Matthews's completeness restricted to `k ≤ 11`):**
+/-- **Open Question 3 (Conjecture 6(3), Matthews's completeness restricted to `k ≤ 11`):**
 For `k ∈ {3, 5, 7, 9, 11}`, every negative primitive cycle of `t_k` (including any hypothetical
 `b < 2a` cycle) belongs to Matthews's list. Stated faithfully; NOT claimed proved. -/
 def ConjectureMatthewsSmallK : Prop :=
