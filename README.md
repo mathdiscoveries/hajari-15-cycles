@@ -59,6 +59,7 @@ lake build
 - **G. Venturini**, *"Iterates of Number Theoretic Functions with Periodic Rational Coefficients"* (*Studies in Applied Mathematics* 86 (1992), 185-218, `doi:10.1002/sapm1992863185`). Paywalled journal body unread; zbMATH review `Zbl 0773.11019` and Lagarias (2003) entry 176 read.
 - **Clark Kimberling**, *OEIS A050096* (`https://oeis.org/A050096`). Read in full; nearest OEIS relative found in the searches logged, defining a distinct `(8, 3)` greedy permutation recurrence.
 - **J. L. Rouet and M. R. Feix**, *"A generalization of the Collatz problem. Building cycles and a stochastic approach"* (`https://doi.org/10.1023/A:1015122111180`, Journal of Statistical Physics, 2002) — a neighbouring result: cycles of generalized Collatz maps; initially seen as a search snippet, with the Crossref record also consulted on 2026-12-25.
+- Tristram Bogart, John Goodrick, Kevin Woods, "Parametric Presburger arithmetic: logic, combinatorics, and quasi-polynomial behavior" ([arXiv:1608.08520](https://arxiv.org/abs/1608.08520)).
 
 ## Provenance and Review Status
 
