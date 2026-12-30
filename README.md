@@ -1,4 +1,4 @@
-# 15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15
+# 15-cycles beyond Matthews' list for Hajari's maps
 
 Lean 4 + Mathlib formalization refuting Keith R. Matthews's 2020 negative-start cycle completeness claim for Pruthviraj Hajari's odd-modulus maps `t_k` for every odd `k >= 13`.
 

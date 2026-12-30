@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15"
+title: "15-cycles beyond Matthews' list for Hajari's maps"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

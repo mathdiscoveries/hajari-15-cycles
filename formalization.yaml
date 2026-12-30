@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15"
+  name: "15-cycles beyond Matthews' list for Hajari's maps"
   description: >-
     For odd k >= 3, Hajari's map t_k on Z sends odd x to (k^2 - 1)x and
     even x to floor(x / k). Keith R. Matthews (2020) listed
@@ -29,7 +29,7 @@ classification:
   msc2020: ["11B83", "11B37", "11Y55"]
 
 sources:
-  - title: "15-Step Cycles in Hajari's Maps: Counterexample at k = 13 and Quadratic Family for Every Odd k >= 15"
+  - title: "15-cycles beyond Matthews' list for Hajari's maps"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25338207"
